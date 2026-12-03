@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much will each side concede? · Belgian Parliament Lab</title>
+<meta name="description" content="Test how bargaining flexibility and the final budget vote change a historical Belgian fiscal package.">
+<link rel="stylesheet" href="./styles.css">
+<style>
+.flex-lab{max-width:900px}.flex-lab .edition-head{padding-bottom:.5rem}.flex-lab h1{max-width:17ch}.flex-lab .lede{max-width:70ch;margin:0 0 1.25rem}.flex-lab .experiment{padding:1rem clamp(.8rem,3vw,1.55rem);background:var(--sheet);border:1px solid var(--line);border-radius:8px}.flex-lab .controls,.flex-lab .sliders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-bottom:.75rem}.flex-lab .sliders{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1rem}.flex-lab label{display:block;font-size:.88rem;font-weight:650}.flex-lab label select,.flex-lab label input{display:block;width:100%;margin-top:5px}.flex-lab input{accent-color:var(--green)}.flex-lab output{font-variant-numeric:tabular-nums;color:var(--green)}.flex-lab table{font-size:.92rem;margin:.75rem 0}.flex-lab th,.flex-lab td{text-align:right;vertical-align:middle;padding:.45rem .22rem}.flex-lab tbody th,.flex-lab thead th:first-child{text-align:left;white-space:normal}.flex-lab td{font-variant-numeric:tabular-nums}.flex-lab .finding{color:var(--green);font-weight:650}.flex-lab .fold p{max-width:80ch;margin:.4rem 0 .85rem}.flex-lab a{overflow-wrap:anywhere}.flex-lab .status{color:var(--sub);font-size:.88rem}.flex-lab summary:focus-visible,.flex-lab select:focus-visible,.flex-lab input:focus-visible{outline:2px solid currentColor}.flex-lab .label{min-width:0}.flex-lab #packages ul{padding-left:1.2em;margin:.3rem 0 .6rem}.flex-lab .method{margin-top:1rem}@media(max-width:600px){.flex-lab .controls{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-lab .controls label:first-child{grid-column:1/-1}.flex-lab table{font-size:.8rem}.flex-lab th,.flex-lab td{padding:.35rem .15rem}.flex-lab .sliders{gap:.65rem}}
+@media(max-width:350px){.flex-lab .experiment{padding-inline:6px}.flex-lab table{font-size:.76rem}}
+</style>
+<script type="module" src="./flex.mjs"></script>
+</head><body><a class="skip" href="#main">Skip to experiment</a>
+<header><div class="wrap mast"><a id="brand" href="./"><span class="flag" aria-hidden="true"></span>Belgian Parliament Lab</a><a href="./#historical">Historical Lab</a></div></header>
+<main id="main" class="wrap flex-lab"><div class="edition-head"><p class="eyebrow">Historical 2029 benchmark · 2024 euros</p><h1>How much will each side <em>concede?</em></h1></div>
+<p class="lede">A cabinet can tie a costly measure to a concession. Outside parties can accept one and reject the other. Test which arrangement can pass an annual budget when their willingness to compromise differs.</p>
+<p id="loading" role="status">Loading the experiment…</p>
+<section class="experiment" id="experiment" hidden aria-label="Bargaining experiment">
+<div class="controls">
+<label>Bargaining assumptions<select id="scenario"></select></label>
+<label>Fiscal inputs<select id="basis"><option value="million">Central</option><option value="low">Adverse</option></select></label>
+<label>Target<select id="goal"><option value="10000">€10bn</option><option value="13000">€13bn</option></select></label>
+</div><p class="status" id="explain"></p>
+<div class="sliders"><label>Fixed flexibility <output id="fixed-output" for="fixed"></output><input type="range" id="fixed" min="0" max="7" step="1" value="5"></label>
+<label>Shifting flexibility <output id="shifting-output" for="shifting"></output><input type="range" id="shifting" min="0" max="7" step="1" value="5"></label></div>
+<p class="status">At 1, each point of secured gain or avoided failure covers one loss point once the outside option is met. Higher values allow larger concessions.</p>
+<div aria-live="polite"><p class="finding" id="finding"></p>
+<table><thead><tr><th scope="col">Arrangement</th><th scope="col">Bills alone</th><th scope="col">With budget</th><th scope="col">Shortfall</th></tr></thead><tbody id="totals"></tbody></table></div>
+<details class="fold"><summary>Which measures pass?</summary><div id="packages"></div></details>
+</section>
+<details class="fold method"><summary>Evidence, political assumptions and limits</summary>
+<p>This experiment tests 71 compatible selections from seven federal designs. Each has a direct 2029 fiscal effect from the election costings. Ten electoral lists have assigned bargaining scores. VB and DéFI have 21 seats combined and no assumed yes votes here. The threshold stays at 76 of all 150 seats. The main Lab includes all twelve lists.</p>
+<p>The scores are one analyst’s assumptions about particular designs. Fixed partners agree on all clauses and pledge budget support together. Shifting majorities must pass each bill and then find a separate majority for the annual budget. The set of parties able to endorse a whole compact is an upper bound on who could form a government. Confidence and future budgets need separate commitments.</p>
+<p>The fiscal ceilings depend on the menu. Under unanimous consent it reaches €11.105bn centrally and €7.372bn adversely. These historical figures do not quantify new savings against current law.</p>
+<p><a href="./research/flexibility-experiment.md">Research and assumptions</a> · <a href="./research/flexibility-experiment.json">Full results and party scores</a> · <a href="./research/flexibility_model.py">Reproduction code</a></p>
+</details></main><footer><div class="wrap"><a href="./">Return to the Lab</a></div></footer></body></html>

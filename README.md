@@ -22,6 +22,20 @@ The €2.889bn difference comes from one design. Under the assumed support for V
 
 The [complete sensitivity table](data/sensitivity.csv) covers the alternative voting rules, menu ceiling, final-vote gate, interaction discount and omission of each issue. The [June 2026 options workbook extract](data/options-2026.json) keeps missing yields visible. Neither the workbook nor the historical experiment establishes extra savings available under current law.
 
+## Benchmarking and asymmetric flexibility
+
+The original Lab was developed independently. We subsequently replayed three public projects by Ouaisfieu. The [public comparison and credits](https://robinwydaeghe.com/belgian-parliament-lab/methods.html) explain each licence and fiscal baseline. We use upstream material for verification. The deployed Lab uses its own vote model and package arithmetic.
+
+| Upstream project | Reproduction and fiscal audit |
+| --- | --- |
+| Le Conclave | [Two fixed-Arizona plays that change one healthcare card](research/benchmark-conclave.md) |
+| Fumée blanche | [Beam search, 60-seed fiscal outcomes and overlapping designs](research/benchmark-sims.md) |
+| BE Confidential | [Four presets, three cap checks and implementation details](research/benchmark-overlap.md) |
+
+The [flexibility experiment](https://robinwydaeghe.com/belgian-parliament-lab/flex.html) compares the Arizona parties, any fixed bloc and shifting majorities under different incentives to concede. It uses seven historical designs and 71 nonempty compatible selections. Ten lists have assigned policy scores. VB and DéFI remain unscored and the ordinary threshold stays at 76. The main Lab retains all twelve lists. Independent flexibility controls and the separate supply decision can change which arrangement reaches the larger total. [Evidence, model and limits](research/flexibility-experiment.md)
+
+To reproduce the published flexibility results without changing the research file, run `python3 research/flexibility_model.py | cmp - research/flexibility-experiment.json` from the repository root. The benchmark notes give pinned source revisions and reproduction instructions for each external simulator.
+
 ## Run locally
 
 Serve the repository root with any static file server. For example, run `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. All calculations run in the browser. The site has no backend, user account, analytics or paid API.

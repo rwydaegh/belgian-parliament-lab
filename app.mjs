@@ -77,7 +77,12 @@ function issues(){
 function showExamples(){
   const m=result[$('example-mode').value==='fixed'?fixedMode():'shifting'];
   const ex=m.examples.filter(e=>e.ids.length>0);
-  $('examples').innerHTML=ex.length?ex.map((e,i)=>`<details class="example" id="ex-${i}"><summary>${bn(e.total)} · ${e.ids.length} ${e.ids.length===1?'design':'designs'}</summary><div class="example-body"><p>Low to high input: ${bn(e.low)} to ${bn(e.high)}.${e.fixedBloc?' Common bloc: '+esc(bloc(e.fixedBloc))+'.':''}</p><ul>${e.ids.map((id,j)=>`<li>${esc(optionBy.get(id)?.title??id)} · ${bn(optionBy.get(id)?.million)}${e.fixedBloc?'':' · '+esc(bloc(e.blocs[j]))}</li>`).join('')}</ul></div></details>`).join(''):'<p class="section-note">There is no non-empty example under these assumptions.</p>';
+  $('examples').innerHTML=ex.length?ex.map((e,i)=>`<details class="example" id="ex-${i}"><summary>${bn(e.total)} · ${e.ids.length} ${e.ids.length===1?'design':'designs'}</summary><div class="example-body"><dl class="fiscal-bridge">
+    <div><dt>Positive direct effects</dt><dd>${bn(e.fiscal.positiveInputs)}</dd></div>
+    <div><dt>Costs and revenue losses</dt><dd>${bn(e.fiscal.negativeInputs)}</dd></div>
+    <div><dt>Interaction deduction</dt><dd>${bn(-e.fiscal.adjustment)}</dd></div>
+    <div><dt>Historical scenario total</dt><dd>${bn(e.total)}</dd></div>
+  </dl><p class="mini">The entries use the selected central inputs for 2029. Fresh revenue under current law is unknown.</p><p>Low to high input: ${bn(e.low)} to ${bn(e.high)}.${e.fixedBloc?' Common bloc: '+esc(bloc(e.fixedBloc))+'.':''}</p><ul>${e.ids.map((id,j)=>`<li>${esc(optionBy.get(id)?.title??id)} · ${bn(optionBy.get(id)?.million)}${e.fixedBloc?'':' · '+esc(bloc(e.blocs[j]))}</li>`).join('')}</ul></div></details>`).join(''):'<p class="section-note">There is no non-empty example under these assumptions.</p>';
 }
 function render(){
   const opened=[...document.querySelectorAll('details[id][open]')].map(e=>e.id),focus=document.activeElement?.id;
@@ -184,6 +189,7 @@ function updateCurrent() {
 }
 
 function updateTarget() {
+  $('open-flex').href = target === 13000 ? './flex.html?target=13' : './flex.html';
   document.querySelectorAll('input[name="target"]').forEach(input => {
     input.checked = Number(input.value) === target;
   });

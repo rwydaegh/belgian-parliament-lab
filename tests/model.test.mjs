@@ -119,3 +119,16 @@ test('direct package/subset enumeration agrees with the intersection shortcut', 
     }
   }
 });
+
+test('example totals expose positive effects, costs and the interaction deduction', () => {
+  const result = run([a,d],{target:2960,interactionPct:20});
+  const combined = result.shifting.examples.find(x=>x.ids.length===2);
+  assert.deepEqual(combined.fiscal,{positiveInputs:6200,negativeInputs:-2000,adjustment:1240});
+  assert.equal(combined.total,2960);
+  for (const mode of ['government','fixed','shifting']) {
+    for (const e of result[mode].examples) {
+      assert.equal(e.total,e.fiscal.positiveInputs+e.fiscal.negativeInputs-e.fiscal.adjustment);
+      if (e.ids.length===1) assert.equal(e.fiscal.adjustment,0);
+    }
+  }
+});

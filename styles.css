@@ -32,3 +32,15 @@
   .view-nav a {padding:7px 9px; font-size:.84rem}
   #target-control span {padding:4px 8px}
 }
+
+.lab-links {display:flex;flex-wrap:wrap;gap:.45rem 1.5rem;border-top:1px solid var(--line);margin:1rem 0 2rem;padding-top:1rem;font-size:.92rem}
+.fiscal-bridge {max-width:28rem;margin:.75rem 0;font-variant-numeric:tabular-nums}
+.fiscal-bridge div {display:flex;justify-content:space-between;gap:1rem}
+.fiscal-bridge div:last-child {border-top:1px solid var(--line);margin-top:.25rem;padding-top:.25rem;font-weight:650}
+.fiscal-bridge dd {margin:0}
+.method-page {max-width:52rem;margin:auto;padding-block:2rem}
+.method-page h1 {font:500 clamp(2.2rem,6vw,4rem)/1.07 var(--serif);letter-spacing:-.04em;margin:.4rem 0 1.1rem}
+.method-page h2 {font:500 1.7rem/1.2 var(--serif);margin:1.55rem 0 .45rem}
+.method-page p {margin:.55rem 0 .95rem}
+.method-page .fold > summary {font-weight:600}
+.method-page .fold p {max-width:70ch}

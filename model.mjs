@@ -122,8 +122,12 @@ export function analyze(parties, options, inputs = {}) {
     if (!criteria.length) return;
     const fixedMask = mode === 'government' ? government : common;
     const fixedBloc = mode === 'shifting' ? null : chamber.codesFor(fixedMask);
+    const positiveInputs = selected.reduce((sum, o) => sum + Math.max(o.million, 0), 0);
+    const negativeInputs = selected.reduce((sum, o) => sum + Math.min(o.million, 0), 0);
+    const adjustment = positiveInputs + negativeInputs - total;
     const example = {
       ids: selected.map(o => o.id), total, low, high, fixedBloc,
+      fiscal: {positiveInputs, negativeInputs, adjustment},
       blocs: selected.map(o => fixedBloc ?? chamber.codesFor(o.mask)),
     };
     for (const key of criteria) examples[key] = example;
