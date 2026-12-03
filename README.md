@@ -1,5 +1,7 @@
 # Belgian Parliament Lab
 
+[Open the live experiment](https://robinwydaeghe.com/belgian-parliament-lab/)
+
 A browser-based political science experiment with Belgium’s 150 Chamber seats from 9 June 2024. Can more packages reach an annual €10 billion improvement if the majority can change from one measure to the next?
 
 The fiscal experiment replays a selection of federal party proposals against the Federal Planning Bureau’s February 2024 projection. It uses their direct 2029 effects in millions of 2024 euros, subject to the source fiche conventions. The €10 billion threshold uses the same units. The exercise does not estimate an additional €10 billion available to the federal government today. See the [current budget and overlap notes](data/baseline.md).

@@ -1,6 +1,6 @@
 # Which €10 billion?
 
-Research cut-off: 3 December 2026. Amounts below are billions of euros unless specified.
+Research cut-off: 3 December 2026, 13:15 Brussels time. Amounts below are billions of euros unless specified.
 
 | Measure | Year and perimeter | What it measures |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ The 2025–29 agreement commits N-VA, MR, Les Engagés, Vooruit and CD&V to a jo
 
 On 23 November the Palace reported no decisive agreement on the budget. On 24 November Belga reported political agreement to broaden the negotiating exercise to €13bn. This report does not establish a common measure list or an annual, net, structural saving of €13bn. In the 26 November plenary, MPs discussed several totals. The budget minister said negotiations would resume on the basis of the updated monitoring figures. [Palace statement](https://www.monarchie.be/fr/agenda/audience-du-premier-ministre-59) · [Belga report](https://www.lalibre.be/belgique/politique-belge/2026/11/24/crise-gouvernementale-les-presidents-de-partis-daccord-pour-elargir-leffort-budgetaire-a-13-milliards-deuros-PT6BQNMZKBCVNNFOXGPQA5WW4I/) · [Chamber proceedings, questions 11–12](https://www.lachambre.be/doc/PCRI/pdf/56/ip152.pdf).
 
-On 1 December the Chamber’s finance committee adopted the provisional financing bill filed on 25 November. It covers the start of 2027. The December budget negotiations remained open at the research cut-off. The later issue votes in the lab imply neither passage of a complete budget nor confidence in an executive. [Chamber dossier 56K1912](https://www.lachambre.be/FLWB/html/56/F/56K1912.html) · [Chamber’s 2027 budget documents](https://www.lachambre.be/kvvcr/showpage.cfm?language=nl&section=/pri/budget&story=2027-budget.xml).
+On 1 December the Chamber’s finance committee adopted the provisional financing bill filed on 25 November. It covers the start of 2027. On 3 December the five majority parties resumed negotiations. At the research cut-off no agreement on a full 2027 budget had been verified. The later issue votes in the lab imply neither passage of a complete budget nor confidence in an executive. [Chamber dossier 56K1912](https://www.lachambre.be/FLWB/html/56/F/56K1912.html) · [Chamber’s 2027 budget documents](https://www.lachambre.be/kvvcr/showpage.cfm?language=nl&section=/pri/budget&story=2027-budget.xml) · [Belga reporting from the 3 December meeting](https://www.lalibre.be/belgique/politique-belge/2026/12/03/cest-tout-ou-rien-la-nouvelle-reunion-pour-sortir-de-la-crise-gouvernementale-debute-C4SYZOUM5JCVXDOK6TLMHHKNFQ/).
 
 Party statements illustrate why a single position cannot settle a package vote. Vooruit publicly linked index protection and a contribution from wealthy households on 25 November. Les Engagés had proposed a progressive annual levy on financial wealth above €500,000, excluding real estate. Each statement concerns a particular design. Neither proves bilateral agreement on rates, tax bases or a complete budget. [Vooruit](https://nieuws.vooruit.org/vooruit-conner-rousseau-begroting-miljonairsbijdrage-index-akkoord) · [Les Engagés](https://www.lesengages.be/actualite/une-contribution-progressive-sur-les-grands-patrimoines-financiers-pour-un-effort-collectif-juste/).
 
