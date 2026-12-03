@@ -1,0 +1,4886 @@
+[
+  {
+    "party": "CDV",
+    "id": 101,
+    "title": "Digitale belasting vanaf 2025",
+    "axis": "corporate",
+    "annual": [
+      70,
+      70,
+      70,
+      70,
+      70
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=3",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 102,
+    "title": "Lastenverlaging op arbeid - luik sociale werkbonus",
+    "axis": "labour",
+    "annual": [
+      -400,
+      -500,
+      -600,
+      -600,
+      -600
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 103,
+    "title": "Lastenverlaging op arbeid - luik uitdoving bijzondere bijdrage sociale zekerheid",
+    "axis": "labour",
+    "annual": [
+      -617,
+      -1234,
+      -1234,
+      -1234,
+      -1234
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 104,
+    "title": "Lastenverlaging op arbeid - luik hervorming belastingschijven",
+    "axis": "labour",
+    "annual": [
+      -4417,
+      -4873,
+      -5649,
+      -5649,
+      -5649
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 105,
+    "title": "De opheffing van het Belgische binnenlands bankgeheim",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=22",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 106,
+    "title": "Een duidelijk kader voor het gebruik van onrechtmatig verkregen bewijsmateriaal",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=23",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 107,
+    "title": "Datamining toestaan op het CAP om fraude vlugger te ontdekken",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=24",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 201,
+    "title": "Beperking langdurige werkloosheidsuitkering",
+    "axis": "employment",
+    "annual": [
+      1596,
+      1596,
+      1596,
+      1596,
+      1596
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 202,
+    "title": "Vrije instroom in sociale economie (extra arbeidsplaatsen)",
+    "axis": "employment",
+    "annual": [
+      -28,
+      -56,
+      -84,
+      -112,
+      -140
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=8",
+    "level": "subnational"
+  },
+  {
+    "party": "CDV",
+    "id": 203,
+    "title": "Versterking geestelijke gezondheidszorg",
+    "axis": "health",
+    "annual": [
+      -50,
+      -50,
+      -75,
+      -75,
+      -100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=9",
+    "level": "unresolved"
+  },
+  {
+    "party": "CDV",
+    "id": 204,
+    "title": "Versterking re-integratie langdurig zieken",
+    "axis": "employment",
+    "annual": [
+      243,
+      305,
+      383,
+      474,
+      574
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=10",
+    "level": "unresolved"
+  },
+  {
+    "party": "CDV",
+    "id": 301,
+    "title": "Versterking inkomensgerelateerde kinderopvang",
+    "axis": "other",
+    "annual": [
+      -73,
+      -145,
+      -218,
+      -382,
+      -730
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=11",
+    "level": "subnational"
+  },
+  {
+    "party": "CDV",
+    "id": 401,
+    "title": "Sociale akkoorden op federaal niveau in de gezondheidssector",
+    "axis": "health",
+    "annual": [
+      0,
+      -40,
+      -80,
+      -120,
+      -160
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 402,
+    "title": "Sociale akkoorden op Vlaams niveau in de gezondheidssector",
+    "axis": "health",
+    "annual": [
+      0,
+      -80,
+      -160,
+      -240,
+      -320
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=13",
+    "level": "subnational"
+  },
+  {
+    "party": "CDV",
+    "id": 501,
+    "title": "Investering in O&O: onderzoeksinfrastructuur, Einsteintelescoop,…",
+    "axis": "other",
+    "annual": [
+      -250,
+      -300,
+      -350,
+      -450,
+      -500
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=14",
+    "level": "unresolved"
+  },
+  {
+    "party": "CDV",
+    "id": 601,
+    "title": "Beperken van het aantal opvangplaatsen voor asielzoekers",
+    "axis": "international",
+    "annual": [
+      185,
+      451,
+      451,
+      451,
+      451
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 602,
+    "title": "Efficiëntere overheid",
+    "axis": "administration",
+    "annual": [
+      240,
+      240,
+      240,
+      240,
+      240
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=16",
+    "level": "mixed"
+  },
+  {
+    "party": "CDV",
+    "id": 701,
+    "title": "Defensie: lokale verankering in Federale Participatie- en Investeringsmaatschappij",
+    "axis": "defence",
+    "annual": [
+      -167,
+      -167,
+      -167,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "CDV",
+    "id": 702,
+    "title": "Overheidsinvesteringen in infrastructuur: ziekenhuizen en scholenbouw",
+    "axis": "other",
+    "annual": [
+      -50,
+      -100,
+      -150,
+      -250,
+      -300
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=18",
+    "level": "mixed"
+  },
+  {
+    "party": "CDV",
+    "id": 703,
+    "title": "Investeringen in het kader van de modal shift (openbaar vervoer, fietsinfrastructuur, voetpaden,…)",
+    "axis": "other",
+    "annual": [
+      -300,
+      -300,
+      -300,
+      -300,
+      -300
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=19",
+    "level": "mixed"
+  },
+  {
+    "party": "CDV",
+    "id": 801,
+    "title": "Stimuleren van burgers om te investeren in hernieuwbare energiebronnen e.d. (uitbreiding Mijn VerbouwLening)",
+    "axis": "other",
+    "annual": [
+      -100,
+      -100,
+      -150,
+      -150,
+      -150
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=20",
+    "level": "subnational"
+  },
+  {
+    "party": "CDV",
+    "id": 802,
+    "title": "Stimuleren van burgers om te investeren in hernieuwbare energiebronnen e.d. (hervorming sociaal tarief maar breder)",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=25",
+    "level": "unresolved"
+  },
+  {
+    "party": "CDV",
+    "id": 803,
+    "title": "Investering in klimaatadaptatie en versnelde transitie naar een energiezuinig gebouwenpark om klimaatdoelstellingen te halen",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=26",
+    "level": "unresolved"
+  },
+  {
+    "party": "CDV",
+    "id": 804,
+    "title": "In samenwerking met PMV zetten we innovatieve financieringsmechanismes en waarborgregelingen op. We werken een steunformule van “contracts for difference” uit die de competitiviteitstrijd met de buurlanden aangaat. Dit moet investeringen in hernieuwbare energie aantrekken.",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=27",
+    "level": "subnational"
+  },
+  {
+    "party": "CDV",
+    "id": 805,
+    "title": "Inzetten op groene obligatieleningen door Fluvius (cfr. staatsbon)",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=28",
+    "level": "subnational"
+  },
+  {
+    "party": "DEFI",
+    "id": 101,
+    "title": "Augmenter la progressivité de l'impôt en modifiant les tranches d'imposition",
+    "axis": "labour",
+    "annual": [
+      -10176,
+      -10176,
+      -10176,
+      -10176,
+      -10176
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=3",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 102,
+    "title": "Supprimer progressivement les niches fiscales à l'IPP (voitures de société, écochèques et chèques-repas)",
+    "axis": "labour",
+    "annual": [
+      238,
+      476,
+      1663,
+      2910,
+      4459
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 103,
+    "title": "Augmenter la majoration de la quotité exemptée d'impôt pour chaque enfant à charge de 2 500 euros",
+    "axis": "labour",
+    "annual": [
+      -3521,
+      -3521,
+      -3521,
+      -3521,
+      -3521
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 104,
+    "title": "Supprimer progressivement par année le quotient conjugal",
+    "axis": "labour",
+    "annual": [
+      98,
+      196,
+      294,
+      392,
+      491
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 105,
+    "title": "Globalisation des revenus financiers et taxation des loyers réels",
+    "axis": "capital",
+    "annual": [
+      6369,
+      6369,
+      6369,
+      6369,
+      6369
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 106,
+    "title": "Augmenter le seuil de rémunération du dirigeant d'entreprise (60 000 euros)",
+    "axis": "corporate",
+    "annual": [
+      13,
+      13,
+      13,
+      13,
+      13
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 201,
+    "title": "Allonger le congé de maternité à 21 semaines",
+    "axis": "employment",
+    "annual": [
+      0,
+      0,
+      -716,
+      -716,
+      -716
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 202,
+    "title": "Suppression du délai de 7 jours en cas d'incapacité de travail (indépendants)",
+    "axis": "employment",
+    "annual": [
+      -16,
+      -16,
+      -16,
+      -16,
+      -16
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 203,
+    "title": "Prolonger la mesure des heures supplémentaires de relance exonérées de cotisations sociales et de précompte professionnel",
+    "axis": "labour",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 204,
+    "title": "Doubler le nombre de chômeurs en formation",
+    "axis": "employment",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=21",
+    "level": "unresolved"
+  },
+  {
+    "party": "DEFI",
+    "id": 301,
+    "title": "Supprimer le statut du cohabitant",
+    "axis": "other",
+    "annual": [
+      -2045,
+      -2045,
+      -2045,
+      -2045,
+      -2045
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=12",
+    "level": "unresolved"
+  },
+  {
+    "party": "DEFI",
+    "id": 401,
+    "title": "Augmenter le budget prévention en soins de santé à hauteur de 3 % contre 1,7 % actuellement à partir de 2025",
+    "axis": "health",
+    "annual": [
+      -464,
+      -464,
+      -464,
+      -464,
+      -464
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=13",
+    "level": "subnational"
+  },
+  {
+    "party": "DEFI",
+    "id": 402,
+    "title": "Créer un mécanisme d'intervention majorée lié aux revenus (pas de paiement de ticket modérateur)",
+    "axis": "health",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=22",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 501,
+    "title": "Exonérer à 85 % le précompte professionnel pour les chercheurs pour stimuler la R&D",
+    "axis": "labour",
+    "annual": [
+      -92,
+      -92,
+      -92,
+      -92,
+      -92
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 601,
+    "title": "Augmenter le remboursement de l'Etat fédéral à hauteur de 95% du RIS pour le financement des CPAS",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=15",
+    "level": "mixed"
+  },
+  {
+    "party": "DEFI",
+    "id": 602,
+    "title": "Prise en charge à hauteur de 30 % par l'Etat fédéral pour les zones de secours",
+    "axis": "defence",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=16",
+    "level": "mixed"
+  },
+  {
+    "party": "DEFI",
+    "id": 701,
+    "title": "Transfert budgétaire d'une clé 50/50 (au lieu de 60/40) pour les investissements SNCB",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 702,
+    "title": "Rénovation complète des établissements pénitentiaires",
+    "axis": "defence",
+    "annual": [
+      0,
+      -65,
+      -65,
+      -65,
+      -65
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=18",
+    "level": "federal"
+  },
+  {
+    "party": "DEFI",
+    "id": 801,
+    "title": "Prolongement de l'exploitation des réacteurs nucléaires actuellement en service et ce dans la limite du possible",
+    "axis": "other",
+    "annual": [
+      -185,
+      -185,
+      -185,
+      -185,
+      -185
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/DEFI.pdf#page=19",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 101,
+    "title": "Augmentation des bas et moyens salaires jusqu’à 350 euros nets",
+    "axis": "labour",
+    "annual": [
+      -3018,
+      -3018,
+      -3018,
+      -3018,
+      -3018
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 102,
+    "title": "Globalisation des revenus du travail et du capital",
+    "axis": "capital",
+    "annual": [
+      6369,
+      6369,
+      6369,
+      6369,
+      6369
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 103,
+    "title": "Contribution des gros patrimoines nets supérieurs à 1 million d’euros",
+    "axis": "capital",
+    "annual": [
+      3658,
+      3658,
+      3658,
+      3658,
+      3658
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 104,
+    "title": "Imposition des plus-values sur revente d’actions",
+    "axis": "capital",
+    "annual": [
+      1754,
+      1754,
+      1754,
+      1754,
+      1754
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 105,
+    "title": "Suppression de l’avantage fiscal lié à la voiture salaire et à la carte carburant",
+    "axis": "labour",
+    "annual": [
+      3410,
+      4039,
+      4595,
+      4684,
+      5213
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 106,
+    "title": "Instauration d’un prélèvement kilométrique intelligent en Belgique",
+    "axis": "consumption",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=9",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 107,
+    "title": "Imposition des géants du numérique",
+    "axis": "corporate",
+    "annual": [
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 108,
+    "title": "Glissement fiscal des accises vers les produits énergétiques polluants",
+    "axis": "consumption",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 109,
+    "title": "Taxation du kérosène",
+    "axis": "consumption",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=31",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 110,
+    "title": "Donner plus de moyens à l’administration fiscale et à la justice",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=32",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 111,
+    "title": "Garantir la transparence et l’accès aux informations pour rendre la lutte contre la fraude fiscale plus efficace et en particulier vis-à-vis des paradis fiscaux",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=33",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 112,
+    "title": "Lutter plus efficacement contre la fraude à la TVA et d’autres pratiques spécifiques",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=34",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 201,
+    "title": "Baisse des cotisations sociales ciblée sur les bas et moyens salaires",
+    "axis": "labour",
+    "annual": [
+      -2000,
+      -2000,
+      -2000,
+      -2000,
+      -2000
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 202,
+    "title": "Augmentation du salaire minimum fixé à 60% du salaire médian",
+    "axis": "employment",
+    "annual": [
+      -29,
+      -29,
+      -29,
+      -29,
+      -29
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=13",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 203,
+    "title": "Augmentation du salaire minimum fixé à 60% du salaire médian : volet bonus à l'emploi",
+    "axis": "labour",
+    "annual": [
+      -2382,
+      -1948,
+      -1795,
+      -1795,
+      -1795
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 204,
+    "title": "Réduction collective et concertée du temps de travail",
+    "axis": "employment",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=35",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 301,
+    "title": "Individualisation des droits sociaux via la suppression du statut de cohabitant",
+    "axis": "other",
+    "annual": [
+      -2045,
+      -2045,
+      -2045,
+      -2045,
+      -2045
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 302,
+    "title": "Augmentation des allocations sociales à 110% du seuil de pauvreté",
+    "axis": "other",
+    "annual": [
+      -2043,
+      -2942,
+      -3392,
+      -3392,
+      -4303
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 401,
+    "title": "Revalorisation des salaires du personnel soignant",
+    "axis": "health",
+    "annual": [
+      -350,
+      -350,
+      -350,
+      -350,
+      -350
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 501,
+    "title": "Soutien complémentaire au développement de l’économie circulaire",
+    "axis": "other",
+    "annual": [
+      -200,
+      -200,
+      -200,
+      -200,
+      -200
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=18",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 502,
+    "title": "Renforcement de la déduction fiscale pour investissements verts",
+    "axis": "corporate",
+    "annual": [
+      -100,
+      -100,
+      -100,
+      -100,
+      -100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=19",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 503,
+    "title": "Réduction supplémentaire du précompte professionnel pour les chercheurs (R&D)",
+    "axis": "labour",
+    "annual": [
+      -100,
+      -100,
+      -100,
+      -100,
+      -100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=20",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 601,
+    "title": "Réduction de 30% de la rémunération des députés et des ministres",
+    "axis": "administration",
+    "annual": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=21",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 602,
+    "title": "Augmentation de l’efficacité des services publics et de l’administration",
+    "axis": "administration",
+    "annual": [
+      190,
+      190,
+      190,
+      190,
+      190
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=22",
+    "level": "mixed"
+  },
+  {
+    "party": "ECOLO",
+    "id": 603,
+    "title": "Investissements dans la police et la justice",
+    "axis": "defence",
+    "annual": [
+      -350,
+      -350,
+      -350,
+      -350,
+      -350
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=23",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 701,
+    "title": "Programme d’investissements publics : Rénovation et isolation du bâti",
+    "axis": "other",
+    "annual": [
+      -1200,
+      -1200,
+      -1200,
+      -1200,
+      -1200
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=24",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 702,
+    "title": "Création de 5.000 places d’accueil supplémentaires pour la petite enfance",
+    "axis": "other",
+    "annual": [
+      -59,
+      -70,
+      -81,
+      -92,
+      -104
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=25",
+    "level": "subnational"
+  },
+  {
+    "party": "ECOLO",
+    "id": 703,
+    "title": "Programme d’investissements publics : Investissements pour la mobilité (SNCB, INFRABEL, STIB, TEC)",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=36",
+    "level": "mixed"
+  },
+  {
+    "party": "ECOLO",
+    "id": 801,
+    "title": "Programme d’investissements publics : Énergies renouvelables",
+    "axis": "other",
+    "annual": [
+      -821,
+      -821,
+      -821,
+      -821,
+      -821
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=26",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 802,
+    "title": "Gratuité ciblée SNCB (Jeunes, BIM, Seniors)",
+    "axis": "other",
+    "annual": [
+      -215,
+      -215,
+      -215,
+      -215,
+      -215
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=27",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 803,
+    "title": "Offrir un entretien vélo gratuit par an à l’ensemble des citoyens",
+    "axis": "other",
+    "annual": [
+      -150,
+      -150,
+      -150,
+      -150,
+      -150
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=28",
+    "level": "unresolved"
+  },
+  {
+    "party": "ECOLO",
+    "id": 804,
+    "title": "Suppression de la TVA sur les transports publics",
+    "axis": "consumption",
+    "annual": [
+      -77,
+      -77,
+      -77,
+      -77,
+      -77
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=29",
+    "level": "federal"
+  },
+  {
+    "party": "ECOLO",
+    "id": 805,
+    "title": "Lutte contre le gaspillage alimentaire",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=37",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 101,
+    "title": "Welvaartsgarantie - een bescherming tegen armoede en een bonus voor werkenden",
+    "axis": "labour",
+    "annual": [
+      -9026,
+      -9026,
+      -9026,
+      -9026,
+      -9026
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=4",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 102,
+    "title": "Lastenverlaging op arbeid - luik hogere en bredere sociale werkbonus",
+    "axis": "labour",
+    "annual": [
+      -1281,
+      -824,
+      -1913,
+      -1934,
+      -1934
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 103,
+    "title": "Lastenverlaging op arbeid - luik afschaffing bijzondere bijdrage sociale zekerheid (bbsz)",
+    "axis": "labour",
+    "annual": [
+      -1234,
+      -1234,
+      -1234,
+      -1234,
+      -1234
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 104,
+    "title": "Lastenverlaging op arbeid - luik verhoging belastingvrije som",
+    "axis": "labour",
+    "annual": [
+      -3007,
+      -3007,
+      -3007,
+      -3007,
+      -4016
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 105,
+    "title": "Een miljonairsbelasting op grote vermogens",
+    "axis": "capital",
+    "annual": [
+      2013,
+      2013,
+      2013,
+      2013,
+      2013
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 106,
+    "title": "Een meer rechtvaardige bijdrage op vermogenswinsten",
+    "axis": "capital",
+    "annual": [
+      11265,
+      11265,
+      11265,
+      11265,
+      11265
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 107,
+    "title": "Hogere belasting op de gokindustrie",
+    "axis": "consumption",
+    "annual": [
+      33,
+      34,
+      34,
+      35,
+      36
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=13",
+    "level": "subnational"
+  },
+  {
+    "party": "GROEN",
+    "id": 108,
+    "title": "Billijke bijdrage van tech giganten",
+    "axis": "corporate",
+    "annual": [
+      0,
+      140,
+      140,
+      140,
+      140
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 109,
+    "title": "Minder uitzonderingsregimes in de vennootschapsbelasting",
+    "axis": "corporate",
+    "annual": [
+      1050,
+      1050,
+      1050,
+      1050,
+      1050
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 110,
+    "title": "Aanpassing fiscale en parafiscale behandeling van componenten van alternatieve verloning: deel personenbelasting",
+    "axis": "labour",
+    "annual": [
+      1427,
+      1852,
+      2281,
+      2737,
+      3414
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 111,
+    "title": "Aanpassing fiscale en parafiscale behandeling van componenten van alternatieve verloning: deel werknemersbijdragen",
+    "axis": "labour",
+    "annual": [
+      422,
+      411,
+      481,
+      551,
+      730
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=18",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 112,
+    "title": "Aanpassing fiscale en parafiscale behandeling van componenten van alternatieve verloning: deel werkgeversbijdragen",
+    "axis": "labour",
+    "annual": [
+      780,
+      756,
+      877,
+      997,
+      1308
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=19",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 113,
+    "title": "Beperking gunstregime profvoetbalclubs",
+    "axis": "labour",
+    "annual": [
+      137,
+      137,
+      137,
+      137,
+      137
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=20",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 114,
+    "title": "Aanwervingssubsidie eerste werknemer beperken in de tijd en hoogte degressief maken",
+    "axis": "labour",
+    "annual": [
+      495,
+      495,
+      495,
+      495,
+      495
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=21",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 115,
+    "title": "Gerichte verlaging van de werkgeversbijdragen",
+    "axis": "labour",
+    "annual": [
+      -1280,
+      -1256,
+      -1377,
+      -1497,
+      -1808
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=22",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 116,
+    "title": "Meer slagkracht voor fraudebestrijding bij de bevoegde diensten",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=42",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 117,
+    "title": "Meer transparantie legt fiscale en sociale fraude bloot",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=43",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 118,
+    "title": "We dichten fiscale lekken naar belastingparadijzen",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=44",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 201,
+    "title": "Hogere minimumlonen",
+    "axis": "employment",
+    "annual": [
+      -12,
+      -12,
+      -29,
+      -29,
+      -29
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=23",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 202,
+    "title": "Responsabiliseringsbijdrage die bedrijven met disproportioneel veel langdurig zieken stimuleert om in te zetten op werkbaar werk",
+    "axis": "employment",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=24",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 301,
+    "title": "Meer solidariteit tussen de allerhoogste en lagere pensioenen",
+    "axis": "pensions",
+    "annual": [
+      167,
+      167,
+      167,
+      157,
+      157
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=25",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 401,
+    "title": "Behoud van wettelijke groeinorm van 2,5% op de begroting van de ziekteverzekering (RIZIV)",
+    "axis": "health",
+    "annual": [
+      -67,
+      260,
+      623,
+      953,
+      1244
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=26",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 402,
+    "title": "Ziektebriefje afschaffen bij kort ziekteverzuim tot 3 dagen",
+    "axis": "health",
+    "annual": [
+      40,
+      40,
+      40,
+      40,
+      40
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=27",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 501,
+    "title": "Extra investeringen in O&O",
+    "axis": "other",
+    "annual": [
+      -50,
+      -100,
+      -150,
+      -200,
+      -200
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=28",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 502,
+    "title": "Administratieve vereenvoudiging voor bedrijven",
+    "axis": "administration",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=29",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 503,
+    "title": "Transitie naar een circulaire economie: een verlaagd btw-tarief op herstellingen",
+    "axis": "consumption",
+    "annual": [
+      -29,
+      -29,
+      -29,
+      -29,
+      -29
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=30",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 601,
+    "title": "Hervorming van de partijfinanciering en vereenvoudiging federale en regionale structuren (o.a. Senaat, Brussel, provincies en intercommunales)",
+    "axis": "administration",
+    "annual": [
+      55,
+      58,
+      61,
+      64,
+      67
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=31",
+    "level": "mixed"
+  },
+  {
+    "party": "GROEN",
+    "id": 602,
+    "title": "Efficiënte overheid",
+    "axis": "administration",
+    "annual": [
+      240,
+      240,
+      240,
+      240,
+      240
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=32",
+    "level": "mixed"
+  },
+  {
+    "party": "GROEN",
+    "id": 701,
+    "title": "Grootschalig sociaal investeringsprogramma voor energiezuinige woningen",
+    "axis": "other",
+    "annual": [
+      -1400,
+      -1400,
+      -1400,
+      -1400,
+      -1400
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=33",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 801,
+    "title": "Stroomversnelling naar een hernieuwbaar elektriciteitssysteem",
+    "axis": "other",
+    "annual": [
+      -471,
+      -471,
+      -471,
+      -471,
+      -471
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=34",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 802,
+    "title": "Accijnshervorming die elektriciteit goedkoper maakt",
+    "axis": "consumption",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=35",
+    "level": "federal"
+  },
+  {
+    "party": "GROEN",
+    "id": 803,
+    "title": "Nultarief voor btw op openbaar vervoer en quasi gratis openbaar vervoer voor jongeren, ouderen en mensen die moeilijk rondkomen",
+    "axis": "consumption",
+    "annual": [
+      -292,
+      -292,
+      -292,
+      -292,
+      -292
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=36",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 804,
+    "title": "Afbouwen van fossiele subsidies transportsector en vlottere mobiliteit dankzij een sturende verkeersfiscaliteit",
+    "axis": "consumption",
+    "annual": [
+      706,
+      706,
+      981,
+      981,
+      1256
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=37",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 805,
+    "title": "Eerlijke bijdrage van de luchtvaart: diverse taksen",
+    "axis": "consumption",
+    "annual": [
+      245,
+      245,
+      245,
+      245,
+      245
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=39",
+    "level": "unresolved"
+  },
+  {
+    "party": "GROEN",
+    "id": 806,
+    "title": "Eerlijke bijdrage van de luchvaart: zakenreizen",
+    "axis": "consumption",
+    "annual": [
+      52,
+      52,
+      52,
+      52,
+      52
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=40",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 101,
+    "title": "Bonus bosseur : instauration d’un ‘bonus bosseur’ en Wallonie et à Bruxelles",
+    "axis": "labour",
+    "annual": [
+      0,
+      0,
+      -1821,
+      -1821,
+      -1821
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=4",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 102,
+    "title": "Suppression des droits de succession / introduction une taxe de 4-5% sur toutes les transmissions",
+    "axis": "capital",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=5",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 103,
+    "title": "Taxation du capital (plus-value)",
+    "axis": "capital",
+    "annual": [
+      0,
+      0,
+      2889,
+      2889,
+      2889
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 104,
+    "title": "Engagement de 3000 agents supplémentaires pour lutter contre la fraude fiscale",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=33",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 105,
+    "title": "Réduction du taux de cotisation patronale par un élargissement de son assiette aux amortissements",
+    "axis": "labour",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=34",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 201,
+    "title": "Droit à la démission",
+    "axis": "employment",
+    "annual": [
+      -41,
+      45,
+      61,
+      61,
+      61
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 202,
+    "title": "Crèches : Augmentation des places d’accueil",
+    "axis": "other",
+    "annual": [
+      -489,
+      -568,
+      -647,
+      -726,
+      -805
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=8",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 203,
+    "title": "100 heures d’aides à domicile à la naissance",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      -144,
+      -144,
+      -144
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=9",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 204,
+    "title": "Réintégration des malades de longue durée",
+    "axis": "employment",
+    "annual": [
+      14,
+      77,
+      155,
+      245,
+      346
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=10",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 205,
+    "title": "Droit à l’emploi",
+    "axis": "employment",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=35",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 301,
+    "title": "Individualisation des droits sociaux",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      -390,
+      -390,
+      -390
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 302,
+    "title": "Allocations familiales à 300 euros : Réforme de l’exonération fiscale pour les enfants à charge",
+    "axis": "labour",
+    "annual": [
+      0,
+      1341,
+      1561,
+      1773,
+      1983
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 303,
+    "title": "Allocations familiales à 300 euros - Wallonie",
+    "axis": "other",
+    "annual": [
+      0,
+      -347,
+      -403,
+      -461,
+      -521
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=13",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 304,
+    "title": "Allocations familiales à 300 euros - Bruxelles",
+    "axis": "other",
+    "annual": [
+      0,
+      -166,
+      -189,
+      -212,
+      -233
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=14",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 401,
+    "title": "Norme de croissance santé : 3.5%",
+    "axis": "health",
+    "annual": [
+      -438,
+      -504,
+      -558,
+      -669,
+      -845
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 402,
+    "title": "Fin des quota Inami",
+    "axis": "health",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 403,
+    "title": "Doubler la part allouée à la promotion de la santé et prévention dans le PIB",
+    "axis": "health",
+    "annual": [
+      -107,
+      -268,
+      -537,
+      -1073,
+      -1073
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=17",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 404,
+    "title": "Assurance autonomie",
+    "axis": "health",
+    "annual": [
+      0,
+      -85,
+      -225,
+      -295,
+      -295
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=18",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 601,
+    "title": "Justice : remplir les cadres",
+    "axis": "defence",
+    "annual": [
+      -4,
+      -8,
+      -12,
+      -16,
+      -20
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=19",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 602,
+    "title": "Police : 3684 engagements",
+    "axis": "defence",
+    "annual": [
+      -4,
+      -60,
+      -114,
+      -169,
+      -238
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=20",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 603,
+    "title": "Réforme des pouvoirs locaux: Indexation automatique des dotations aux zones de secours",
+    "axis": "defence",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=21",
+    "level": "mixed"
+  },
+  {
+    "party": "LE",
+    "id": 604,
+    "title": "Réforme des pouvoirs locaux: Amener à un seuil 50/50 le financement fédéral/local des zones de secours (dotations)",
+    "axis": "defence",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=22",
+    "level": "mixed"
+  },
+  {
+    "party": "LE",
+    "id": 605,
+    "title": "Budget base zéro : pouvoir fédéral",
+    "axis": "administration",
+    "annual": [
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=23",
+    "level": "federal"
+  },
+  {
+    "party": "LE",
+    "id": 606,
+    "title": "Budget base zéro : Région de Bruxelles-Capitale et Commissions communautaires",
+    "axis": "administration",
+    "annual": [
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=24",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 607,
+    "title": "Budget base zéro : Région wallonne",
+    "axis": "administration",
+    "annual": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=25",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 608,
+    "title": "Budget base zéro : Communauté française",
+    "axis": "administration",
+    "annual": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=26",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 701,
+    "title": "Barème enseignant 401 et augmentation du temps de travail",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      -12,
+      -25,
+      -40
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=27",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 702,
+    "title": "Pool remplaçants",
+    "axis": "other",
+    "annual": [
+      -13,
+      -13,
+      -13,
+      -13,
+      -13
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=28",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 703,
+    "title": "Refinancement enseignement supérieur",
+    "axis": "other",
+    "annual": [
+      -50,
+      -100,
+      -150,
+      -200,
+      -250
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=29",
+    "level": "subnational"
+  },
+  {
+    "party": "LE",
+    "id": 704,
+    "title": "Isolation : Forfait 'Trois zéros'",
+    "axis": "other",
+    "annual": [
+      -101,
+      -339,
+      -570,
+      -793,
+      -1010
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=30",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 801,
+    "title": "Maintien des 4GW de nucléaire dans le mix énergétique",
+    "axis": "other",
+    "annual": [
+      -185,
+      -185,
+      -185,
+      -185,
+      -185
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=31",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 802,
+    "title": "Mix énergétique : développement des 'quatre quarts'",
+    "axis": "other",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=37",
+    "level": "unresolved"
+  },
+  {
+    "party": "LE",
+    "id": 803,
+    "title": "Taxation du kérosène et fiouls lourds (avions et bateaux)",
+    "axis": "consumption",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=38",
+    "level": "unresolved"
+  },
+  {
+    "party": "MR",
+    "id": 101,
+    "title": "Rehausser la quotité exemptée d’impôt au niveau du revenu d’intégration sociale (RIS)",
+    "axis": "labour",
+    "annual": [
+      -1979,
+      -4063,
+      -6110,
+      -8158,
+      -10210
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=3",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 102,
+    "title": "Une augmentation des salaires nets grâce à la suppression de la cotisation spéciale de sécurité sociale",
+    "axis": "labour",
+    "annual": [
+      0,
+      0,
+      -1234,
+      -1234,
+      -1234
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 201,
+    "title": "Des allocations de chômage limitées à deux ans",
+    "axis": "employment",
+    "annual": [
+      0,
+      1478,
+      1478,
+      1478,
+      1478
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 202,
+    "title": "Extension de l'application des titres-services à la garde et au transport des enfants en Région wallonne",
+    "axis": "employment",
+    "annual": [
+      -33,
+      -33,
+      -33,
+      -33,
+      -33
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=6",
+    "level": "subnational"
+  },
+  {
+    "party": "MR",
+    "id": 203,
+    "title": "Extension de l'application des titres-services à la garde et au transport des enfants en Région de Bruxelles-Capitale",
+    "axis": "employment",
+    "annual": [
+      -13,
+      -13,
+      -13,
+      -13,
+      -13
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=7",
+    "level": "subnational"
+  },
+  {
+    "party": "MR",
+    "id": 204,
+    "title": "Bonus d’activité pour tous les travailleurs qui gagnent moins de 4.500 € brut par mois",
+    "axis": "labour",
+    "annual": [
+      -509,
+      -990,
+      -1452,
+      -1895,
+      -2298
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=8",
+    "level": "unresolved"
+  },
+  {
+    "party": "MR",
+    "id": 205,
+    "title": "Extension du cadre des flexi-jobs à l'ensemble des secteurs de l'économie",
+    "axis": "employment",
+    "annual": [
+      107,
+      107,
+      107,
+      107,
+      107
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 206,
+    "title": "Un droit encadré à un soutien en cas de démission",
+    "axis": "employment",
+    "annual": [
+      20,
+      145,
+      169,
+      169,
+      169
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 301,
+    "title": "La revalorisation des pensions des indépendants",
+    "axis": "pensions",
+    "annual": [
+      -1,
+      -2,
+      -3,
+      -4,
+      -6
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 302,
+    "title": "L’instauration d’une pension à mi-temps",
+    "axis": "pensions",
+    "annual": [
+      -16,
+      -31,
+      -31,
+      -31,
+      -31
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 303,
+    "title": "Une revalorisation du travail effectif dans le calcul de la pension minimum",
+    "axis": "pensions",
+    "annual": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 401,
+    "title": "Une valorisation des capacités des malades de longue durée",
+    "axis": "employment",
+    "annual": [
+      38,
+      75,
+      113,
+      151,
+      190
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 402,
+    "title": "La revalorisation de la médecine générale, à travers la reconnaissance de l’importance du temps passé avec le patient",
+    "axis": "health",
+    "annual": [
+      -18,
+      -18,
+      -18,
+      -18,
+      -18
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 501,
+    "title": "Une réduction de l’impôt des sociétés pour les PME",
+    "axis": "corporate",
+    "annual": [
+      -710,
+      -710,
+      -710,
+      -710,
+      -710
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 502,
+    "title": "Un soutien à l’embauche dans les PME à travers un amortissement du capital humain",
+    "axis": "corporate",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=18",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 503,
+    "title": "La réduction du taux facial des cotisations patronales à 20 % pour les salaires les plus bas au sein de chaque entreprise",
+    "axis": "labour",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=30",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 601,
+    "title": "Réduction des frais de fonctionnement du Pouvoir fédéral et de la Sécurité sociale",
+    "axis": "administration",
+    "annual": [
+      20,
+      40,
+      60,
+      80,
+      100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=19",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 602,
+    "title": "Réduction des frais de fonctionnement de la Région de Bruxelles-Capitale et des commissions communautaires",
+    "axis": "administration",
+    "annual": [
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=20",
+    "level": "subnational"
+  },
+  {
+    "party": "MR",
+    "id": 603,
+    "title": "Réduction des frais de fonctionnement de la Région wallonne",
+    "axis": "administration",
+    "annual": [
+      4,
+      8,
+      12,
+      16,
+      20
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=21",
+    "level": "subnational"
+  },
+  {
+    "party": "MR",
+    "id": 604,
+    "title": "Réduction des frais de fonctionnement de la Communauté française",
+    "axis": "administration",
+    "annual": [
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=22",
+    "level": "subnational"
+  },
+  {
+    "party": "MR",
+    "id": 605,
+    "title": "Un renforcement des moyens humains et financiers de la police",
+    "axis": "defence",
+    "annual": [
+      -20,
+      -40,
+      -60,
+      -80,
+      -100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=23",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 606,
+    "title": "Réduction du nombre de mandataires à tous les niveaux de pouvoir",
+    "axis": "administration",
+    "annual": [
+      18,
+      18,
+      18,
+      18,
+      18
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=24",
+    "level": "mixed"
+  },
+  {
+    "party": "MR",
+    "id": 701,
+    "title": "La rénovation de nos palais de justice",
+    "axis": "defence",
+    "annual": [
+      -40,
+      -40,
+      -40,
+      -40,
+      -40
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=25",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 702,
+    "title": "Accroissement des dépenses de Défense afin d'atteindre 2% du PIB dans un horizon de 10 ans",
+    "axis": "defence",
+    "annual": [
+      -277,
+      -554,
+      -831,
+      -1108,
+      -1385
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=26",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 801,
+    "title": "La prolongation de nos réacteurs nucléaires",
+    "axis": "other",
+    "annual": [
+      -185,
+      -185,
+      -185,
+      -185,
+      -185
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=27",
+    "level": "federal"
+  },
+  {
+    "party": "MR",
+    "id": 802,
+    "title": "Un soutien fiscal pour soutenir l’amélioration de la performance énergétique du logement",
+    "axis": "other",
+    "annual": [
+      -1354,
+      -1354,
+      -1354,
+      -1354,
+      -1354
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=28",
+    "level": "unresolved"
+  },
+  {
+    "party": "NVA",
+    "id": 101,
+    "title": "We vergroten het verschil werken en niet-werken door de belasting op arbeid te verlagen",
+    "axis": "labour",
+    "annual": [
+      -1234,
+      -1234,
+      -1234,
+      -1234,
+      -1234
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 102,
+    "title": "De aftrek voor kinderopvang gaat naar 100%",
+    "axis": "labour",
+    "annual": [
+      -22,
+      -131,
+      -241,
+      -241,
+      -241
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 103,
+    "title": "We verhogen de taks op nationaliteitsverkrijging",
+    "axis": "international",
+    "annual": [
+      136,
+      136,
+      136,
+      136,
+      136
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 104,
+    "title": "We ondersteunen zelfstandigen met een ondernemersaftrek en een hogere investeringsaftrek",
+    "axis": "corporate",
+    "annual": [
+      -220,
+      -240,
+      -260,
+      -280,
+      -400
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 105,
+    "title": "We schrappen belastingaftrekken voor niet-actieven",
+    "axis": "labour",
+    "annual": [
+      458,
+      458,
+      458,
+      458,
+      458
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 106,
+    "title": "We verlagen de subsidies voor fossiele brandstoffen",
+    "axis": "consumption",
+    "annual": [
+      40,
+      80,
+      120,
+      160,
+      200
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 107,
+    "title": "We harmoniseren het loonbegrip van aandelenopties via een bijdrage",
+    "axis": "labour",
+    "annual": [
+      120,
+      120,
+      120,
+      120,
+      120
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 108,
+    "title": "We hervormen de DBI-aftrek",
+    "axis": "corporate",
+    "annual": [
+      410,
+      410,
+      410,
+      410,
+      410
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 109,
+    "title": "We streven naar betaalbaar wonen door de BTW op sloop- en heropbouw te verlagen",
+    "axis": "consumption",
+    "annual": [
+      -234,
+      -234,
+      -234,
+      -234,
+      -234
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 201,
+    "title": "We schaffen de inschakelingsuitkeringen geleidelijk af",
+    "axis": "employment",
+    "annual": [
+      25,
+      25,
+      25,
+      25,
+      25
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=13",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 202,
+    "title": "We schaffen het Stelsel van Werkloosheid met Bedrijfstoeslag (SWT) geleidelijk af",
+    "axis": "employment",
+    "annual": [
+      32,
+      67,
+      83,
+      99,
+      95
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 203,
+    "title": "We beperken de werkloosheidsuitkering in de tijd",
+    "axis": "employment",
+    "annual": [
+      0,
+      2490,
+      2490,
+      2490,
+      2490
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 301,
+    "title": "We voorzien een bijdrage van de allerhoogste pensioenen",
+    "axis": "pensions",
+    "annual": [
+      276,
+      532,
+      817,
+      817,
+      841
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 302,
+    "title": "We schrappen de pensioenbonus",
+    "axis": "pensions",
+    "annual": [
+      80,
+      237,
+      249,
+      328,
+      359
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 303,
+    "title": "We besteden alleen het gedeelte van pensioenen uit de welvaartsenveloppe",
+    "axis": "pensions",
+    "annual": [
+      243,
+      487,
+      732,
+      983,
+      1240
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=18",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 304,
+    "title": "We hervormen het leefloon zodat de kloof tussen werken en niet-werken groter wordt",
+    "axis": "other",
+    "annual": [
+      412,
+      441,
+      458,
+      485,
+      507
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=19",
+    "level": "mixed"
+  },
+  {
+    "party": "NVA",
+    "id": 305,
+    "title": "De verblijfsvoorwaarden en de controle om aanspraak te maken op IGO worden opnieuw verstrengd",
+    "axis": "pensions",
+    "annual": [
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=20",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 401,
+    "title": "We brengen de uitgaven gezondheidszorg meer in lijn met de economische groei",
+    "axis": "health",
+    "annual": [
+      675,
+      1767,
+      2918,
+      3719,
+      4537
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=21",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 402,
+    "title": "We schaffen het stelsel van verplicht ziektepensioen voor statutaire ambtenaren af",
+    "axis": "pensions",
+    "annual": [
+      52,
+      107,
+      158,
+      207,
+      252
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=22",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 403,
+    "title": "We willen langdurige arbeidsongeschiktheid vermijden en de re-integratie van langdurig zieken/invaliden in de arbeidsmarkt bevorderen",
+    "axis": "employment",
+    "annual": [
+      292,
+      432,
+      562,
+      684,
+      796
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=23",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 501,
+    "title": "We verhogen de productiviteit van de economie door het versoepelen van de regels rond e-commerce, openingsuren/zondagsopening, flexi-jobs,…",
+    "axis": "employment",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=25",
+    "level": "unresolved"
+  },
+  {
+    "party": "NVA",
+    "id": 601,
+    "title": "We verminderen subsidies op federaal niveau en bouwen taken af",
+    "axis": "other",
+    "annual": [
+      824,
+      821,
+      887,
+      989,
+      1291
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=26",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 602,
+    "title": "Besparing op de werkingskosten van de overheid",
+    "axis": "administration",
+    "annual": [
+      151,
+      191,
+      240,
+      291,
+      349
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=27",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 603,
+    "title": "We passen ontwikkelingssamenwerking binnen een bredere economische en veiligheidsagenda",
+    "axis": "international",
+    "annual": [
+      1432,
+      1432,
+      1432,
+      1432,
+      1432
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=28",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 604,
+    "title": "We besparen op de werkingskosten van het politiek apparaat",
+    "axis": "administration",
+    "annual": [
+      233,
+      233,
+      234,
+      235,
+      236
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=29",
+    "level": "mixed"
+  },
+  {
+    "party": "NVA",
+    "id": 605,
+    "title": "We hervormen de uitbetaling van de werkloosheidsuitkeringen: deel administratiekosten",
+    "axis": "administration",
+    "annual": [
+      0,
+      200,
+      204,
+      210,
+      214
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=30",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 606,
+    "title": "We maken de vakbondspremies belastbaar",
+    "axis": "labour",
+    "annual": [
+      0,
+      99,
+      99,
+      99,
+      99
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=31",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 607,
+    "title": "We beperken de instroom inzake migratie",
+    "axis": "international",
+    "annual": [
+      293,
+      508,
+      528,
+      548,
+      548
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=32",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 608,
+    "title": "We voorzien een structurele verhoging van het budget voor de kerntaak veiligheid",
+    "axis": "defence",
+    "annual": [
+      -100,
+      -200,
+      -300,
+      -400,
+      -500
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=33",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 701,
+    "title": "We voorzien een tijdelijke investeringsimpuls voor defensie, digitalisering en de energietransitie (SMR, …)",
+    "axis": "defence",
+    "annual": [
+      -1500,
+      -1000,
+      -500,
+      -250,
+      -50
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=34",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 702,
+    "title": "We verkopen niet-strategische overheidsparticipaties: we spreiden de opbrengst gelijkmatig in schuldafbouw en extra investeringen (defensie en energie)",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      10000
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=35",
+    "level": "federal"
+  },
+  {
+    "party": "NVA",
+    "id": 801,
+    "title": "We verlengen maximaal de levensduur van zoveel mogelijk kerncentrales",
+    "axis": "other",
+    "annual": [
+      -185,
+      -185,
+      -185,
+      -185,
+      -185
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=36",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 101,
+    "title": "Werken meer laten lonen door de afschaffing van de 45%-schijf.",
+    "axis": "labour",
+    "annual": [
+      -578,
+      -1156,
+      -1734,
+      -2312,
+      -2312
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 102,
+    "title": "Werken meer laten lonen door de verbreding en verdieping van de Vlaamse jobbonus.",
+    "axis": "labour",
+    "annual": [
+      0,
+      -581,
+      -581,
+      -581,
+      -581
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=5",
+    "level": "subnational"
+  },
+  {
+    "party": "VLD",
+    "id": 103,
+    "title": "Single-korting op de onroerende voorheffing voor alleenstaanden.",
+    "axis": "capital",
+    "annual": [
+      -164,
+      -164,
+      -164,
+      -164,
+      -164
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=6",
+    "level": "subnational"
+  },
+  {
+    "party": "VLD",
+    "id": 201,
+    "title": "Het verschil tussen werken en niet-werken vergroten. Werken stimuleren door de werkloosheid in de tijd te beperken tot 2 jaar",
+    "axis": "employment",
+    "annual": [
+      0,
+      0,
+      216,
+      539,
+      757
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 202,
+    "title": "Mensen aanmoedigen om zo snel mogelijk weer aan de slag te gaan door de degressiviteit van de werkloosheidsuitkering te versterken.",
+    "axis": "employment",
+    "annual": [
+      6,
+      28,
+      37,
+      37,
+      37
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 203,
+    "title": "Uitbreiding van de flexi-jobs naar alle sectoren en naar zelfstandigen.",
+    "axis": "employment",
+    "annual": [
+      148,
+      148,
+      148,
+      148,
+      148
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 204,
+    "title": "Werken stimuleren door transitietrajecten voor werknemers (vóór ontslag) mogelijk te maken.",
+    "axis": "employment",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=10",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 205,
+    "title": "Werken stimuleren door transitietrajecten voor langdurig arbeidsongeschikten mogelijk te maken.",
+    "axis": "employment",
+    "annual": [
+      0,
+      -4,
+      2,
+      15,
+      34
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=11",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 206,
+    "title": "Werken stimuleren door de OCMW’s financieel te responsabiliseren voor de uitstroom van gerechtigden op (equivalent) leefloon naar werk.",
+    "axis": "employment",
+    "annual": [
+      0,
+      16,
+      33,
+      49,
+      65
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=12",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 207,
+    "title": "Werken stimuleren via de responsabilisering van ziekenfondsen op basis van de effectieve uitstroom naar werk.",
+    "axis": "employment",
+    "annual": [
+      20,
+      77,
+      134,
+      191,
+      248
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=13",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 208,
+    "title": "Werken stimuleren via het uitbreiden en permanent maken van 240 relance-overuren per jaar (bovenop de 100 vrijwillige overuren).",
+    "axis": "labour",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 209,
+    "title": "De welvaartsenveloppe wordt hervormd om er voor te zorgen dat werken of gewerkt hebben altijd meer loont dan niet werken of niet-gewerkt hebben.",
+    "axis": "employment",
+    "annual": [
+      396,
+      790,
+      1182,
+      1577,
+      1969
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 210,
+    "title": "Geen nieuwe instroom meer voor SWT",
+    "axis": "employment",
+    "annual": [
+      32,
+      67,
+      83,
+      99,
+      95
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 211,
+    "title": "Invoering van een (peri)menopauze-beleid om de kans op uitval/burn-out te verminderen en de positie van vrouwen op de arbeidsmarkt te versterken.",
+    "axis": "employment",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=28",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 212,
+    "title": "Systematische controles op onvrijwillig karakter van werkloosheid bij SWT",
+    "axis": "employment",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=29",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 301,
+    "title": "De perequatie van de ambtenarenpensioenen wordt afgeschaft.",
+    "axis": "pensions",
+    "annual": [
+      24,
+      24,
+      48,
+      48,
+      72
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 302,
+    "title": "Misbruiken van de detacheringsrichtlijn op vlak van uitzendarbeid beter opsporen en bestraffen",
+    "axis": "employment",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=30",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 401,
+    "title": "We beperken de overhead in de sociale zekerheid door de administratiekosten van de verzekeringsinstellingen onder controle te houden.",
+    "axis": "administration",
+    "annual": [
+      51,
+      91,
+      140,
+      191,
+      249
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=18",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 402,
+    "title": "We maken onze gezondheidszorg financieel houdbaar op lange termijn door de groeinorm te verlagen naar 1,5% (boven op de index).",
+    "axis": "health",
+    "annual": [
+      304,
+      1018,
+      1782,
+      2529,
+      3253
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=19",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 403,
+    "title": "Opsporen en aanpakken van overmatig voorschrijven van afwezigheidsattesten",
+    "axis": "health",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=31",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 501,
+    "title": "Loonkosten drukken tot de loonkloof gedicht is.",
+    "axis": "employment",
+    "annual": [
+      -1000,
+      -1000,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=20",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 502,
+    "title": "Invoering van een fiscale korting voor personeel bij bedrijven die innovatie en kennis verspreiden.",
+    "axis": "labour",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=21",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 503,
+    "title": "Steun voor bedrijven die aan hoogtechnologische serieproductie doen in strategische en toekomstgerichte industriële sectoren.",
+    "axis": "other",
+    "annual": [
+      -68,
+      -68,
+      -68,
+      -68,
+      -68
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=22",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 504,
+    "title": "Wegwerken van de energiekostenhandicap van de industrie door transmissienettarieven voor grootverbruikers te verlagen tot het niveau van de buren.",
+    "axis": "other",
+    "annual": [
+      -100,
+      -100,
+      -100,
+      -120,
+      -120
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=23",
+    "level": "unresolved"
+  },
+  {
+    "party": "VLD",
+    "id": 601,
+    "title": "Afschaffen van de Senaat",
+    "axis": "administration",
+    "annual": [
+      45,
+      45,
+      45,
+      45,
+      45
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=24",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 602,
+    "title": "Afbouw van de subsidies voor erediensten",
+    "axis": "other",
+    "annual": [
+      33,
+      45,
+      56,
+      66,
+      75
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=25",
+    "level": "federal"
+  },
+  {
+    "party": "VLD",
+    "id": 603,
+    "title": "Halvering van de kabinetten",
+    "axis": "administration",
+    "annual": [
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=26",
+    "level": "unresolved"
+  },
+  {
+    "party": "PS",
+    "id": 101,
+    "title": "Globaliser les revenus",
+    "axis": "capital",
+    "annual": [
+      5649,
+      5649,
+      5649,
+      5649,
+      5649
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=3",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 102,
+    "title": "Taxer le patrimoine",
+    "axis": "capital",
+    "annual": [
+      7558,
+      7558,
+      7558,
+      7558,
+      7558
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 103,
+    "title": "Taxer les plus-values",
+    "axis": "capital",
+    "annual": [
+      2889,
+      2889,
+      2889,
+      2889,
+      2889
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 104,
+    "title": "Supprimer le régime fiscal favorable des stock-options: partie impôt des personnes physiques",
+    "axis": "labour",
+    "annual": [
+      -324,
+      -324,
+      -324,
+      -324,
+      -324
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 105,
+    "title": "Supprimer le régime fiscal favorable des stock-options: partie contributions personnelles",
+    "axis": "labour",
+    "annual": [
+      208,
+      208,
+      208,
+      208,
+      208
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 106,
+    "title": "Supprimer le régime fiscal favorable des stock-options: partie contributions patronales",
+    "axis": "labour",
+    "annual": [
+      397,
+      397,
+      397,
+      397,
+      397
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 107,
+    "title": "Renforcer la facturation TVA numérique dans tous les secteurs afin de réduire l'écart TVA (TVA GAP)",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=24",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 108,
+    "title": "Renforcer le personnel à l’Inspection Spéciale des Impôts",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=25",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 109,
+    "title": "Lutter contre l'économie souterraine et le blanchiment d'argent",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=26",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 201,
+    "title": "Augmenter les bas et moyens salaires via un crédit d'impôt",
+    "axis": "labour",
+    "annual": [
+      -7880,
+      -7880,
+      -7880,
+      -7880,
+      -7880
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 301,
+    "title": "Offrir un repas chaud gratuit de qualité à tous les élèves de l’enseignement fondamental",
+    "axis": "other",
+    "annual": [
+      -20,
+      -41,
+      -61,
+      -82,
+      -102
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=11",
+    "level": "subnational"
+  },
+  {
+    "party": "PS",
+    "id": 302,
+    "title": "Elargir la base de perception des cotisations patronales à toutes les formes de rémunérations alternatives",
+    "axis": "labour",
+    "annual": [
+      1496,
+      1748,
+      2066,
+      2043,
+      2055
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 401,
+    "title": "Assurer une norme de croissance des soins de santé de 3%",
+    "axis": "health",
+    "annual": [
+      -449,
+      -535,
+      -625,
+      -764,
+      -942
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=13",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 402,
+    "title": "Rendre gratuit les soins de base en supprimant les tickets modérateurs pour toutes les prestations des médecins généralistes et les soins préventifs, conservatoires et réparateurs chez les dentistes",
+    "axis": "health",
+    "annual": [
+      -175,
+      -175,
+      -175,
+      -175,
+      -175
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 403,
+    "title": "Objectiver la manière de calculer les prix des médicaments et la rendre transparente",
+    "axis": "health",
+    "annual": [
+      0,
+      100,
+      200,
+      300,
+      400
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 601,
+    "title": "Renforcer les moyens de la Justice",
+    "axis": "defence",
+    "annual": [
+      -50,
+      -100,
+      -200,
+      -300,
+      -400
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=16",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 602,
+    "title": "Rendre la Justice plus accessible pour les personnes les plus précarisées en mettant en place des bureaux d'avocats dédiés à l'aide juridique dans chacun des 27 sièges des (anciens) arrondissements du pays",
+    "axis": "defence",
+    "annual": [
+      0,
+      -5,
+      -10,
+      -15,
+      -20
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=17",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 603,
+    "title": "Renforcer les moyens de la police",
+    "axis": "defence",
+    "annual": [
+      -50,
+      -125,
+      -225,
+      -350,
+      -500
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=18",
+    "level": "unresolved"
+  },
+  {
+    "party": "PS",
+    "id": 701,
+    "title": "Créer plus de logements publics",
+    "axis": "other",
+    "annual": [
+      -130,
+      -130,
+      -130,
+      -130,
+      -130
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=19",
+    "level": "subnational"
+  },
+  {
+    "party": "PS",
+    "id": 702,
+    "title": "Rénovation de logements publics",
+    "axis": "other",
+    "annual": [
+      0,
+      -315,
+      -315,
+      -315,
+      -315
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=20",
+    "level": "subnational"
+  },
+  {
+    "party": "PS",
+    "id": 801,
+    "title": "Rendre gratuits les transport publics : SNCB",
+    "axis": "other",
+    "annual": [
+      -179,
+      -179,
+      -179,
+      -179,
+      -179
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=21",
+    "level": "federal"
+  },
+  {
+    "party": "PS",
+    "id": 802,
+    "title": "Rendre gratuits les transports publics : TEC/STIB",
+    "axis": "other",
+    "annual": [
+      -34,
+      -34,
+      -315,
+      -315,
+      -315
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=22",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 101,
+    "title": "Taxe des millionnaires | miljonairsbelasting",
+    "axis": "capital",
+    "annual": [
+      3907,
+      3907,
+      3907,
+      3907,
+      3907
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 102,
+    "title": "Suppression de la TVA sur les produits alimentaires | Afschaffing van de btw op voedingsmiddelen",
+    "axis": "consumption",
+    "annual": [
+      -2093,
+      -2093,
+      -2093,
+      -2093,
+      -2093
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 103,
+    "title": "Imposition des plus-values financières | Belasting op de financiële meerwaarde",
+    "axis": "capital",
+    "annual": [
+      3772,
+      3772,
+      3772,
+      3772,
+      3772
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 104,
+    "title": "Taxe sur les surprofits bancaires | Overwinstbelasting voor de banken",
+    "axis": "corporate",
+    "annual": [
+      640,
+      640,
+      640,
+      640,
+      640
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 105,
+    "title": "Lutte contre fraude fiscale | Bestrijding van belastingfraude",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=26",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 301,
+    "title": "Retour de l'âge légal de la pension à 65 ans | Wettelijke pensioenleeftijd terug naar 65 jaar",
+    "axis": "pensions",
+    "annual": [
+      -751,
+      -1233,
+      -1663,
+      -2083,
+      -2232
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 401,
+    "title": "Le prix des médicaments sous brevets est ramené à un niveau raisonnable | De prijs van gepatenteerde geneesmiddelen wordt verlaagd tot een redelijk niveau",
+    "axis": "health",
+    "annual": [
+      0,
+      100,
+      200,
+      300,
+      400
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 402,
+    "title": "Les médicaments hors brevet moins chers via le modèle kiwi | Medicijnen waarvan het octrooi is verlopen goedkoper volgens het kiwimodel",
+    "axis": "health",
+    "annual": [
+      250,
+      250,
+      250,
+      250,
+      250
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=10",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 403,
+    "title": "Consultation chez le médecin généraliste sans argent en poche | Raadpleging bij een huisarts zonder geld op zak",
+    "axis": "health",
+    "annual": [
+      -149,
+      -149,
+      -149,
+      -149,
+      -149
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 404,
+    "title": "Paiement à tous les spécialistes dans les hôpitaux d’un revenu fixe | Betaling van een vast salaris aan alle specialisten in ziekenhuizen",
+    "axis": "health",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=27",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 501,
+    "title": "Hausse du budget dans la recherche publique pour arriver à un budget de la recherche publique à 1 % du PIB | Het budget voor publiek wetenschappelijk onderzoek verhogen tot 1% van het BBP",
+    "axis": "other",
+    "annual": [
+      -550,
+      -550,
+      -550,
+      -550,
+      -550
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=12",
+    "level": "unresolved"
+  },
+  {
+    "party": "PTB",
+    "id": 502,
+    "title": "Le taux d'intérêt sur l’épargne minimum est relevé et le taux hypothécaire est abaissé : fixation d'un écart légal de maximum 2 points de pourcentage entre les deux | De minimum spaarrente wordt verhoogd en de hypotheekrente verlaagd: een wettelijk maximaal verschil van 2 procentpunten tussen beide",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=13",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 601,
+    "title": "Suppression des indemnités de sortie pour les députés des Chambres fédérales | Afschaffing van de uittredingsvergoedingen voor leden van de federale kamers",
+    "axis": "administration",
+    "annual": [
+      6,
+      1,
+      0,
+      0,
+      6
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 602,
+    "title": "Suppression des indemnités de sortie pour les députés du Parlement flamand | Afschaffing van de uittredingsvergoedingen voor leden van het Vlaams Parlement",
+    "axis": "administration",
+    "annual": [
+      5,
+      1,
+      0,
+      0,
+      5
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=16",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 603,
+    "title": "Suppression des indemnités de sortie pour les députés du Parlement wallon | Afschaffing van de uittredingsvergoedingen voor leden van het Waals Parlement",
+    "axis": "administration",
+    "annual": [
+      2,
+      0,
+      0,
+      0,
+      2
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=17",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 604,
+    "title": "Suppression des indemnités de sortie pour les députés du Parlement bruxellois | Stopzetting van de maandelijkse uittredingsvergoedingen voor leden van het Brussels Parlement",
+    "axis": "administration",
+    "annual": [
+      2,
+      0,
+      0,
+      0,
+      2
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=18",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 605,
+    "title": "Réduction de moitié des dotations publiques pour les partis | Halvering van de partijdotaties",
+    "axis": "administration",
+    "annual": [
+      39,
+      39,
+      39,
+      39,
+      39
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=19",
+    "level": "federal"
+  },
+  {
+    "party": "PTB",
+    "id": 701,
+    "title": "Système tiers-payant pour l’isolation et la rénovation des logements avec création d’une Banque publique d’investissement | Derdebetalerssysteem voor woningisolatie en -renovatie met de oprichting van een openbare investeringsbank",
+    "axis": "other",
+    "annual": [
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=20",
+    "level": "unresolved"
+  },
+  {
+    "party": "PTB",
+    "id": 801,
+    "title": "Gratuité des transports publics (bus, tram et métro) | Gratis openbaar vervoer (bus, tram en metro)",
+    "axis": "other",
+    "annual": [
+      -232,
+      -232,
+      -232,
+      -232,
+      -232
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=21",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 802,
+    "title": "Gratuité des transports publics (bus, tram et métro) | Gratis openbaar vervoer (bus, tram en metro)",
+    "axis": "other",
+    "annual": [
+      -98,
+      -98,
+      -98,
+      -98,
+      -98
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=22",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 803,
+    "title": "Gratuité des transports publics (bus, tram et métro) | Gratis openbaar vervoer (bus, tram en metro)",
+    "axis": "other",
+    "annual": [
+      -217,
+      -217,
+      -217,
+      -217,
+      -217
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=23",
+    "level": "subnational"
+  },
+  {
+    "party": "PTB",
+    "id": 804,
+    "title": "Annulation de l'augmentation des accises sur l’électricité et le gaz | Ongedaan maken van de accijnsverhoging op elektriciteit en aardgas",
+    "axis": "consumption",
+    "annual": [
+      -835,
+      -837,
+      -838,
+      -839,
+      -840
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=24",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 101,
+    "title": "Koopkracht versterken door de verhoging van de belastingvrije som tot 13000 euro",
+    "axis": "labour",
+    "annual": [
+      -5349,
+      -5349,
+      -5349,
+      -5349,
+      -5349
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 102,
+    "title": "Koopkracht versterken door de verlaging van de belastingschijf van 40% naar 30%",
+    "axis": "labour",
+    "annual": [
+      -6545,
+      -6545,
+      -6545,
+      -6545,
+      -6545
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 103,
+    "title": "Koopkracht versterken door de verlaging van de belastingschijf van 45% naar 40%.",
+    "axis": "labour",
+    "annual": [
+      -2312,
+      -2312,
+      -2312,
+      -2312,
+      -2312
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 104,
+    "title": "Koopkracht versterken door de verhoging van de ondergrens van de belastingschijf van 50%",
+    "axis": "labour",
+    "annual": [
+      0,
+      0,
+      -552,
+      -552,
+      -552
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 105,
+    "title": "Fiscale fraude aanpakken door een correcte en betere controle op vennootschapsbelasting van kmo's en mno's",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=35",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 106,
+    "title": "Fiscale fraude aanpakken door de correcte inning van de belasting op toegevoegde waarde",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=36",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 107,
+    "title": "Fiscale fraude aanpakken door een doorgedreven controle op belastings- en accijnsfraude in nachtwinkels.",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=37",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 201,
+    "title": "Werken aanmoedigen door de sociale beperking van de werkloosheidsuitkering tot 2 jaar.",
+    "axis": "employment",
+    "annual": [
+      1426,
+      1426,
+      1426,
+      1426,
+      1426
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 202,
+    "title": "Werken aanmoedigen door de verhoging van het minimumloon met 5%",
+    "axis": "employment",
+    "annual": [
+      -5,
+      -10,
+      -10,
+      -10,
+      -10
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=9",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 203,
+    "title": "Gezinnen steunen door de invoering van een deeltijds opvoedersinkomen voor de ouder die kiest om deeltijds te werken en deeltijds voor de kinderen te zorgen.",
+    "axis": "employment",
+    "annual": [
+      -492,
+      -492,
+      -492,
+      -492,
+      -492
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=10",
+    "level": "unresolved"
+  },
+  {
+    "party": "VB",
+    "id": 204,
+    "title": "Eerlijke parafiscaliteit door de opheffing van de voordelen in de werknemersbijdragen voor voetballers",
+    "axis": "labour",
+    "annual": [
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 205,
+    "title": "Eerlijke parafiscaliteit door de opheffing van de voordelen in de werkgeversbijdragen voor voetballers",
+    "axis": "labour",
+    "annual": [
+      68,
+      68,
+      68,
+      68,
+      68
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 301,
+    "title": "Pensioenen versterken door de correcte indexering van het minimumpensioen.",
+    "axis": "pensions",
+    "annual": [
+      -567,
+      -573,
+      -578,
+      -583,
+      -588
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=13",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 302,
+    "title": "Eerlijke pensioenen door de koppeling van het pensioenbedrag aan de levensduurte in het land van uitbetaling buiten de Europese Unie.",
+    "axis": "pensions",
+    "annual": [
+      165,
+      165,
+      165,
+      165,
+      165
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=14",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 303,
+    "title": "Eerlijke pensioenen door de verlaging van het maximumpensioen.",
+    "axis": "pensions",
+    "annual": [
+      788,
+      788,
+      788,
+      788,
+      788
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=15",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 304,
+    "title": "Gezinnen steunen door het herstel van de automatische indexering van het Groeipakket (kinderbijslag)",
+    "axis": "other",
+    "annual": [
+      -30,
+      -31,
+      -9,
+      0,
+      22
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=16",
+    "level": "subnational"
+  },
+  {
+    "party": "VB",
+    "id": 305,
+    "title": "Meer solidariteit door automatische en onmiddellijke toekenning van een huursubsidie aan kandidaat-huurders van een sociale woning",
+    "axis": "other",
+    "annual": [
+      -375,
+      -375,
+      -375,
+      -375,
+      -375
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=17",
+    "level": "subnational"
+  },
+  {
+    "party": "VB",
+    "id": 306,
+    "title": "Migratiekosten beperken door een maximale verstrenging van gezinshereniging binnen de Europese wetgeving",
+    "axis": "international",
+    "annual": [
+      18,
+      54,
+      81,
+      100,
+      116
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=18",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 401,
+    "title": "Migratiekosten beperken door de afbouw van de asielinstroom en de verhoging van de asieluitstroom.",
+    "axis": "international",
+    "annual": [
+      716,
+      716,
+      716,
+      716,
+      716
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=20",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 402,
+    "title": "Meer solidariteit door de afbouw van de wachtlijsten voor persoonsgebonden budgetten voor mensen met een beperking.",
+    "axis": "health",
+    "annual": [
+      -370,
+      -370,
+      -370,
+      -370,
+      -370
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=22",
+    "level": "subnational"
+  },
+  {
+    "party": "VB",
+    "id": 403,
+    "title": "Meer solidariteit door de invoering van de maximumfactuur voor rusthuizen, via de begrensde bijpassing tussen de factuur en het gemiddeld pensioen.",
+    "axis": "health",
+    "annual": [
+      -136,
+      -136,
+      -136,
+      -136,
+      -136
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=23",
+    "level": "subnational"
+  },
+  {
+    "party": "VB",
+    "id": 404,
+    "title": "Beperken van de administratiekosten door vakbonden en ziekenfondsen",
+    "axis": "administration",
+    "annual": [
+      51,
+      91,
+      140,
+      191,
+      249
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=24",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 501,
+    "title": "Afschaffen van de subsidie voor krantenbedeling en halveren van de subsidie voor de openbare omroep (VRT).",
+    "axis": "other",
+    "annual": [
+      179,
+      179,
+      274,
+      274,
+      274
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=25",
+    "level": "mixed"
+  },
+  {
+    "party": "VB",
+    "id": 502,
+    "title": "Invoeren van btw op kranten",
+    "axis": "consumption",
+    "annual": [
+      183,
+      183,
+      183,
+      183,
+      183
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=26",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 503,
+    "title": "Oprichting van een Vlaams energiebedrijf voor de bouw van nieuwe kerncentrales",
+    "axis": "other",
+    "annual": [
+      -2000,
+      -2000,
+      -2000,
+      -2000,
+      -2000
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=27",
+    "level": "subnational"
+  },
+  {
+    "party": "VB",
+    "id": 504,
+    "title": "Strategisch investeren door de verkoop van niet-strategische overheidsparticipaties.",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      15000
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=28",
+    "level": "unresolved"
+  },
+  {
+    "party": "VB",
+    "id": 601,
+    "title": "Besparing op politiek systeem door de afschaffing van de Vlaamse provincies, de afschaffing van de senaat, de afschaffing van de federale partijdotaties, de afschaffing van de dotatie van de monarchie, en door de halvering van de ministeriële kabinetten.",
+    "axis": "administration",
+    "annual": [
+      210,
+      235,
+      259,
+      284,
+      309
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=29",
+    "level": "mixed"
+  },
+  {
+    "party": "VB",
+    "id": 602,
+    "title": "Migratiekosten beperken door inburgering en integratie betalend te maken",
+    "axis": "international",
+    "annual": [
+      97,
+      97,
+      97,
+      97,
+      97
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=31",
+    "level": "subnational"
+  },
+  {
+    "party": "VB",
+    "id": 801,
+    "title": "Schonere en betaalbare energie garanderen door de afschaffing van de subsidies voor nieuwe gascentrales, windmolenparken en renovaties",
+    "axis": "other",
+    "annual": [
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=32",
+    "level": "mixed"
+  },
+  {
+    "party": "VB",
+    "id": 802,
+    "title": "Schonere en betaalbare energie garanderen door de verlenging van de looptijd van Doel 1-2 en Tihange 1 vanaf begin 2026 gedurende minstens 10 jaar",
+    "axis": "other",
+    "annual": [
+      -185,
+      -185,
+      -185,
+      -185,
+      -185
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=33",
+    "level": "federal"
+  },
+  {
+    "party": "VB",
+    "id": 803,
+    "title": "Autorijden betaalbaar houden door de afschaffing van de verkeersbelasting en invoering van een wegenvignet voor alle gebruikers, ook buitenlandse chauffeurs.",
+    "axis": "consumption",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=38",
+    "level": "unresolved"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 101,
+    "title": "Lagere belasting op werk: verhoging belastingvrije som",
+    "axis": "labour",
+    "annual": [
+      -11093,
+      -11093,
+      -11093,
+      -11093,
+      -11093
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=4",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 102,
+    "title": "Lagere belasting op werk: versterking werkbonus",
+    "axis": "labour",
+    "annual": [
+      0,
+      -1575,
+      -1883,
+      -1883,
+      -2165
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=5",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 103,
+    "title": "Globalisering personenbelasting: inkomsten uit financieel vermogen",
+    "axis": "capital",
+    "annual": [
+      9695,
+      9695,
+      9695,
+      9695,
+      9695
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=6",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 104,
+    "title": "Globalisering personenbelasting: reële huurinkomsten",
+    "axis": "capital",
+    "annual": [
+      338,
+      338,
+      451,
+      563,
+      676
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=7",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 105,
+    "title": "Globalisering personenbelasting: meerwaarden op aandelen",
+    "axis": "capital",
+    "annual": [
+      2889,
+      2889,
+      2889,
+      2889,
+      2889
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=8",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 106,
+    "title": "Hervorming van de erf- en schenkbelasting",
+    "axis": "capital",
+    "annual": [
+      724,
+      724,
+      724,
+      724,
+      724
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=9",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 107,
+    "title": "Belasting aankoop woning: verlaging belasting aankoop gezinswoning en verhoging belasting aankoop buitenverblijven",
+    "axis": "capital",
+    "annual": [
+      943,
+      943,
+      943,
+      943,
+      943
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=10",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 108,
+    "title": "Veralgemeende derdenrapportering financiële inkomsten door financiële instellingen",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=40",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 109,
+    "title": "Datamining CAP",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=41",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 110,
+    "title": "Veralgemeende witte kassa & real time-VAT reporting",
+    "axis": "administration",
+    "annual": null,
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=42",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 201,
+    "title": "Verhoging minimumloon naar 2.500 euro tegen 2029",
+    "axis": "employment",
+    "annual": [
+      0,
+      -5,
+      -16,
+      -16,
+      -29
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=11",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 202,
+    "title": "Verlaging werkgeversbijdrage op lage lonen, gekoppeld aan optrekken van het minimumloon",
+    "axis": "labour",
+    "annual": [
+      -1500,
+      -1500,
+      -1500,
+      -1500,
+      -1500
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=12",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 301,
+    "title": "Gratis gezonde schoolmaaltijd in het kleuter- en lager onderwijs",
+    "axis": "other",
+    "annual": [
+      -260,
+      -260,
+      -260,
+      -260,
+      -260
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=13",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 302,
+    "title": "Maximumfactuur secundair onderwijs",
+    "axis": "other",
+    "annual": [
+      -202,
+      -202,
+      -202,
+      -202,
+      -202
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=14",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 303,
+    "title": "Betaalbaar wonen: uitbreiding huurpremie",
+    "axis": "other",
+    "annual": [
+      -149,
+      -149,
+      -149,
+      -149,
+      -149
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=15",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 401,
+    "title": "Investeringen in preventieve gezondheidszorg, met focus op jongeren en geestelijke gezondheidszorg",
+    "axis": "health",
+    "annual": [
+      -18,
+      -35,
+      -53,
+      -71,
+      -89
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=16",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 402,
+    "title": "Uitbreiding centra geestelijke gezondheidszorg",
+    "axis": "health",
+    "annual": [
+      -17,
+      -35,
+      -53,
+      -70,
+      -87
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=17",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 403,
+    "title": "Bijkomende plaatsen in jeugdhulpvoorzieningen en pleegzorg",
+    "axis": "other",
+    "annual": [
+      -48,
+      -95,
+      -143,
+      -190,
+      -238
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=18",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 404,
+    "title": "Zorg voor iedere persoon met een handicap",
+    "axis": "health",
+    "annual": [
+      -74,
+      -148,
+      -222,
+      -296,
+      -370
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=19",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 501,
+    "title": "Minder marktmacht voor lagere facturen",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=20",
+    "level": "unresolved"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 601,
+    "title": "Vermindering uitgaven overheid: personeel en werkingskosten",
+    "axis": "administration",
+    "annual": [
+      235,
+      235,
+      235,
+      235,
+      235
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=21",
+    "level": "mixed"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 602,
+    "title": "Vermindering uitgaven overheid: partijfinanciering",
+    "axis": "administration",
+    "annual": [
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=22",
+    "level": "mixed"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 603,
+    "title": "Besparing op bedrijfssubsidies",
+    "axis": "other",
+    "annual": [
+      0,
+      0,
+      677,
+      807,
+      936
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=23",
+    "level": "mixed"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 701,
+    "title": "Kwaliteit onderwijs: extra remediëring Nederlands in het basisonderwijs",
+    "axis": "other",
+    "annual": [
+      -3,
+      -7,
+      -10,
+      -14,
+      -17
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=25",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 702,
+    "title": "Kwaliteit onderwijs: Masters in het basisonderwijs",
+    "axis": "other",
+    "annual": [
+      -12,
+      -24,
+      -37,
+      -49,
+      -61
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=26",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 703,
+    "title": "Kwaliteit onderwijs: Extra leerkrachten kleuteronderwijs",
+    "axis": "other",
+    "annual": [
+      -45,
+      -90,
+      -134,
+      -179,
+      -224
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=27",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 704,
+    "title": "Kwaliteit onderwijs: Opwaardering beroeps- en technisch onderwijs",
+    "axis": "other",
+    "annual": [
+      -12,
+      -25,
+      -37,
+      -50,
+      -62
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=28",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 705,
+    "title": "Kwaliteit onderwijs: Betere begeleiding beginnende leerkrachten",
+    "axis": "other",
+    "annual": [
+      -64,
+      -64,
+      -64,
+      -64,
+      -64
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=29",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 706,
+    "title": "Herschikking lesuren secundair onderwijs",
+    "axis": "other",
+    "annual": [
+      0,
+      128,
+      257,
+      385,
+      513
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=30",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 707,
+    "title": "Kinderopvang: Een plaats voor ieder kind",
+    "axis": "other",
+    "annual": [
+      -38,
+      -75,
+      -112,
+      -149,
+      -186
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=31",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 708,
+    "title": "Kinderopvang: 130 dagen per jaar gratis voor ieder kind",
+    "axis": "other",
+    "annual": [
+      -118,
+      -128,
+      -138,
+      -148,
+      -158
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=32",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 709,
+    "title": "Kinderopvang: Meer begeleiders per kind in de kinderopvang",
+    "axis": "other",
+    "annual": [
+      -39,
+      -78,
+      -117,
+      -156,
+      -195
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=33",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 710,
+    "title": "Hervorming groeipakket - shift naar diensten",
+    "axis": "other",
+    "annual": [
+      13,
+      52,
+      90,
+      128,
+      166
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=34",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 801,
+    "title": "Verbetering openbaar vervoer: verhoging investeringsbudget De Lijn",
+    "axis": "other",
+    "annual": [
+      -100,
+      -100,
+      -100,
+      -100,
+      -100
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=35",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 802,
+    "title": "Verbetering openbaar vervoer: verhoging werkingsmiddelen De Lijn",
+    "axis": "other",
+    "annual": [
+      -200,
+      -200,
+      -200,
+      -200,
+      -200
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=36",
+    "level": "subnational"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 803,
+    "title": "Afschaffing subsidie professionele diesel",
+    "axis": "consumption",
+    "annual": [
+      165,
+      330,
+      495,
+      660,
+      825
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=37",
+    "level": "federal"
+  },
+  {
+    "party": "VOORUIT",
+    "id": 804,
+    "title": "Spitsheffing op snelwegen rond Brussel (GEN zone), Antwerpen en Gent",
+    "axis": "consumption",
+    "annual": [
+      510,
+      510,
+      510,
+      510,
+      510
+    ],
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=38",
+    "level": "subnational"
+  }
+]
