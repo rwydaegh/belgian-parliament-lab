@@ -6,10 +6,12 @@ const parties = load('parties');
 const options = load('options');
 const rows = [];
 function record(label, menu, settings) {
-  const result = analyze(parties, menu, settings);
-  for (const mode of ['government', 'fixed', 'shifting']) {
-    const {count, targetCount, robustCount, possibleCount, max, lowMax, highMax} = result[mode];
-    rows.push({label, mode, count, targetCount, robustCount, possibleCount, max, lowMax, highMax});
+  for (const target of [10000, 13000]) {
+    const result = analyze(parties, menu, {...settings,target});
+    for (const mode of ['government', 'fixed', 'shifting']) {
+      const {count, targetCount, robustCount, possibleCount, max, lowMax, highMax} = result[mode];
+      rows.push({label, mode, count, targetCount, robustCount, possibleCount, max, lowMax, highMax, target});
+    }
   }
 }
 for (const compromise of [false, true]) {

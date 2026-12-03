@@ -2,11 +2,19 @@
 
 [Open the live experiment](https://robinwydaeghe.com/belgian-parliament-lab/)
 
-A browser-based political science experiment with Belgium’s 150 Chamber seats from 9 June 2024. Can more packages reach an annual €10 billion improvement if the majority can change from one measure to the next?
+The Lab opens with the current Belgian federal budget negotiations. Choose €10bn or €13bn to examine the two benchmarks used in public discussion. The available evidence does not establish a package with a verified incremental yield at either target.
 
-The fiscal experiment replays a selection of federal party proposals against the Federal Planning Bureau’s February 2024 projection. It uses their direct 2029 effects in millions of 2024 euros, subject to the source fiche conventions. The €10 billion threshold uses the same units. The exercise does not estimate an additional €10 billion available to the federal government today. See the [current budget and overlap notes](data/baseline.md).
+## Current negotiations
 
-## Results on the published inputs
+Five parties returned to the table on 3 December 2026. Their meeting on the prime minister’s revised proposal ended without agreement. Vooruit’s return is evidence of willingness to negotiate. Its public demands still leave open which version of index protection and which tax base it would accept. A commitment to protect future indexation, a cash allowance and restoration of the wage base have different beneficiaries and future costs. [VRT’s meeting report](https://www.vrt.be/vrtnws/nl/liveblog/vergadering-tussen-regeringspartijen-moeilijk-verlopen-cdv-~1796023339820/)
+
+The contemporary scenarios draw on recorded votes, implemented measures and dated statements. The [political research](research/political-judgment.md) sets out 20 alternatives in ten domains and five ways to organise a bargain. One AI analyst inferred conditional trade-offs from public documents through 2 December. The [news update](data/negotiations.json) covers the subsequent meeting. A voting record on one bill establishes support for that bill alone. Open questions include final budget approval, who bears the risk if an offset falls short, and which implementing authorities must agree.
+
+The research file gives arithmetic examples with assumed tax bases, headcounts and payment schedules. These illustrate the size and timing of a particular cash flow. They cannot establish net savings against current law or a probability of passage.
+
+## Historical DC2024 experiment
+
+A separate view uses Belgium’s 150 Chamber seats from 9 June 2024 and the Federal Planning Bureau’s February 2024 projection. It uses direct annual 2029 effects in millions of 2024 euros, subject to each source fiche’s conventions. Both selectable historical thresholds use that same price basis. [Fiscal baseline and overlap notes](data/baseline.md)
 
 Under the named, hypothetical compromises and the ordinary voting rule, **one fixed bloc reaches €2.892bn and shifting majorities reach €5.781bn**. At the adverse inputs their respective ceilings are €2.237bn and €3.970bn. There are 49 and 96 feasible selections respectively, counting the empty selection once. The five governing election lists reach the same €2.892bn fixed ceiling, with 48 selections.
 
@@ -27,7 +35,7 @@ node --test tests/*.test.mjs
 node scripts/sensitivity.mjs
 ```
 
-The sensitivity script reports package counts, counts reaching the target at lower, central and upper fiscal inputs, and the maximum at each set of inputs. It varies support assumptions, the vote threshold and exclusion of Vlaams Belang. Its final rows omit each issue in turn. All monetary output is in millions of 2024 euros.
+For each of the two targets the sensitivity script reports package counts, counts reaching the target at lower, central and upper fiscal inputs, and the maximum at each set of inputs. It varies support assumptions, the vote threshold and exclusion of Vlaams Belang. Its final rows omit each issue in turn. All monetary output is in millions of 2024 euros.
 
 To regenerate the June 2026 workbook extract, run `python3 scripts/extract_options_2026.py`. The extractor checks the workbook checksum.
 

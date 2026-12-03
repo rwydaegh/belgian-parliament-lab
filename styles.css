@@ -6,3 +6,29 @@
 .seat-key{margin-top:5px;font-size:.78rem;color:var(--sub)}.seat-key summary:before{font-size:.92rem}.seat-key .pills{margin-top:6px;gap:4px}.numgrid input:invalid{outline:2px solid #aa3829}
 .row-design{display:block;color:var(--sub);font-weight:400;font-size:.78rem;line-height:1.35;margin-top:3px}
 .rulegrid>div{min-width:0;max-width:100%}
+.edition-head {padding: 36px 0 16px}
+.edition-head h1 {font-size:clamp(2.5rem,5.3vw,4.6rem); margin:0}
+.source-project {font-size:.87rem; text-decoration:underline!important; text-underline-offset:.2em}
+.edition-controls {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px 20px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:18px}
+.view-nav {display:inline-flex; gap:0; border:1px solid #536e68; border-radius:6px; overflow:hidden}
+.view-nav a {display:block; padding:8px 13px; font-size:.91rem; font-weight:650; text-decoration:none; color:var(--ink)}
+.view-nav a[aria-current="page"] {background:var(--dark); color:white}
+.view-nav a:hover {text-decoration:underline}
+.view-nav a:focus-visible {outline-offset:-3px}
+#target-control {display:flex; align-items:center; border:0; margin:0; padding:0; gap:2px; min-width:0}
+#target-control legend {float:left; font-size:.85rem; font-weight:650; margin-right:8px}
+#target-control label {position:relative; cursor:pointer}
+#target-control input {position:absolute; opacity:0; width:100%; height:100%; margin:0; cursor:pointer}
+#target-control span {display:block; padding:5px 9px; border:1px solid var(--line); border-radius:4px; font-size:.85rem; font-weight:650}
+#target-control input:checked + span {background:#dce9df; border-color:#547e6d; color:#164e42}
+#target-control input:focus-visible + span {outline:3px solid #d88a21; outline-offset:2px}
+.historical-question {font-size:clamp(2.45rem,5.3vw,4.3rem); margin-bottom:14px}
+.historical-question em {color:var(--green)}
+#historical .hero {padding-top:12px}
+@media(max-width:580px){
+  .edition-head {padding:22px 0 12px}
+  .edition-head h1 {font-size:clamp(2.2rem,8vw,3rem)}
+  .edition-controls {gap:8px 12px; margin-bottom:12px; padding-bottom:10px}
+  .view-nav a {padding:7px 9px; font-size:.84rem}
+  #target-control span {padding:4px 8px}
+}

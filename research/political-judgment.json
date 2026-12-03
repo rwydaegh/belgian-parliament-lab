@@ -1,0 +1,889 @@
+{
+  "schema_version": "1.0",
+  "evidence_through": "2026-12-02",
+  "method": "Single-AI structured elicitation from public documents. Read relevant passages in full programme sources, compare them with recorded acts, propose two mechanisms, and challenge each with a rival interpretation. Confidence concerns the inference named in the card. No preference probabilities, rankings, interviews or private negotiation data.",
+  "fiscal_convention": "€m of change in the federal plus social-security balance against continuation of the identified policy, in a full illustrative implementation year unless specified. Positive improves the balance. Each range covers only the cash flow described. Headcounts, effective bases and unit prices in policy designs are sensitivity assumptions unless explicitly sourced. Alternatives within a domain are mutually exclusive. No macro feedback or probabilistic interpretation.",
+  "evidence": [
+    {
+      "title": "DC2024 selection",
+      "finding": "The FPB assessed up to 30 party-selected measures in eight categories. Foreign policy, education, security and ethical questions fell outside this exercise. OECD interviewees described token submissions in the 2019 round. This establishes a selection problem without identifying anyone’s 2024 motive. Use DC2024 as a fiscal reference with its original validation status. An unsubmitted measure carries no inferred sign.",
+      "sources": [
+        "FPB",
+        "OECD",
+        "FPBpress"
+      ]
+    },
+    {
+      "title": "Amendment, division and supply",
+      "finding": "In June 2025 finance committee amendment 52 passed 9–3 with two abstentions. The amended articles then passed 9–5. N-VA, MR, Les Engagés, Vooruit and CD&V supplied the nine. Representatives of VB, PS, PTB/PVDA, Ecolo–Groen and Open Vld voted against. On 15 May the nuclear bill had passed 102–8–31. Barbara Pas, François De Smet and Alexander De Croo all voted yes. They shared a division with government members. The 2026 ways and means budget required its own Chamber vote on 19 March 2026.",
+      "sources": [
+        "COM",
+        "NUCVOTE",
+        "ROLL",
+        "BUD"
+      ]
+    },
+    {
+      "title": "What can reopen a bargain",
+      "finding": "MR presented the November 2025 agreement as protecting indexation and competitiveness. One year later Vooruit publicly demanded protection of the index and a millionaires’ contribution. The King declined the premier’s resignation on 6 November 2026 after consulting the five party chairs. Reporting on 2 December still described talks. Treat 2 December as the evidence cutoff. A legal cap, a political promise to spare future indexations and compensation for past loss are three different offers.",
+      "sources": [
+        "MR25",
+        "INDEX",
+        "KING",
+        "V26",
+        "DEC"
+      ]
+    },
+    {
+      "title": "Size of the constraint",
+      "finding": "The May adjustment put the 2026 Entity I deficit at €24.5bn and projected €36.2bn for 2029. Entity I includes social security and the federal government. This is a dated budget baseline. The €735m defence financing shortfall covers three years. NATO’s 2035 commitment comprises at least 3.5% of GDP on core defence and up to 1.5% on wider security spending. EU flexibility for Belgium can permit a deviation from the expenditure path. Neither a classification change nor permission to borrow pays an invoice.",
+      "sources": [
+        "COURT",
+        "MIL",
+        "NATO",
+        "FLEX"
+      ]
+    },
+    {
+      "title": "Where a billion might actually come from",
+      "finding": "The FPB’s 2027 options review recalls 2024 designs yielding €2–7.5bn for net wealth taxes and €4.5–5.5bn for eliminating several compensation niches together. They describe different designs against older law. A small account surcharge reaches a narrower base than household net wealth. Removing a company-car advantage alone cannot realise the combined niche estimate. A €10bn consolidation exercise needs explicit decisions about the wider bases and who loses. Adding the maximum of each old estimate gives no defensible total.",
+      "sources": [
+        "MENU",
+        "FIN"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "id": "capital",
+      "title": "Capital taxation and take-home pay",
+      "public_positions": "Vooruit defended automatic indexation in 2024 (p. 28) and its chair tied a millionaires’ contribution to the index in November 2026. MR publicly claimed credit for preserving purchasing power in the 2025 deal. The object of taxation matters: an account can have several owners and a wealthy household can hold several accounts. The proposed €5m band would apply to the account, so it only approximates a household wealth test.",
+      "recorded_evidence": "The November 2025 deal became legislation. The May 2026 programme law doubled the securities-account rate to 0.30%. Booking that rise again would finance a fictitious concession.",
+      "alternatives": [
+        {
+          "id": "capital.A",
+          "design": "A further 0.10 percentage point on eligible account balances above €5m per account (tax the excess only), with half the incremental cash receipts returned through the low-wage work bonus. Keep statutory indexation as in the reference policy.",
+          "balance_million": [
+            50,
+            100
+          ],
+          "basis": "Assume €100–200bn in taxable excess after avoidance × 0.001 × 50% retained. Illustrative effective bases, no matched account data. First-year implementation can yield zero.",
+          "scored_flow": "annual incremental receipts net of work bonus",
+          "official_costing": false
+        },
+        {
+          "id": "capital.B",
+          "design": "Keep the rate, fund an ownership and account-splitting audit at €5–10m and require a public distribution table before a rate vote.",
+          "balance_million": [
+            -10,
+            -5
+          ],
+          "basis": "Fixed audit envelope. Budget no enforcement windfall.",
+          "scored_flow": "one-year appropriation",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "Vooruit could ask for proof of who pays. CD&V has a documented work-bonus instrument. MR could ask for a sunset and protection of operating-company equity. A narrow account levy may fail Vooruit’s public test even with a positive yield.",
+      "rival_or_limit": "The index demand is public and dated. MR’s praise for a past deal establishes no veto on every new rate. A minister could favour B precisely because it postpones A.",
+      "judgment_confidence": "medium",
+      "sources": [
+        "VOORUIT",
+        "MR25",
+        "V26",
+        "FIN",
+        "BONUS"
+      ]
+    },
+    {
+      "id": "index",
+      "title": "Wage indexation and inflation protection",
+      "public_positions": "‘Protect the index’ can mean no further intervention, reversal of an existing cap, or compensation for selected households. These have different beneficiaries and budget costs. Vooruit’s public condition does not specify which substitute it would accept.",
+      "recorded_evidence": "From June 2026 the wage measure applies above €4,000. The pension service describes two capped adjustments above €2,000. The Court’s revised FPB table gives Entity I €128m in 2027 and €363m in 2029, against €359m and €727m across government.",
+      "alternatives": [
+        {
+          "id": "index.A",
+          "design": "Commit to no additional index restrictions and finance a one-year refundable supplement of €200 for 250,000–500,000 eligible low-income households.",
+          "balance_million": [
+            -100,
+            -50
+          ],
+          "basis": "Federal transfer. The pledge alone has zero incremental cash effect against current law. This supplement also helps households below the cap whose incomes are fully indexed.",
+          "scored_flow": "one-year transfer",
+          "official_costing": false
+        },
+        {
+          "id": "index.B",
+          "design": "Keep wage indexation rules but reimburse part of the pension cap through an annual €120 allowance for 250,000–500,000 pensioners affected.",
+          "balance_million": [
+            -60,
+            -30
+          ],
+          "basis": "Illustrative federal recipient-years. This is compensation, not a reconstruction of salary or pension bases. Verify counts with the Pension Service.",
+          "scored_flow": "annual transfer during compensation",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "Vooruit could seek a written guarantee against a new index jump. MR could distinguish targeted rebates from permanently raising the wage base. An agreement needs to specify which rules payroll offices apply at the next trigger.",
+      "rival_or_limit": "A transfer may fail a demand about the wage-setting mechanism itself. Restoring the indexed base compounds into later years. Applying the all-government yield to federal supply materially overstates the money available.",
+      "judgment_confidence": "medium",
+      "sources": [
+        "INDEX",
+        "PENSINDEX",
+        "COURT",
+        "MR25",
+        "V26",
+        "MENU"
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Unemployment insurance and municipal assistance",
+      "public_positions": "N-VA prioritises activation. PS put an employer obligation into the record: firms above 50 employees would hire 3% long-term unemployed, with training aid. This shifts responsibility to labour demand.",
+      "recorded_evidence": "The coalition accepted a time limit. Committee scrutiny exposed a material gap: the agreement envisaged a final job offer, while a deputy observed its absence from the bill (0909/013, p. 57).",
+      "alternatives": [
+        {
+          "id": "employment.A",
+          "design": "Give people approaching exhaustion a paid placement through a federal agreement with the regional employment services. Buy 5,000–10,000 places at €10,000 federal contribution.",
+          "balance_million": [
+            -100,
+            -50
+          ],
+          "basis": "Federal appropriation, before benefit offsets. Measure net additional jobs and displacement of ordinary hiring.",
+          "scored_flow": "annual federal contribution",
+          "official_costing": false
+        },
+        {
+          "id": "employment.B",
+          "design": "Keep the duration rule and reimburse 10,000–20,000 documented municipal transitions at €3,000 above existing compensation.",
+          "balance_million": [
+            -60,
+            -30
+          ],
+          "basis": "Federal transfer. The receipt cancels on general-government consolidation. Extra staff and benefit expenditure do not.",
+          "scored_flow": "annual intergovernmental transfer",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "PS could support a placement amendment without endorsing the time limit. MR and N-VA could insist on expiry and no general hiring quota. Regions must supply placements. Municipalities need payment for actual cases.",
+      "rival_or_limit": "A placement offer can become an additional sanction if there is no suitable job. PS may prefer to oppose the entire reform rather than legitimise even a funded transition.",
+      "judgment_confidence": "medium",
+      "sources": [
+        "NVA",
+        "PS",
+        "AC",
+        "AMEND",
+        "COM"
+      ]
+    },
+    {
+      "id": "pensions",
+      "title": "Pension eligibility and interrupted careers",
+      "public_positions": "PS gives late-career workers choice. PTB calls for retirement at 65 and would use wealth-tax revenue. MR’s programme explicitly considers arduous work. CD&V recognises unpaid family care.",
+      "recorded_evidence": "The Chamber approved the Arizona pension law in May 2026. An eligibility correction starts from that reform. A vote for a correction has little evidentiary value for support for the pension package.",
+      "alternatives": [
+        {
+          "id": "pensions.A",
+          "design": "For documented care gaps still penalised after existing credits, pay a capped transition supplement. Set aside €1,000 per recipient-year for 20,000–50,000 recipients.",
+          "balance_million": [
+            -50,
+            -20
+          ],
+          "basis": "Annual eligible stock, not an estimate of people covered by the law. Grandfather accrued rights. Recalculate overlapping entitlements first.",
+          "scored_flow": "annual benefit supplement",
+          "official_costing": false
+        },
+        {
+          "id": "pensions.B",
+          "design": "Offer a fixed payment to near-retirement heavy-work cohorts subject to occupational certification, €2,000 for 10,000–20,000 recipient-years.",
+          "balance_million": [
+            -40,
+            -20
+          ],
+          "basis": "Annual appropriation during a three-year transition. Later cohort ageing needs separate costing.",
+          "scored_flow": "annual transfer for three years",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "CD&V and Les Engagés could seek A for carers. MR could prefer occupational criteria in B. Unions and PS could insist on automatic eligibility and a right of appeal.",
+      "rival_or_limit": "A narrow bridge might make the wider penalty politically easier to retain. PTB’s stated retirement age makes opposition to final supply consistent with supporting relief.",
+      "judgment_confidence": "medium",
+      "sources": [
+        "PS",
+        "PTBPENS",
+        "MR",
+        "CDV",
+        "LE",
+        "PENS"
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health insurance, medicines and access",
+      "public_positions": "CD&V favours mandatory direct billing for specified primary-care providers (p. 26). Les Engagés supports wider direct billing (p. 224). A smaller up-front bill for a patient and a lower annual reimbursement price solve different problems.",
+      "recorded_evidence": "The INAMI General Council approved a €46.775bn insurance budget for 2026. Its €470.775m savings effort already includes €227.908m for medicines. Mutualities and social partners participate in implementation.",
+      "alternatives": [
+        {
+          "id": "health.A",
+          "design": "Retender selected off-patent medicines once current contracts expire. Return half the additional verified net saving to low-income patients through reduced copayments.",
+          "balance_million": [
+            0,
+            50
+          ],
+          "basis": "Sensitivity on €0–100m of incremental contract savings after rebates, supply safeguards and administration. Keep half. Existing savings excluded.",
+          "scored_flow": "annual net saving after reinvestment",
+          "official_costing": false
+        },
+        {
+          "id": "health.B",
+          "design": "Finance direct-billing software and claims support for 10,000–20,000 additional providers at €1,000 each.",
+          "balance_million": [
+            -20,
+            -10
+          ],
+          "basis": "One-year rollout. Direct billing changes cash timing. New consultations can raise recurrent spending outside the rollout envelope.",
+          "scored_flow": "one-year rollout",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "Vooruit and the centre parties could value protection at the counter. Budget negotiators could demand that the rebate is triggered by verified invoices. Providers need a payment deadline.",
+      "rival_or_limit": "Low prices can reduce supplier participation. Single-supplier risk or higher service use can erase savings. Parties may agree on access while insurers and providers disagree on the vehicle.",
+      "judgment_confidence": "medium",
+      "sources": [
+        "CDV",
+        "LE",
+        "VOORUIT",
+        "INAMI",
+        "AC"
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Electricity security and climate",
+      "public_positions": "MR supports nuclear extensions and restarts. Ecolo directs investment towards renewables. Vooruit’s programme makes technology choice conditional on cost, sustainability and safety (p. 165).",
+      "recorded_evidence": "The earlier De Croo coalition negotiated the two-reactor extension with Engie. The May 2025 Chamber vote on the wider nuclear law was 102–8 with 31 abstentions. The Court later left the potential acquisition of Engie’s Belgian nuclear activities out of its adjusted budget assessment because its price was uncertain.",
+      "alternatives": [
+        {
+          "id": "energy.A",
+          "design": "Keep existing commitments and fund independent safety, waste-liability and price studies before any new guarantee. Give Parliament a second vote on the contract.",
+          "balance_million": [
+            -20,
+            -10
+          ],
+          "basis": "One-year study appropriation of €10–20m. The state exposure under any later contract has no scored upper bound here.",
+          "scored_flow": "one-year study appropriation",
+          "official_costing": false
+        },
+        {
+          "id": "energy.B",
+          "design": "Purchase a time-limited peak-demand flexibility pilot, 200–400 MW at an assumed €50,000 per MW-year through a federal tender.",
+          "balance_million": [
+            -20,
+            -10
+          ],
+          "basis": "One-year federal pilot. Check additionality against the capacity mechanism, metering and EU aid clearance. System savings unbooked.",
+          "scored_flow": "one-year procurement",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "MR may value the option to proceed under A. Greens could support scrutiny or flexibility while withholding consent to another extension. A security-of-supply assessment with the same peak-demand assumptions makes the alternatives comparable.",
+      "rival_or_limit": "Green participation in an earlier emergency extension may reflect the supply shock. The 102 votes did not authorise a purchase at an unspecified price. If a guarantee is attached, withdraw the study-only range.",
+      "judgment_confidence": "high on recorded distinction, low on acceptance",
+      "sources": [
+        "MR",
+        "ECOLO",
+        "VOORUIT",
+        "ENGIE",
+        "NUCVOTE",
+        "COURT",
+        "ROLL"
+      ]
+    },
+    {
+      "id": "mobility",
+      "title": "Commuting and tax treatment of company cars",
+      "public_positions": "A transport benefit has different value to a shift worker with no late train and to a commuter with frequent rail. A headline mobility budget says little about who bears the switch.",
+      "recorded_evidence": "The coalition proposed wider mobility budgets (agreement p. 41). In January 2026 cabinet approved a first-phase draft. The FPB’s large tax-expenditure estimates aggregate several benefits and predate this change.",
+      "alternatives": [
+        {
+          "id": "mobility.A",
+          "design": "On renewal, trim the tax preference on high-price vehicles. Give affected workers a transferable rail or cycle allowance. Protect existing leases through maturity.",
+          "balance_million": [
+            0,
+            75
+          ],
+          "basis": "Assume 0–100,000 renewing contracts, €1,000 additional annual receipts each, 25% returned in allowances. Receipts start only at renewal.",
+          "scored_flow": "annual federal tax change after renewals",
+          "official_costing": false
+        },
+        {
+          "id": "mobility.B",
+          "design": "Offer a commuting credit of €250 to 100,000–200,000 low-paid workers outside company-car schemes, including verified rural travel.",
+          "balance_million": [
+            -50,
+            -25
+          ],
+          "basis": "Illustrative federal tax expenditure. Check overlap with employer allowances and existing commuting deductions.",
+          "scored_flow": "annual federal tax expenditure",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "Groen could ask for a cap that changes vehicle choice. MR or Open Vld could seek payroll simplicity and protection of signed leases. PS could object that only car beneficiaries share the dividend under A.",
+      "rival_or_limit": "B spreads eligibility but has no automatic financing. Operators and regions control much of the service. A federal tax change cannot promise a usable bus connection.",
+      "judgment_confidence": "low",
+      "sources": [
+        "MOB",
+        "MENU",
+        "AC",
+        "GROEN",
+        "MR",
+        "VLD"
+      ]
+    },
+    {
+      "id": "asylum",
+      "title": "Asylum reception and decisions",
+      "public_positions": "VB’s programme calls for an immigration stop (p. 19). N-VA seeks stricter migration policy. The reception duty and enforcement of court orders constrain the feasible bargain across parties.",
+      "recorded_evidence": "Fedasil reported saturation despite over 36,000 places in 2024. More than 10,000 single men lacked a place on registration day. Camara concerned a failure to implement a judicial order. The Court of Audit recorded €41m of additional reception impact in the 2026 adjustment.",
+      "alternatives": [
+        {
+          "id": "asylum.A",
+          "design": "Contract 1,000–2,000 additional standby places at an assumed €25 per place-day for availability, with access on legally assessed need.",
+          "balance_million": [
+            -18.25,
+            -9.125
+          ],
+          "basis": "365 days. Activation, meals and occupancy costs require a separate appropriation. Only the retainer is bounded.",
+          "scored_flow": "annual availability retainer only",
+          "official_costing": false
+        },
+        {
+          "id": "asylum.B",
+          "design": "Fund 200–400 additional casework and appeals-support posts at €80,000 all-in per year. Publish processing times, reversals and nights without reception.",
+          "balance_million": [
+            -32,
+            -16
+          ],
+          "basis": "Annual payroll. Credit zero bed-night savings until departures actually release capacity. Recruitment can lag.",
+          "scored_flow": "annual payroll",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "N-VA could value faster final decisions, Greens enforceable access. Contract renewal could depend on quality and timeliness together. A legal reception entitlement cannot wait for the pilot.",
+      "rival_or_limit": "The sides may want speed for opposite reasons. Counting fewer accommodated people as a saving rewards failure to comply. VB’s unsolicited support on speed would not demonstrate willingness to sustain this settlement.",
+      "judgment_confidence": "low",
+      "sources": [
+        "VB",
+        "NVA",
+        "AC",
+        "FEDASIL",
+        "CAMARA",
+        "COURT"
+      ]
+    },
+    {
+      "id": "defence",
+      "title": "Defence, Ukraine and recurrent finance",
+      "public_positions": "Open Vld calls for faster defence investment (p. 68). PTB challenges NATO’s role. Humanitarian support, collective defence and the financing instrument must be offered as distinct decisions.",
+      "recorded_evidence": "The Strategic Vision and Hague commitment constrain planning. The Court’s May 2026 audit found a remaining €735m financing problem for 2027–29 from reduced tax on profits linked to frozen Russian assets. Reclassifying existing expenditure can improve a NATO ratio without adding federal cash.",
+      "alternatives": [
+        {
+          "id": "defence.A",
+          "design": "Ring-fence an additional €200–300m per year of ordinary federal resources for defence commitments, conditional on a matching general-revenue measure and annual disclosure of temporary sources.",
+          "balance_million": [
+            -300,
+            -200
+          ],
+          "basis": "Gross added annual structural appropriation; matching receipts must be scored separately. €245m is an even split of the audit gap, not its annual schedule.",
+          "scored_flow": "annual gross appropriation before financing",
+          "official_costing": false
+        },
+        {
+          "id": "defence.B",
+          "design": "Keep the existing defence envelope and reserve €50–100m annually within it for European joint procurement, releasing it only after contract review. Vote a separate €25–50m humanitarian grant for Ukraine.",
+          "balance_million": [
+            -50,
+            -25
+          ],
+          "basis": "The reserve displaces other defence items euro for euro. Only the grant is incremental. No procurement discounts booked.",
+          "scored_flow": "annual incremental humanitarian grant",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "Liberals and N-VA could insist on a funded defence path. Vooruit or Les Engagés might value recurrent funding and parliamentary review. Humanitarian support is separable for critics of NATO. Combining the votes can lose that opening.",
+      "rival_or_limit": "Protected defence funding competes with health and indexation. Opponents may regard an apparent ring fence as a cut elsewhere. EU fiscal flexibility changes the expenditure rule, leaving the borrowing and interest bill.",
+      "judgment_confidence": "medium on financing constraint, low on acceptance",
+      "sources": [
+        "MIL",
+        "NATO",
+        "COURT",
+        "FLEX",
+        "PTBPEACE",
+        "VLD",
+        "AC"
+      ]
+    },
+    {
+      "id": "federalism",
+      "title": "Regional autonomy, solidarity and Brussels",
+      "public_positions": "N-VA argues for confederal change (p. 4). DéFI argues for a stronger federal state. PTB emphasises Belgian unity. Regional freedom over delivery can be negotiated separately from authority over entitlement.",
+      "recorded_evidence": "The eight-party Sixth State Reform agreement included Groen and Ecolo outside the six-party cabinet. Opposition support bought a defined institutional settlement. It did not commit the Greens to the rest of the government programme.",
+      "alternatives": [
+        {
+          "id": "federalism.A",
+          "design": "Keep benefit rights federal and fund a two-year bilingual Brussels placement and referral office shared by the employment services. Publish costs and placements by residence and service language.",
+          "balance_million": [
+            -15,
+            -5
+          ],
+          "basis": "Annual federal operating grant of €5–15m. Require partner agreement and account for any regional contribution separately.",
+          "scored_flow": "annual transfer for two years",
+          "official_costing": false
+        },
+        {
+          "id": "federalism.B",
+          "design": "Let participating regions choose delivery under a common entitlement and an agreed equalisation formula. Dedicate €20–40m annually in federal transition grants, with an independent audit and a review before renewal.",
+          "balance_million": [
+            -40,
+            -20
+          ],
+          "basis": "Federal outlay. An intergovernmental transfer alone has zero consolidated direct impact. Actual service delivery consumes resources.",
+          "scored_flow": "annual transition grant",
+          "official_costing": false
+        }
+      ],
+      "hypothetical_conditions": "N-VA could accept a delivery pilot as proof of responsibility and DéFI could value equal rights and bilingual access. Both could reject it if described as the first stage of a permanent transfer. Regional executives must sign.",
+      "rival_or_limit": "The historical bargain concerned constitutional design. It does not show consent to current decentralisation. If a competence or financing law must change, apply the legal procedure to that text and reopen the coalition calculation.",
+      "judgment_confidence": "low",
+      "sources": [
+        "NVA",
+        "DEFI1",
+        "PTB",
+        "SIX",
+        "CONST",
+        "LIST"
+      ]
+    }
+  ],
+  "bargaining_models": [
+    {
+      "model": "Issue-by-issue majority",
+      "rule": "Allow any issue bloc to pass a single amendment, given quorum and an agenda slot. Assume a separate, unknown supply decision.",
+      "interpretation": "Useful for the nuclear authorisation. It overstates the scope for a fiscal deal when every bloc can support the popular half of a trade and leave the financing to others.",
+      "stress_test": "Test whether the same signatories back both a costly amendment and its named offset when put to separate votes."
+    },
+    {
+      "model": "Cabinet unanimity before tabling",
+      "rule": "Each governing party can block a cabinet package before it reaches the floor. A deal must meet each party’s package conditions and pass the actual budget bills.",
+      "interpretation": "Explains why a possible alternative floor majority did not resolve the November impasse. It can miss private-member bills and issues explicitly released from discipline.",
+      "stress_test": "Relax one agenda veto for a named bill. Keep cabinet consent for appropriations and ask whether supply is secured."
+    },
+    {
+      "model": "Conditional exchange across issues",
+      "rule": "Table tax and insurance amendments together. Specify who receives the concession, an implementation date and a common commencement clause. Hold the benefit in reserve until the offset is collected.",
+      "interpretation": "A linked vote limits free-riding. Conditional commencement also transfers revenue risk to beneficiaries. A party requiring an unconditional index guarantee may prefer no agreement.",
+      "stress_test": "Run simultaneous passage against a sequence in which the first side receives its concession and can defect on the second. Treat an unenforceable side letter as a failed link."
+    },
+    {
+      "model": "Minority executive with negotiated supply",
+      "rule": "An external party may amend individual bills, abstain on a named budget or give time-limited supply and confidence. Specify duration, abstentions, renewal and excluded issues separately.",
+      "interpretation": "An outside party can obtain a concession without taking office. It also incurs the political cost of keeping the cabinet in office. Silence on a future budget gives no mandate for repeated support.",
+      "stress_test": "Remove one outside supporter at renewal. Recompute the actual quorum and votes cast. Failure leaves a funding or bargaining problem. Confidence and succession require a separate event."
+    },
+    {
+      "model": "Bargain across governments",
+      "rule": "Add the relevant regional executives and service providers whenever the federal offer requires implementation elsewhere. Give each a payment schedule and explicit consent condition.",
+      "interpretation": "A federal majority can shift benefit costs to municipalities or promise services that a region never agreed to deliver. Sixth State Reform shows outside partners can support a defined institutional bargain.",
+      "stress_test": "Withhold regional assent or consolidate intergovernmental transfers. Report service failure or the lower consolidated saving separately from the federal division."
+    }
+  ],
+  "illustrative_packages": [
+    {
+      "name": "A funded social compromise",
+      "options": [
+        "capital.A",
+        "employment.B",
+        "health.A"
+      ],
+      "balance_million": [
+        -10,
+        120
+      ],
+      "interpretation": "Full-year illustrative Entity I balance. The fiscal score can change sign even if every legislative condition holds. No claim that these measures alone can close the budget gap."
+    },
+    {
+      "name": "Add recurrent defence funding",
+      "options": [
+        "capital.A",
+        "employment.B",
+        "health.A",
+        "defence.A"
+      ],
+      "balance_million": [
+        -310,
+        -80
+      ],
+      "interpretation": "Even the favourable endpoint requires another €80m. The missing offset cannot be claimed from the €735m audit gap. If social concessions are guaranteed and capital receipts arrive a year late, the downside is larger."
+    },
+    {
+      "name": "Pay for an index guarantee",
+      "options": [
+        "capital.A",
+        "index.A"
+      ],
+      "balance_million": [
+        -50,
+        50
+      ],
+      "interpretation": "At the low capital yield the larger supplement is €50m short. Linking the supplement to cash receipts bounds the deficit but weakens the guarantee. If the demand is full restoration of the wage base, neither alternative meets it."
+    }
+  ],
+  "institutional_tests": [
+    {
+      "title": "Seats and language groups",
+      "judgment": "Use the Lab’s June 2024 electoral lists and July language register. The five lists have 82 seats (49 Dutch, 33 French). Without Vooruit they have 69. Adding the seven Open Vld list seats yields 76 (43 Dutch, 33 French). That illustrates an ordinary majority under full participation. It would leave the coalition without Vooruit’s package consent. List affiliation and later parliamentary membership differ.",
+      "sources": [
+        "LIST",
+        "CONST"
+      ]
+    },
+    {
+      "title": "Special-majority test",
+      "judgment": "Under full attendance and yes/no voting, the relevant Chamber test for an Article 4 special-majority law is 100 overall, 46 Dutch and 31 French. The five lists plus PS have 98 (49/49). Adding DéFI gets to 99. Adding Groen to the five plus PS gets to 104 (55/49). These are threshold demonstrations only. In practice check attendance in each language group, the required majority of votes cast in each and two thirds of votes cast overall. Apply the Senate limb where required. Ordinary federal budgets follow Article 74.",
+      "sources": [
+        "LIST",
+        "CONST",
+        "SIX"
+      ]
+    },
+    {
+      "title": "Cordon and stability",
+      "judgment": "Distinguish excluding VB from a negotiated pact, refusing a deal whose majority depends on VB, and counting votes legally cast. The nuclear roll call shows why the latter matters. Run all three cases. Distinguish an issue defeat from failure to pass supply. Provisional credits can buy time if authorised. They do not confer an agreed annual budget. Under Article 96 a constructive no-confidence motion proposing a successor requires an absolute majority of members. A prime minister can also tender resignation during negotiations without such a vote.",
+      "sources": [
+        "ROLL",
+        "KING",
+        "CONST",
+        "BUD"
+      ]
+    }
+  ],
+  "sources": {
+    "NVA": {
+      "label": "N-VA programme",
+      "url": "https://www.n-va.be/sites/n-va.be/files/2024-04/Verkiezingsprogramma.pdf"
+    },
+    "VB": {
+      "label": "Vlaams Belang programme",
+      "url": "https://www.vlaamsbelang.org/sites/default/files/2026-12/202403_Verkiezingsprogramma_DEF_Web.pdf"
+    },
+    "MR": {
+      "label": "MR programme",
+      "url": "https://www.mr.be/web/content/4425/PROGRAMME-GEN-2024-1.pdf"
+    },
+    "PS": {
+      "label": "PS programme",
+      "url": "https://assets.nationbuilder.com/psbe/pages/3323/attachments/original/1710241108/Programme_PS_2024.pdf?1710241108"
+    },
+    "LE": {
+      "label": "Les Engagés programme",
+      "url": "https://www.lesengages.be/wp-content/uploads/2024/02/lesengages_programme2024_complet_2_v2.pdf"
+    },
+    "VOORUIT": {
+      "label": "Vooruit programme",
+      "url": "https://assets.nationbuilder.com/vooruit/pages/11936/attachments/original/1712575340/Vooruit_programma_2024.pdf?1712575340"
+    },
+    "CDV": {
+      "label": "CD&V programme",
+      "url": "https://assets.nationbuilder.com/cdenv/pages/8534/attachments/original/1713685808/VKprog_vcongresapril.pdf"
+    },
+    "VLD": {
+      "label": "Open Vld programme",
+      "url": "https://web.archive.org/web/20240728145739id_/https://assets.nationbuilder.com/openvld/pages/29787/attachments/original/1716445819/Partijprogramma_1.0.9.pdf?1716445819"
+    },
+    "GROEN": {
+      "label": "Groen programme",
+      "url": "https://assets.nationbuilder.com/groen/pages/16938/attachments/original/1710591090/Programma_Groen.pdf"
+    },
+    "ECOLO": {
+      "label": "Ecolo programme",
+      "url": "https://ecolo.be/wp-content/uploads/2024/02/2024-Programme-consolide-final.pdf"
+    },
+    "PTB": {
+      "label": "PTB/PVDA programme",
+      "url": "https://www.ptb.be/programme"
+    },
+    "DEFI": {
+      "label": "DéFI programme",
+      "url": "https://www.defi.be/nos-publications/"
+    },
+    "AC": {
+      "label": "Federal coalition agreement, 31 January 2025",
+      "url": "https://cnt-nar.be/sites/default/files/documents/fr/RegeerAkkoord-NL-DEF.pdf"
+    },
+    "FPB": {
+      "label": "FPB, DC2024 scope",
+      "url": "https://www.plan.be/nl/publicaties/de-resultaten-van-de-doorrekening-2024-zijn"
+    },
+    "OECD": {
+      "label": "OECD review of the 2019 exercise",
+      "url": "https://www.oecd.org/en/publications/2023/10/oecd-review-of-the-belgian-federal-planning-bureau_8cd55fd7/full-report/component-6.html"
+    },
+    "MENU": {
+      "label": "FPB, options for the 2027 budget, June 2026",
+      "url": "https://www.plan.be/nl/publicaties/beleidsopties-voor-de-begrotingsopmaak-2027"
+    },
+    "COURT": {
+      "label": "Court of Audit, May 2026 adjusted budget, DOC 56 1469/002",
+      "url": "https://www.lachambre.be/FLWB/pdf/56/1469/56K1469002.pdf"
+    },
+    "FIN": {
+      "label": "SPF Finance, securities-account rate",
+      "url": "https://finances.belgium.be/fr/E-services/divtax"
+    },
+    "MR25": {
+      "label": "MR, November 2025 budget statement",
+      "url": "https://www.mr.be/en/actu/our-positions-3/federal-budget-agreement-thanks-to-the-mr-purchasing-power-and-competitiveness-are-guaranteed-1624"
+    },
+    "V26": {
+      "label": "VRT, Vooruit conditions, 25 November 2026",
+      "url": "https://www.vrt.be/vrtmax/a-z/de-afspraak/2026/de-afspraak-d20261125/"
+    },
+    "KING": {
+      "label": "Palace communiqué, 6 November 2026",
+      "url": "https://www.monarchie.be/nl/agenda/audientie-met-de-eerste-minister-56"
+    },
+    "DEC": {
+      "label": "Budget talks reported on 2 December 2026",
+      "url": "https://www.brusselstimes.com/belgium/2433790/de-wever-to-meet-with-party-leaders-deputy-premiers-on-thursday"
+    },
+    "BUD": {
+      "label": "Chamber, 2026 ways and means law",
+      "url": "https://www.dekamer.be/flwb/html/56/F/56K1279.html"
+    },
+    "AMEND": {
+      "label": "Employment committee, DOC 56 0909/013",
+      "url": "https://www.lachambre.be/doc/FLWB/pdf/56/0909/56K0909013.pdf#page=31"
+    },
+    "COM": {
+      "label": "Finance committee, DOC 56 0909/021",
+      "url": "https://www.lachambre.be/FLWB/pdf/56/0909/56K0909021.pdf#page=34"
+    },
+    "NUCVOTE": {
+      "label": "Chamber, division 4, 15 May 2025",
+      "url": "https://www.lachambre.be/kvvcr/pdf_sections/newsletter/0000025097/56-030-vote_propositions.pdf"
+    },
+    "ENGIE": {
+      "label": "Commission decision on Doel 4 and Tihange 3",
+      "url": "https://eur-lex.europa.eu/eli/dec/2025/2370"
+    },
+    "PENS": {
+      "label": "Federal government, pension law approval",
+      "url": "https://news.belgium.be/fr/reforme-des-pensions-ce-qui-change-pour-les-independants"
+    },
+    "INAMI": {
+      "label": "INAMI, 2026 health insurance budget",
+      "url": "https://www.inami.fgov.be/fr/actualites/le-budget-de-l-assurance-soins-de-sante-s-elevera-en-2026-a-46-775-milliards-d-euros"
+    },
+    "MOB": {
+      "label": "Federal cabinet, mobility budget draft",
+      "url": "https://news.belgium.be/fr/modification-de-diverses-dispositions-relatives-au-budget-mobilite"
+    },
+    "FEDASIL": {
+      "label": "Fedasil, 2024 annual report",
+      "url": "https://fedasil.be/sites/default/files/annual%20report%202024.pdf#page=4"
+    },
+    "CAMARA": {
+      "label": "ECtHR, Camara v Belgium",
+      "url": "https://hudoc.echr.coe.int/?i=001-226093"
+    },
+    "MIL": {
+      "label": "Belgian Defence, Strategic Vision 2025",
+      "url": "https://www.mil.be/media/ac5okcnp/strategic-vision-2025-extended.pdf"
+    },
+    "NATO": {
+      "label": "NATO, Hague declaration",
+      "url": "https://nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration"
+    },
+    "FLEX": {
+      "label": "EU Council, defence spending flexibility",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/07/08/council-activates-flexibility-in-eu-fiscal-rules-for-15-member-states-to-increase-defence-spending/"
+    },
+    "SIX": {
+      "label": "IPU, Sixth State Reform and cabinet",
+      "url": "https://data.ipu.org/parliament/BE/BE-LC01/election/BE-LC01-E20140525/"
+    },
+    "CONST": {
+      "label": "Belgian Constitution",
+      "url": "https://www.const-court.be/public/base/en/belgian_constitution.pdf"
+    },
+    "LIST": {
+      "label": "Chamber language-group register, July 2024",
+      "url": "https://www.lachambre.be/FLWB/PDF/56/0002/56K0002001.pdf"
+    },
+    "PTBPEACE": {
+      "label": "PTB, peace platform",
+      "url": "https://www.ptb.be/programme/paix"
+    },
+    "PTBPENS": {
+      "label": "PTB, pensions platform",
+      "url": "https://www.ptb.be/programme/pension"
+    },
+    "DEFI1": {
+      "label": "DéFI, federal institutions booklet",
+      "url": "https://www.defi.be/wp-content/uploads/livret-axe-1-corr-0324-bd.pdf"
+    },
+    "DEFI4": {
+      "label": "DéFI, social protection booklet",
+      "url": "https://www.defi.be/wp-content/uploads/livret_axe-_4_corr2024_bd.pdf"
+    },
+    "BONUS": {
+      "label": "CD&V DC2024 work-bonus submission",
+      "url": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=4"
+    },
+    "INDEX": {
+      "label": "SPF Employment, wage index rules",
+      "url": "https://emploi.belgique.be/fr/themes/remuneration/indexation-automatique-des-salaires/index-centimes"
+    },
+    "PENSINDEX": {
+      "label": "Pension Service, capped adjustments",
+      "url": "https://www.sfpd.fgov.be/fr/montant-de-la-pension/calcul/indexation"
+    },
+    "ROLL": {
+      "label": "Chamber, named division 4",
+      "url": "https://www.dekamer.be/doc/PCRI/html/56/ip042x.html"
+    },
+    "FPBpress": {
+      "label": "FPB, 7 May 2024 press release",
+      "url": "https://www.dc2024.be/uploaded/files/202405070626260.20240507_PC_DC2024.pdf"
+    }
+  },
+  "party_evidence": [
+    {
+      "party": "NVA",
+      "programme": "Confederal reform and an employment-based safety net (pp. 4, 9).",
+      "interpretation": "A federal deal postponing institutional reform has precedent in its own 2025 coalition agreement. A delivery pilot would test how much policy autonomy suffices.",
+      "sources": [
+        "NVA",
+        "AC"
+      ]
+    },
+    {
+      "party": "VB",
+      "programme": "An immigration stop alongside exemptions in unemployment policy for specified groups (pp. 19, 33).",
+      "interpretation": "Barbara Pas supported the nuclear bill. That observation can inform the floor scenario even if partners refuse to negotiate with VB.",
+      "sources": [
+        "VB",
+        "ROLL"
+      ]
+    },
+    {
+      "party": "MR",
+      "programme": "Nuclear extension and recognition of arduous work in pension design (programme sections 2.1.1 and 1.5.1.4).",
+      "interpretation": "MR defended the November 2025 package. Its legal and distributional details constrain claims that any measure called a new tax is automatically disqualifying.",
+      "sources": [
+        "MR",
+        "MR25",
+        "FIN"
+      ]
+    },
+    {
+      "party": "PS",
+      "programme": "A choice over the end of one’s career and explicit proposals to secure pension regimes (pensions chapter).",
+      "interpretation": "The PS employment amendment is evidence for shifting part of the obligation to employers. The quoted jobs figure in the debate is the proponent’s claim and is excluded from the score.",
+      "sources": [
+        "PS",
+        "AMEND"
+      ]
+    },
+    {
+      "party": "PTB",
+      "programme": "Retirement at 65, wealth taxation and a challenge to NATO’s role.",
+      "interpretation": "Kemal Bilmez voted against the amended finance articles. A wealth-tax amendment can be attractive while supply tied to higher defence spending remains unacceptable.",
+      "sources": [
+        "PTBPENS",
+        "PTBPEACE",
+        "COM"
+      ]
+    },
+    {
+      "party": "LE",
+      "programme": "Recognition of arduous careers and of family carers, and wider third-party billing (pp. 10, 31, 224).",
+      "interpretation": "Its representatives supported the finance articles alongside MR. Access and care concessions are plausible bargaining demands, with no established minimum size.",
+      "sources": [
+        "LE",
+        "COM"
+      ]
+    },
+    {
+      "party": "VOORUIT",
+      "programme": "Automatic wage indexation (p. 28) and scrutiny of energy technologies against several criteria (p. 165).",
+      "interpretation": "Achraf El Yakhloufi backed the finance articles. The chair later set public conditions on the new budget. The subject, date and package differ.",
+      "sources": [
+        "VOORUIT",
+        "COM",
+        "V26"
+      ]
+    },
+    {
+      "party": "CDV",
+      "programme": "Mandatory direct billing in selected care professions and recognition of informal care (pp. 11, 26).",
+      "interpretation": "Its DC2024 work bonus offers a specific distribution mechanism. Its committee vote for the coalition text does not reveal the exchange rate between that bonus and pension concessions.",
+      "sources": [
+        "CDV",
+        "BONUS",
+        "COM"
+      ]
+    },
+    {
+      "party": "VLD",
+      "programme": "Stronger defence and future nuclear investment (pp. 56, 68 of v1.0.9).",
+      "interpretation": "Vincent Van Quickenborne voted for the nuclear bill and against the amended finance articles. Treating him as a generic substitute for a coalition partner would lose this distinction.",
+      "sources": [
+        "VLD",
+        "ROLL",
+        "COM"
+      ]
+    },
+    {
+      "party": "GROEN",
+      "programme": "Recognises care work and opposes compulsory community service linked to unemployment benefits (pp. 18, 30).",
+      "interpretation": "Dieter Vanbesien represented Ecolo–Groen in the finance committee. One joint group vote does not supply two independently observed list preferences.",
+      "sources": [
+        "GROEN",
+        "COM"
+      ]
+    },
+    {
+      "party": "ECOLO",
+      "programme": "Prioritises renewable energy and rejects treating nuclear as clean or renewable (p. 19).",
+      "interpretation": "The earlier extension agreement gives evidence of an emergency accommodation. It leaves willingness to support a fresh state acquisition unknown.",
+      "sources": [
+        "ECOLO",
+        "ENGIE",
+        "COURT"
+      ]
+    },
+    {
+      "party": "DEFI",
+      "programme": "A stronger federal state, with a separate programme on social protection.",
+      "interpretation": "François De Smet voted for the nuclear bill. That vote supplies no authority to offer his list’s seat in exchange for an institutional or budget concession.",
+      "sources": [
+        "DEFI1",
+        "DEFI4",
+        "ROLL"
+      ]
+    }
+  ],
+  "integration": [
+    "Keep the two options per domain behind a separate scenario switch. Preserve historical DC2024 IDs and their original price years. Every policy here is an authored counterfactual.",
+    "Use the same twelve historical list codes as data/parties.json. Keep unknown as the default for actor × proposal × stage. Attach scope to each observation: named member, committee group, list or cabinet. A statement or a committee vote cannot fill the packageSupport field.",
+    "Replace inferred extra supporters with requirements on the actual package: named offset, beneficiary, implementation partner, commencement, remaining veto and confidence or supply horizon. Record who controls the agenda. A missing commitment returns undetermined.",
+    "Require separate ballots for amendments, revenue, appropriations and any confidence question, with abstentions and the legal procedure per bill. For the cordon run negotiation exclusion and dependence tests in addition to the current counted-seat sensitivity.",
+    "Keep the existing solver as an arithmetic benchmark. Add an Entity I ledger, a consolidated ledger and a contingent-liability register before aggregating. Store time horizon, first-year rollout and overlap. Never convert an appropriation cap or a delayed payment into a recurring saving."
+  ],
+  "limitations": [
+    "Full programme documents and party web chapters were used selectively. The positions cited have locators or chapter links. This is not an exhaustive coding of every pledge. Party platforms span multiple levels of government.",
+    "The observed votes are deliberately contrasting cases, not a representative sample of divisions. They cannot identify individual reservation prices, informal vetoes or vote probabilities. Public negotiating lines can reflect positioning as well as conviction.",
+    "No independent human panel, survey, second-model consensus or party validation. The alternatives, thresholds and confidence labels are this analyst’s judgments. A low-confidence inference should be reversible if a contrary vote, signed agreement or cost estimate emerges.",
+    "Most ranges specify an exposure for a given design. The electorate, tax base, take-up, administrative cost and behavioural reactions still need official costing. Neither the three examples nor the individual ranges identify an achievable €10bn package. No post-2 December outcome is assumed."
+  ]
+}
