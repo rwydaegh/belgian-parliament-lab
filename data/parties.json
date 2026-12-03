@@ -1,0 +1,14 @@
+[
+  {"code":"NVA","name":"N-VA","seats":24,"nl":24,"fr":0,"color":"#dcad21","government":true},
+  {"code":"VB","name":"Vlaams Belang","seats":20,"nl":20,"fr":0,"color":"#655525","government":false},
+  {"code":"MR","name":"MR","seats":20,"nl":1,"fr":19,"color":"#2762a5","government":true},
+  {"code":"PS","name":"PS","seats":16,"nl":0,"fr":16,"color":"#c53544","government":false},
+  {"code":"PTB","name":"PTB/PVDA","seats":15,"nl":7,"fr":8,"color":"#962832","government":false},
+  {"code":"LE","name":"Les Engagés","seats":14,"nl":0,"fr":14,"color":"#1c9eaa","government":true},
+  {"code":"VOORUIT","name":"Vooruit","seats":13,"nl":13,"fr":0,"color":"#e54d59","government":true},
+  {"code":"CDV","name":"CD&V","seats":11,"nl":11,"fr":0,"color":"#d77b29","government":true},
+  {"code":"VLD","name":"Open Vld","seats":7,"nl":7,"fr":0,"color":"#2d92c7","government":false},
+  {"code":"GROEN","name":"Groen","seats":6,"nl":6,"fr":0,"color":"#4d9d4c","government":false},
+  {"code":"ECOLO","name":"Ecolo","seats":3,"nl":1,"fr":2,"color":"#277b4d","government":false},
+  {"code":"DEFI","name":"DéFI","seats":1,"nl":0,"fr":1,"color":"#9d4a9b","government":false}
+]

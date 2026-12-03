@@ -1,0 +1,2375 @@
+{
+  "source": "https://www.plan.be/sites/default/files/documents/DATA_BUDGET2027_13320.xlsx",
+  "sheet": "Lijst met voorstellen",
+  "sha256": "266a46ab5c3eaf010a72353a5633beaaba8117bd68d2ec671dd9b072fcf51415",
+  "note": "Column F as printed. Includes financial transactions. Blank means uncosted. Figures cannot be added or treated as fresh savings.",
+  "rows": [
+    {
+      "row": 2,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Supprimer progressivement les niches fiscales à l'IPP (voitures de société, écochèques et chèques-repas)",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel DéFI 102, zie: https://www.dc2024.be/uploaded/downloads/DEFI.pdf",
+      "historicalImpulse2029MillionEUR": 4459
+    },
+    {
+      "row": 3,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Globalisation des revenus financiers et taxation des loyers réels",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel DéFI 105, zie: https://www.dc2024.be/uploaded/downloads/DEFI.pdf",
+      "historicalImpulse2029MillionEUR": 6369
+    },
+    {
+      "row": 4,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Globalisation des revenus du travail et du capital",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Ecolo 102, zie: https://www.dc2024.be/uploaded/downloads/ECOLO.pdf",
+      "historicalImpulse2029MillionEUR": 6369
+    },
+    {
+      "row": 5,
+      "category": "Roerende voorheffing",
+      "subcategory": "Vermogensbelasting",
+      "description": "Contribution des gros patrimoines nets supérieurs à 1 million d’euros",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Ecolo 103, zie: https://www.dc2024.be/uploaded/downloads/ECOLO.pdf",
+      "historicalImpulse2029MillionEUR": 3658
+    },
+    {
+      "row": 6,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Suppression de l’avantage fiscal lié à la voiture salaire et à la carte carburant",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Ecolo 105, zie: https://www.dc2024.be/uploaded/downloads/ECOLO.pdf",
+      "historicalImpulse2029MillionEUR": 5213
+    },
+    {
+      "row": 7,
+      "category": "Roerende voorheffing",
+      "subcategory": "Vermogensbelasting",
+      "description": "Een miljonairsbelasting op grote vermogens",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 105, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 2013
+    },
+    {
+      "row": 8,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Een meer rechtvaardige bijdrage op vermogenswinsten",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 106, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 11265
+    },
+    {
+      "row": 9,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "DBI",
+      "description": "Minder uitzonderingsregimes in de vennootschapsbelasting",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 109, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 1050
+    },
+    {
+      "row": 10,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Aanpassing fiscale en parafiscale behandeling van componenten van alternatieve verloning",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 110-112, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 5452
+    },
+    {
+      "row": 11,
+      "category": "Sociale bijdragen",
+      "subcategory": "Herziening loonsubsidies",
+      "description": "Aanwervingssubsidie eerste werknemer beperken in de tijd en hoogte degressief maken",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 114, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 495
+    },
+    {
+      "row": 12,
+      "category": "Roerende voorheffing",
+      "subcategory": "Meerwaardebelasting",
+      "description": "Taxation du capital (plus-value)",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Les Engagés 103, Zie: https://www.dc2024.be/uploaded/downloads/LE.pdf",
+      "historicalImpulse2029MillionEUR": 2889
+    },
+    {
+      "row": 13,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Globaliser les revenus",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PS 101, zie: https://www.dc2024.be/uploaded/downloads/PS.pdf",
+      "historicalImpulse2029MillionEUR": 5649
+    },
+    {
+      "row": 14,
+      "category": "Roerende voorheffing",
+      "subcategory": "Vermogensbelasting",
+      "description": "Taxer le patrimoine",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PS 102, zie: https://www.dc2024.be/uploaded/downloads/PS.pdf",
+      "historicalImpulse2029MillionEUR": 7558
+    },
+    {
+      "row": 15,
+      "category": "Roerende voorheffing",
+      "subcategory": "Meerwaardebelasting",
+      "description": "Taxer les plus-values",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PS 103, zie: https://www.dc2024.be/uploaded/downloads/PS.pdf",
+      "historicalImpulse2029MillionEUR": 2889
+    },
+    {
+      "row": 16,
+      "category": "Roerende voorheffing",
+      "subcategory": "Vermogensbelasting",
+      "description": "Taxe des millionnaires | miljonairsbelasting",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PVDA-PTB 101, zie: https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf",
+      "historicalImpulse2029MillionEUR": 3907
+    },
+    {
+      "row": 17,
+      "category": "Roerende voorheffing",
+      "subcategory": "Meerwaardebelasting",
+      "description": "Imposition des plus-values financières | Belasting op de financiële meerwaarde",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PVDA-PTB 103, zie: https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf",
+      "historicalImpulse2029MillionEUR": 3772
+    },
+    {
+      "row": 18,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "Bankentaks",
+      "description": "Taxe sur les surprofits bancaires | Overwinstbelasting voor de banken",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PVDA-PTB 104, zie: https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf",
+      "historicalImpulse2029MillionEUR": 640
+    },
+    {
+      "row": 19,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Globalisering personenbelasting: inkomsten uit financieel vermogen",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Vooruit 103, zie: https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf",
+      "historicalImpulse2029MillionEUR": 9695
+    },
+    {
+      "row": 20,
+      "category": "Personenbelasting",
+      "subcategory": "Huurinkomsten",
+      "description": "Globalisering personenbelasting: reële huurinkomsten",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Vooruit 104, zie: https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf",
+      "historicalImpulse2029MillionEUR": 676
+    },
+    {
+      "row": 21,
+      "category": "Roerende voorheffing",
+      "subcategory": "Meerwaardebelasting",
+      "description": "Globalisering personenbelasting: meerwaarden op aandelen",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Vooruit 105, zie: https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf",
+      "historicalImpulse2029MillionEUR": 2889
+    },
+    {
+      "row": 22,
+      "category": "Ziekte- en invaliditeitsuitkering",
+      "subcategory": null,
+      "description": "Versterking re-integratie langdurig zieken",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel CD&V 204, zie: https://www.dc2024.be/uploaded/downloads/CDV.pdf",
+      "historicalImpulse2029MillionEUR": 574
+    },
+    {
+      "row": 23,
+      "category": "Personenbelasting",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "Réforme de l’exonération fiscale pour les enfants à charge (en combinaison avec des allocations familiales à 300 euros)",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Les Engagés 302, Zie: https://www.dc2024.be/uploaded/downloads/LE.pdf",
+      "historicalImpulse2029MillionEUR": 1983
+    },
+    {
+      "row": 24,
+      "category": "Pensioenen",
+      "subcategory": null,
+      "description": "We voorzien een bijdrage van de allerhoogste pensioenen",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 301, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 841
+    },
+    {
+      "row": 25,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "We hervormen het leefloon zodat de kloof tussen werken en niet-werken groter wordt",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 304, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 507
+    },
+    {
+      "row": 26,
+      "category": "Sociale bijdragen",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "Elargir la base de perception des cotisations patronales à toutes les formes de rémunérations alternatives",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel PS 302, zie: https://www.dc2024.be/uploaded/downloads/PS.pdf",
+      "historicalImpulse2029MillionEUR": 2055
+    },
+    {
+      "row": 27,
+      "category": "Pensioenen",
+      "subcategory": null,
+      "description": "Eerlijke pensioenen door de verlaging van het maximumpensioen.",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel VB 303, zie: https://www.dc2024.be/uploaded/downloads/VB.pdf",
+      "historicalImpulse2029MillionEUR": 788
+    },
+    {
+      "row": 28,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Groeinorm",
+      "description": "Behoud van wettelijke groeinorm van 2,5% op de begroting van de ziekteverzekering (RIZIV)",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 401, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 1244
+    },
+    {
+      "row": 29,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Groeinorm",
+      "description": "We brengen de uitgaven gezondheidszorg meer in lijn met de economische groei",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 401, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 4537
+    },
+    {
+      "row": 30,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Groeinorm",
+      "description": "We maken onze gezondheidszorg financieel houdbaar op lange termijn door de groeinorm te verlagen naar 1,5% (boven op de index).",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Open VLD 402, zie: https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf",
+      "historicalImpulse2029MillionEUR": 3253
+    },
+    {
+      "row": 31,
+      "category": "Ziekte- en invaliditeitsuitkering",
+      "subcategory": null,
+      "description": "We willen langdurige arbeidsongeschiktheid vermijden en de re-integratie van langdurig zieken/invaliden in de arbeidsmarkt bevorderen",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 403, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 796
+    },
+    {
+      "row": 32,
+      "category": "Lonen en Werking",
+      "subcategory": "Migratie en ontwikkelingssamenwerking",
+      "description": "Migratiekosten beperken door de afbouw van de asielinstroom en de verhoging van de asieluitstroom.",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel VB 401, zie: https://www.dc2024.be/uploaded/downloads/VB.pdf",
+      "historicalImpulse2029MillionEUR": 716
+    },
+    {
+      "row": 33,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Financiële operatie",
+      "description": "Strategisch investeren door de verkoop van niet-strategische overheidsparticipaties.",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel VB 504, zie: https://www.dc2024.be/uploaded/downloads/VB.pdf",
+      "historicalImpulse2029MillionEUR": 15000
+    },
+    {
+      "row": 34,
+      "category": "Subsidies",
+      "subcategory": "Besparing",
+      "description": "We verminderen subsidies op federaal niveau en bouwen taken af",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 601, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 1291
+    },
+    {
+      "row": 35,
+      "category": "Lonen en Werking",
+      "subcategory": "Migratie en ontwikkelingssamenwerking",
+      "description": "We passen ontwikkelingssamenwerking binnen een bredere economische en veiligheidsagenda",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 603, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 1432
+    },
+    {
+      "row": 36,
+      "category": "Lonen en Werking",
+      "subcategory": "Migratie en ontwikkelingssamenwerking",
+      "description": "We beperken de instroom inzake migratie",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 607, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 548
+    },
+    {
+      "row": 37,
+      "category": "Subsidies",
+      "subcategory": "Besparing",
+      "description": "Besparing op bedrijfssubsidies",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Vooruit 603, zie: https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf",
+      "historicalImpulse2029MillionEUR": 936
+    },
+    {
+      "row": 38,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Financiële operatie",
+      "description": "We verkopen niet-strategische overheidsparticipaties: we spreiden de opbrengst gelijkmatig in schuldafbouw en extra investeringen (defensie en energie)",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel N-VA 702, zie: https://www.dc2024.be/uploaded/downloads/NVA.pdf",
+      "historicalImpulse2029MillionEUR": 10000
+    },
+    {
+      "row": 39,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "Afbouwen van fossiele subsidies transportsector en vlottere mobiliteit dankzij een sturende verkeersfiscaliteit",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Groen 804, zie: https://www.dc2024.be/uploaded/downloads/GROEN.pdf",
+      "historicalImpulse2029MillionEUR": 1256
+    },
+    {
+      "row": 40,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "Afschaffing subsidie professionele diesel",
+      "type": "DC2024 carry-forward",
+      "sourceReference": "DC Maatregel Vooruit 803, zie: https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf",
+      "historicalImpulse2029MillionEUR": 825
+    },
+    {
+      "row": 41,
+      "category": "Sociale bijdragen",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "1. Le financement des soins de santé par tous les revenus",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 42,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "2a. Suppression de tous les régimes (para)fiscaux plus favorables concernant les rémunérations alternatives - DEEL FISCAAL",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 43,
+      "category": "Sociale bijdragen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "2b. Suppression de tous les régimes (para)fiscaux plus favorables concernant les rémunérations alternatives - DEEL PARAFISCAAL",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 44,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "3. Suppression de diverses niches à l'IPP",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 45,
+      "category": "Sociale bijdragen",
+      "subcategory": "Plafonnering sociale bijdragen",
+      "description": "4. Plafonnement des cotisations sociales",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 46,
+      "category": "Personenbelasting",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "5a. Réduire-supprimer les \"pièges à la promotion\" - DEEL FISCALITEIT",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 47,
+      "category": "Sociale bijdragen",
+      "subcategory": "Herziening loonsubsidies",
+      "description": "5b. Réduire-supprimer les \"pièges à la promotion\" - DEEL PARAFISCALITEIT",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 48,
+      "category": "Meerdere categorieën: diverse sociale uitkeringen",
+      "subcategory": "Herziening inkomenstoetsing",
+      "description": "6. Tenir compte de tous les revenus pour l'accès à divers dispositifs sociaux ou autres",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 49,
+      "category": "Personenbelasting",
+      "subcategory": null,
+      "description": "8a. Remplacement des bonus à l'emploi et fiscal par un crédit d'impôt - DEEL FISCALITEIT",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 50,
+      "category": "Sociale bijdragen",
+      "subcategory": "Herziening loonsubsidies",
+      "description": "8b. Remplacement des bonus à l'emploi et fiscal par un crédit d'impôt - DEEL PARAFISCALITEIT",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 51,
+      "category": "Personenbelasting",
+      "subcategory": null,
+      "description": "9. La prise en compte de personnes à charge se fera par la mise en place de crédits d'impôt",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 52,
+      "category": "Personenbelasting",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "10. Remplacement de la quotité exemptée par un crédit d'impôt",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 53,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "11. Toutes les rémunérations annuelles sont ramenées à une seule rémunération mensuelle",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 54,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "12. Harmonisation des systèmes d'indexation",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 55,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit belastinginning",
+      "description": "13. La perception des prélèvements (para)fiscaux obligatoires sera unifiée",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 56,
+      "category": "Personenbelasting",
+      "subcategory": "Geplande verlaging herzien",
+      "description": "(KT) Geplande verlaging van de personenbelasting uitstellen/afvoeren.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 57,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "(KT) Verdere verbreding van de fiscale en parafiscale aanslagbasis(sen)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 58,
+      "category": "Sociale bijdragen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "(KT) Verdere verbreding van de fiscale en parafiscale aanslagbasis(sen)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 59,
+      "category": "Roerende voorheffing",
+      "subcategory": "Meerwaardebelasting",
+      "description": "(KT) Verdere verbreding van de fiscale en parafiscale aanslagbasis(sen)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 60,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "(LT) Brede belastinghervorming - Deel Belastingverschuiving",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 61,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "(LT) Brede belastinghervorming - Deel Schrappen (para)fiscale uitzonderingsregimes",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 62,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "(LT) Brede belastinghervorming - Deel Ombouw/afbouw fossiele brandstofsubsidies",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 63,
+      "category": "Sociale bijdragen",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "(LT) Invoering van algemene sociale bijdrage",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 64,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Blijvend streven naar een controle van de uitgaven in gezondheidszorg via efficiëntie-oefeningen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 65,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Bijdrage G&G en lokale overheden",
+      "description": "Bijdrage van de regio's aan de besparingen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 66,
+      "category": "BTW",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Vereenvoudiging en verhoging van consumptiebelastingen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 67,
+      "category": "Personenbelasting",
+      "subcategory": "Geplande verlaging herzien",
+      "description": "Afvoeren verhoging van de belastingvrije som in de personenbelasting",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 68,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Belastingcoördinatie",
+      "description": "Doorschuiven belastingverlaging naar de regio's",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 69,
+      "category": "Personenbelasting",
+      "subcategory": "kapitaal- en vermogensinkomsten - Dual income",
+      "description": "Dual income tax",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 70,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Grondige kuis in de regulering",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 71,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Afschaffen van de automatische loonindexering en de loonnormwet",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 72,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "1. Modification du mode de calcul de l'avantage de toute nature relatif aux voitures de société",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 73,
+      "category": "Roerende voorheffing",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "2. Uniformiser la fiscalité mobilière",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 74,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "3. Prévoir davantage de spending reviews",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 75,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "4. Revoir le traitement des flexi-jobs",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 76,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Strijd tegen fraude",
+      "description": "5. Améliorer la lutte contre la fraude fiscale",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 77,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Bijdrage G&G en lokale overheden",
+      "description": "Schrappen van diverse uitgaven die tot bevoegdheid van de Gemeenschappen en Gewesten behoren, zie federale uitgaven i.v.m. wetenschapsbeleid",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 78,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Bijdrage G&G en lokale overheden",
+      "description": "Gewesten betrekken bij de financiering van de politie- en veiligheidszones",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 79,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "Een grondige aanpak van de problematiek van de overheidsfinanciën vereist een staatshervorming en een grondige herziening van de BFW",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 80,
+      "category": "Overdrachten naar EU",
+      "subcategory": "Beleid op EU-niveau",
+      "description": "Bij de onderhandelingen over nieuw eigen middelen besluit proberen de 25% inningskost inzake douanerechten te verhogen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 81,
+      "category": "Overdrachten naar EU",
+      "subcategory": "Beleid op EU-niveau",
+      "description": "Gesprekken over een nieuw MFK van de Unie goed opvolgen om de bijkomende bijdrage van België te beperken",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 82,
+      "category": "BTW",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Hervorming BTW: laag tarief van 7-8% en hoog tarief van 22-23%",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 83,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Strijd tegen fraude",
+      "description": "Misbruiken in de auteursrechten aanpakken",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 84,
+      "category": "Personenbelasting",
+      "subcategory": "Huurinkomsten",
+      "description": "Private huurinkomsten belasten",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 85,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Gebruik van tankkaarten in relatie tot bedrijfswagens",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 86,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Afschaffen eco- en maaltijdcheques (onder 'normaal loon' laten  vallen), in combinatie met hervorming personenbelasting, incl. dalende tarieven",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 87,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Uitbreiding van derde pensioenpijler",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 88,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Financiële operatie",
+      "description": "Verdere verkoop van federale overheisactiva, rekening houdende met strategisch belang",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 89,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Remgeld",
+      "description": "Remgeld verhogen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 90,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Remgeld",
+      "description": "Een 'franchise' invoeren van medische kosten (eventueel met sociale correctie) waarbij mutualiteit pas tussenkomt vanaf een bepaald bedrag per kalenderjaar (bijv. vanaf 500 euro)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 91,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit belastinginning",
+      "description": "Administratieve besparing door door inning van sociale bijdragen aan de FOD Financiën over te laten i.p.v. de RSZ",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 92,
+      "category": "Pensioenen",
+      "subcategory": null,
+      "description": "(LT) M.b.t. pensioenen het repartitiestelsel omvormen tot het kapitalisatiestelsel",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 93,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Indexering voortaan  voor iedereen na een kalenderjaar laten ingaan (bijv. 3% inflatie over 2026, voor iedereen een indexering met dit percentage in februari 2027)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 94,
+      "category": "Meerdere categorieën: indexering",
+      "subcategory": "Herziening centenindex",
+      "description": "Geen (deelse) opschorting van indexering  omdat het voor minder inkomsten uit personenbelasting en sociale bijdragen zorgt en de (volledige) indexering de koopkracht ondersteunt.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 95,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Stijgend bedrag aan militaire investeringen gebruiken voor de ontwikkeling van een eigen nationale desbetreffende industrie. Dit laatste kan een budgettair terugverdieneffect opleveren.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 96,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "1a. Réduction des coûts de fonctionnement de l'Etat - DEEL DIGITALISATION",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 97,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "1b. Réduction des coûts de fonctionnement de l'Etat - DEEL FUSION D'AGENCES ET ADMINISTRATIONS",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 98,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "2. Réduire certaines dépenses fiscales inefficaces",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 99,
+      "category": "Meerdere categorieën: diverse sociale uitkeringen",
+      "subcategory": "Strijd tegen fraude",
+      "description": "3. Mieux cibler les transferts sociaux - DEEL STRIJD SOCIALE FRAUDE",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 100,
+      "category": "Meerdere categorieën: diverse sociale uitkeringen",
+      "subcategory": "Beperkte accumulatie van uitkeringen",
+      "description": "3. Mieux cibler les transferts sociaux - DEEL LIMITATION ACCUMULATION D'ALLOCATIONS",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 101,
+      "category": "Werkloosheid",
+      "subcategory": null,
+      "description": "3. Mieux cibler les transferts sociaux - DEEL DÉGRESSIVITÉ RENFORCE CHÔMAGE",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 102,
+      "category": "Lonen en Werking",
+      "subcategory": "Forfaitaire besparing maatregelen",
+      "description": "4. Gel des salaires dans la fonction publique fédérale (y compris mandataires politiques)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 103,
+      "category": "Lonen en Werking",
+      "subcategory": "Forfaitaire besparing maatregelen",
+      "description": "5. Non-remplacement partiel des départs à la retraite",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 104,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "6a. Norme de croissance des dépenses en Soins de santé:  Budgets hospitaliers fermés",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 105,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "6b. Norme de croissance des dépenses en Soins de santé: prescriptions encadrées",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 106,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "6c. Norme de croissance des dépenses en Soins de santé: digitalisation (dossiers patients)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 107,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Strijd tegen fraude",
+      "description": "7. Lutte contre fraude sociale et fiscale",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 108,
+      "category": "Personenbelasting",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "8. Taxation spécifique des pensions versées à des non-résidents",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 109,
+      "category": "Sociale bijdragen",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "9. Limitation/contribution Soins de santé des belges non-résidents",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 110,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "1. Lutter contre les pièges au chômage, augmenter l'offre de travail.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 111,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Strijd tegen fraude",
+      "description": "2. Combattre la fraude fiscale et sociale",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 112,
+      "category": "Personenbelasting",
+      "subcategory": "kapitaal- en vermogensinkomsten - Dual income",
+      "description": "3. Taxation des revenus les plus hauts, du patrimoine. Mieux taxer les mises-en-société, système de \"dual  income tax\".",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 113,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "4. Modification de la LSF, simplification administrative, Comités de Concertation",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 114,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "1. Elargissement de la base taxable, suppression des dépenses fiscales et déductions spéciales",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 115,
+      "category": "Personenbelasting",
+      "subcategory": "Geplande verlaging herzien",
+      "description": "2. Minstens een inperking van de aangekondigde belastingverlaging",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 116,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "1. Coût des fonctionnaires",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 117,
+      "category": "Sociale bijdragen",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "2. Revoir les prélèvements sur les revenus mobiliers",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 118,
+      "category": "Personenbelasting",
+      "subcategory": "Huurinkomsten",
+      "description": "3. Révision de la fiscalité des revenus immobiliers",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 119,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Belastingcoördinatie",
+      "description": "4. Optimiser le fonctionnement de la LSF",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 120,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit belastinginning",
+      "description": "5. Optimisation des prélèvements IPP et Cotisations sociales",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 121,
+      "category": "Overdrachten naar EU",
+      "subcategory": "Beleid op EU-niveau",
+      "description": "6. Harmonisation européenne de l'Isoc",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 122,
+      "category": "Personenbelasting",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "7. Valoriser l'ensemble des ATN à leur valeur vénale (conformement à l'article 36 CIR)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 123,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "8. Revoir le budget mobilité",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 124,
+      "category": "Personenbelasting",
+      "subcategory": "kapitaal- en vermogensinkomsten - Dual income",
+      "description": "9. Uniformiser le taux applicable aux revenus mobiliers",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 125,
+      "category": "Personenbelasting",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "10. Prévoir un taux par défaut applicable à tous les revenus",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 126,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Herziening inkomenstoetsing",
+      "description": "11. Tenir compte des revenus imposables distinctement et non imposables pour l'application des avanatges fiscaux et sociaux - DEEL FISCALE VOORDELEN",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 127,
+      "category": "Meerdere categorieën: diverse sociale uitkeringen",
+      "subcategory": "Herziening inkomenstoetsing",
+      "description": "11. Tenir compte des revenus imposables distinctement et non imposables pour l'application des avanatges fiscaux et sociaux - DEEL SOCIALE VOORDELEN",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 128,
+      "category": "Personenbelasting",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "12. Prévoir un impot minimum pour les (très) hauts revenus",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 129,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "Bankentaks",
+      "description": "13. Elargir la taxe bancaire aux banques privées",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 130,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "DBI",
+      "description": "14. Supprimer la condition de 2,5 millions pour les RDT",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 131,
+      "category": "BTW",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "15. Taxation des services digitaux (publicité en ligne, stockage de données (et éventuellement de l'e-commerce)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 132,
+      "category": "Personenbelasting",
+      "subcategory": "Geplande verlaging herzien",
+      "description": "1. Uitstellen van hervorming belastingvrije som",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 133,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "2. BFW hervorming 1: fiscale autonomie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 134,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "3. BFW hervorming 2: afbouwen van gewestelijke dotatie fiscale uitgaven",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 135,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "4. BFW hervorming 3: afbouwen van PB gemeenschapsdotatie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 136,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "5. BFW hervorming 4: afbouwen van koppeling van BTW gemeenschapsdotatie aan de reële groei",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 137,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "6. BFW hervorming 5: afbouwen van koppeling van overige gemeenschapsdotatie aan de reële groei",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 138,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Financiële operatie",
+      "description": "7. Inrichten van een Belgische Investeringsbank",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 139,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Bijdrage G&G en lokale overheden",
+      "description": "8. Herbekijken van pensioenbijdrage G&G en lokale overheden",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 140,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "1. Invoeren van een efficiëntie- en effectiviteitstoets (Spending Review)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 141,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "1. Abolir les régimes fiscaux favorables aux voitures électriques, car le marché évolue vers des voitures neuves principalement composé de ce type de propulsion.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 142,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "2. Réduction des avantages fiscaux et parafiscaux des meilleurs footballeurs",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 143,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "3. Suppression du régime fiscal favorable des chèques repas",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 144,
+      "category": "Meerdere categorieën: indexering",
+      "subcategory": "Indexsprong met loonmatigingsbijdrage",
+      "description": "1. Saut d'index généralisé",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 145,
+      "category": "Subsidies",
+      "subcategory": "Evaluatie kost vs maatschappelijke voordeel",
+      "description": "2. Mesures concernant le contrôle/ limitation des subsides aux entreprises",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 146,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Groeinorm",
+      "description": "3. Retour à une norme de croissance en soins de santé compatible avec la faible croissance du PIB",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 147,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "4. Réforme de la fiscalité et des subsides dans le domaine de l’énergie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 148,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "5. Evaluation du système global des dépenses fiscales. On cite systématiquement lors de conclave budgétaire : les voitures de sociétés, les avantages de toutes natures évalués à leur prix réel plutôt que sous forme d’un forfait, les sociétés unipersonnelles, la taxation du deuxième et du troisième pilier de pension.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 149,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "DBI",
+      "description": "6. ISOC : Revoir les conditions d’éligibilité à la déduction RDT et plus-values RDT",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 150,
+      "category": "Personenbelasting",
+      "subcategory": "Geplande verlaging herzien",
+      "description": "7. Maitrise des réductions fiscales IPP annoncées par le gouvernement fédéral",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 151,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Remgeld",
+      "description": "8. Réforme du statut BIM",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 152,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "9. Cibler de manière optimale l'augmentation du budget de la défense",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 153,
+      "category": "Personenbelasting",
+      "subcategory": "Huurinkomsten",
+      "description": "1. Vereenvoudinging van de belasting van huurinkomsten in personenbelasting",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 154,
+      "category": "Meerdere categorieën: diverse sociale uitkeringen",
+      "subcategory": "Herziening inkomenstoetsing",
+      "description": "2. Uitbereiding inkomensconcept voor sociale uitkeringen, sociale voordelen, beurzen met inkomenstoets",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 155,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "Managementvennootschappen",
+      "description": "4. Managementsvennootschappen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 156,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "5. Evidence based policy",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 157,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "",
+      "description": "Progressief tarief vennootschapsbelasting",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 158,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "",
+      "description": "Moduleren van de investeringsaftrek",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 159,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit belastinginning",
+      "description": "Vereenvoudigen van de fiscale controle",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 160,
+      "category": "Lonen en Werking",
+      "subcategory": "Efficiëntie-Effectiviteit belastinginning",
+      "description": "Uitbreiden van de fiscale bemiddeling",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 161,
+      "category": "Roerende voorheffing",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Het uniformiseren van het vast tarief in de roerende inkomsten",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 162,
+      "category": "Roerende voorheffing",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Afschaffen van de bevrijdende roerende voorheffing (in combinatie met invoering progressief tarief bij vermogensinkomsten)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 163,
+      "category": "Personenbelasting",
+      "subcategory": "kapitaal- en vermogensinkomsten - Dual income",
+      "description": "Progressief tarief bij vermogensinkomsten (in combinatie met afschaffen van de bevrijdende roerende voorheffing)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 164,
+      "category": "Roerende voorheffing",
+      "subcategory": null,
+      "description": "Benchmarken van roerende, onroerende en diverse inkomsten",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 165,
+      "category": "Personenbelasting",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "Herevalueren van de forfaitair vastgestelde voordelen van alle aard",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 166,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Remgeld",
+      "description": "Remgeld in sociale zekerheid meer inkomensafhankelijk maken",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 167,
+      "category": "Personenbelasting",
+      "subcategory": "Geplande verlaging herzien",
+      "description": "Heroriëntering van de verhoging van de belastingvrije som",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 168,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "Verschuiving fiscale lasten van arbeid naar consumptie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 169,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Inperking en gerichte hervorming van het flexi-jobstelsel",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 170,
+      "category": "Subsidies",
+      "subcategory": "Evaluatie kost vs maatschappelijke voordeel",
+      "description": "1. critical evaluation of subsidies and investment grants to enterprises",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 171,
+      "category": "Sociale bijdragen",
+      "subcategory": "Herziening loonsubsidies",
+      "description": "2. reduce the subsidy bias towards remaining small",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 172,
+      "category": "Meerdere categorieën: indexering",
+      "subcategory": "Hervorming index",
+      "description": "4. limit negative impact of (imported) inflation on the budget balance (excise duties)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 173,
+      "category": "Meerdere categorieën: indexering",
+      "subcategory": "Hervorming index",
+      "description": "5. limit negative impact of (imported) inflation on the budget balance (automatic indexation of public expenditure)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 174,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "6. a general tax shift towards environmental taxes, and a tax shift within greenhouse gas related levies to make them more neutral with regard to greenhouse gas emissions",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 175,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "7. critically evaluate COFOG categories and sub-items of spending that are relatively high in Belgium compared to the neighbouring countries",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 176,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "8. de ontvangsten lagen in 2025 3% bbp onder het niveau van 2014, toen ze een historisch hoog niveau bereikten",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 177,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Groeinorm",
+      "description": "9. de uitgaven voor gezondheidszorg en ziekte en invaliditeit nemen sneller toe dan het bbp",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 178,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "10. aangezien een begrotingsconsolidatie nodig blijft, vereist een verdere verlaging van de heffingsdruk op arbeid compenserende maatregelen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 179,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "11. een geloofwaardige toepassing van de begrotingsregels vereist dat elke overheid een meerjarenbegroting opstelt, bij voorkeur voor de hele legislatuur",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 180,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "12. nauwer toezicht en strictere regels voor de begroting van regeringen in lopende zaken",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 181,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Uniformiser le niveau de taxation entre sources de revenus",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 182,
+      "category": "Niet-fiscale ontvangsten",
+      "subcategory": null,
+      "description": "Activer la possiblité d'une police payante",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 183,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "Une meilleure application du principe pollueur/payeur (ex : taxe kilométrique, taxe carbone, etc.)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 184,
+      "category": "Overdrachten naar EU",
+      "subcategory": "Beleid op EU-niveau",
+      "description": "Adapter la politique monétaire pour financer la transition sans intérêts",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 185,
+      "category": "Overdrachten naar EU",
+      "subcategory": "Beleid op EU-niveau",
+      "description": "Enclencher la concertation au niveau international pour une taxation équitable des carburants utilisés dans l'aviation",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 186,
+      "category": "Subsidies",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Réduction des subsides aux entreprises (ou convention de remboursement via un pourcentage des bénéfices ultérieurs)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 187,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Supression de l'avantage pour les voitures de société",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 188,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "Managementvennootschappen",
+      "description": "Revoir le statut de société de management",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 189,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Supprimer les niches fiscales",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 190,
+      "category": "Investeringen",
+      "subcategory": "Meer PPS",
+      "description": "Recourir plus souvent à des partenariats public-privé",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 191,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Ne vendre des médicaments qu'en nombre d'unités nécessaires au traitement prescrit",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 192,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Overige",
+      "description": "Faciliter les \"solidarités chaudes\"",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 193,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Encourager l'organisation des soins médicaux fonctionnant au forfait et non à l'acte",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 194,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "Un réel tax shift",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 195,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Betere coördinatie / minder complexiteit",
+      "description": "Réduire la complexité institutionnelle",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 196,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Repenser les missions de l'État au regard de l'évolution de la société.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 197,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Betere coördinatie / minder complexiteit",
+      "description": "Assurer que le préventif et le curatif soient sous le même pouvoir décisionnel et budgétaire (ex : santé et sécurité)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 198,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Prévoir une planification budgétaire à long terme",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 199,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Analyser et le cas échéant mettre en œuvre les recommandations de la cour des comptes - quelques exemples sont repris ci-dessous pour les seules années 2025-2026",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 200,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "Managementvennootschappen",
+      "description": "Réduire les avantages fiscaux des sociétés de management",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 201,
+      "category": "Personenbelasting",
+      "subcategory": "Globalisering",
+      "description": "Etudier la globalisation des revenus",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 202,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Flexi-jobs et jobs étudiants",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 203,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Voitures de société",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 204,
+      "category": "Roerende voorheffing",
+      "subcategory": "Caymantaks",
+      "description": "Taxe caïman",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 205,
+      "category": "Sociale bijdragen",
+      "subcategory": "Herziening loonsubsidies",
+      "description": "Mettre en œuvre les recommandations de la Cour des comptes en matière de réduction groupe cible pour les cotisations patronales à l’ONSS",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 206,
+      "category": "Subsidies",
+      "subcategory": "Besparing",
+      "description": "Limiter les dépenses fiscales à destination des entreprises",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 207,
+      "category": "Sociale bijdragen",
+      "subcategory": "Plafonnering sociale bijdragen",
+      "description": "Mettre un terme à la décision de ne plus payer de cotisations patronales au-delà de 340.000 euros brut par an",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 208,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Mieux contrôler le coût des médicaments",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 209,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Introduire des forfaits par pathologie (ex. diabète, oncologie)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 210,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Poursuivre la mise en œuvre des recommandations de la cour des comptes en matière de prescription et de délivrance des antibiotiques",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 211,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Economie circulaire",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 212,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Mieux gérer les marchés publics",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 213,
+      "category": "Lonen en Werking",
+      "subcategory": "Politieke mandatarissen",
+      "description": "Fin du possible cumul entre indemnité de logement et mise à disposition d'un logement pour les ministres fédéraux",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 214,
+      "category": "Lonen en Werking",
+      "subcategory": "Politieke mandatarissen",
+      "description": "Dotation de la Chambre : limitation du nombre de collaborateurs parlementaires puisqu'une partie de ceux-ci ne travaillent pas pour l'assemblée mais pour les partis, déjà financés par ailleurs.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 215,
+      "category": "Meerdere categorieën: indexering",
+      "subcategory": "Herziening centenindex",
+      "description": "Abandonner le centenindex et suivre la proposition des interlocuteurs sociaux",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 216,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "1. Professionalisering van de federale begrotingscyclus naar Nederlands model",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 217,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "2. Primaire-uitgavennorm met schuldanker en conjunctuurcorrectie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 218,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "3. Spending reviews 2.0 naar Nederlandse IBO-logica",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 219,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "4. Sunset-clausules als standaard voor federale fiscale uitgaven",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 220,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Bijdrage G&G en lokale overheden",
+      "description": "5. Subsidiariteits- en doelmatigheidstoets voor federale fiscale uitgaven met gewestelijke of gemeenschapsdoelstelling",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 221,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "6. Versnelde afbouw en ombouw van federale fossielebrandstofsubsidies",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 222,
+      "category": "BTW",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "7. Btw-basis verbreden door selectieve uitdoving van verlaagde regimes, met gericht belastingkrediet",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 223,
+      "category": "BTW",
+      "subcategory": "Strijd tegen fraude",
+      "description": "8. Btw-gap-offensief bovenop de al geplande e-facturatie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 224,
+      "category": "Subsidies",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "9. Loon- en bedrijfsvoorheffingssubsidies auditen, plafonneren en herontwerpen",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 225,
+      "category": "Subsidies",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "10. Federale directe subsidies ombouwen naar actieve outputcontracten",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 226,
+      "category": "Pensioenen",
+      "subcategory": null,
+      "description": "11. Pensioenleeftijd als opneembaar recht met actuarieel neutrale bonus-malus en gezonde-levensverwachtingskoppeling",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 227,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "12. Geneesmiddelenbudget: MORSE+, value-based contracting en value-positive access",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 228,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "13. Low-value care schrappen en RIZIV-terugbetaling sterker koppelen aan bewijs",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 229,
+      "category": "Personenbelasting",
+      "subcategory": "Huurinkomsten",
+      "description": "14. Federale perequatie van het kadastraal inkomen gespreid over tien jaar",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 230,
+      "category": "Lonen en werking",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "15. Regie der Gebouwen als actieve vastgoedbeheerder: kadaster, bezettingsnormen en rendabele energierenovatie",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 231,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "1. Incitants fiscaux Enérgie-Climat: Fiscalité pour ménages & entreprises",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 232,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "2. Réduction des pièges à l'emploi et à la promotion, via une réduction de la pression (para)fiscale sur le travail",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 233,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Ombouw/afbouw fossiele brandstofsubsidies",
+      "description": "Versneld afbouwen fossiele subsidies",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 234,
+      "category": "Subsidies",
+      "subcategory": "Evaluatie kost vs maatschappelijke voordeel",
+      "description": "Vermindering economische subsidies met 10% volgens kaasschaafmethode, in afwachting van een analysetool om de maatschappelijke opportuniteit per subsidiecategorie in kaart te brengen.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 235,
+      "category": "Personenbelasting",
+      "subcategory": "Verbreding aanslagbasis",
+      "description": "Kindergelden worden fiscaal belastbaar.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 236,
+      "category": "Lonen en werking",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Innovatiestimulering omtrent efficiëntie binnen de overheid",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 237,
+      "category": "Lonen en Werking",
+      "subcategory": "Forfaitaire besparing maatregelen",
+      "description": "10% + 10% norm alle FODs",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 238,
+      "category": "Personenbelasting",
+      "subcategory": "Huurinkomsten",
+      "description": "Taxation des loyers",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 239,
+      "category": "Personenbelasting",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Augmentation du nombre de tranches de l'IPP",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 240,
+      "category": "Sociale bijdragen",
+      "subcategory": "Plafonnering sociale bijdragen",
+      "description": "Annulation du plafonnement des cotisations sociales",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 241,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Diminution des niches fiscales",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 242,
+      "category": "Roerende voorheffing",
+      "subcategory": "Effectentaks",
+      "description": "Relèvement du taux de la taxe sur les comptes-titres ou mise en place d'un impôt sur la fortune",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 243,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Voitures de société",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 244,
+      "category": "Ziekte- en invaliditeitsuitkering",
+      "subcategory": null,
+      "description": "Responsabilisation des employeurs pour l'incapacité de travail",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 245,
+      "category": "Sociale bijdragen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Limiter les réductions des cotisations patronales à la sécurité sociale",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 246,
+      "category": "Vennootschapsbelasting",
+      "subcategory": "Managementvennootschappen",
+      "description": "Revoir les avantages des sociétés unipersonnelles",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 247,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Betere coördinatie / minder complexiteit",
+      "description": "Assurer une meilleure coordination entre niveaux de pouvoir",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 248,
+      "category": "Sociale bijdragen",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Alignement des taux de cotisations des indépendants sur ceux des salariés",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 249,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Aanpassen of schrappen van (para)fiscale niches / uitzonderingsregimes",
+      "description": "Suppression de l'avantage fiscal pour le troisième pilier de pension ainsi que celui pour les comptes d'épargne.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 250,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "BFW hervormen",
+      "description": "Une meilleure répartition de la charge budgétaire entre les différents niveaux de pouvoir",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 251,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Renforcer la gouvernance budgétaire et les outils d’évaluation -Partie I",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 252,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Renforcer la gouvernance budgétaire et les outils d’évaluation -Partie II",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 253,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Améliorer la méthodologie de la Debt Sustainability Analysis (DSA)",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 254,
+      "category": "Overdrachten naar gewesten, gemeenschappen en anderen",
+      "subcategory": "Betere coördinatie / minder complexiteit",
+      "description": "Améliorer la coordination entre les niveaux de pouvoir",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 255,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Privilégier les leviers structurels de croissance et de soutenabilité - Partie I",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 256,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Privilégier les leviers structurels de croissance et de soutenabilité - Partie II",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 257,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Privilégier les leviers structurels de croissance et de soutenabilité - Partie III",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 258,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Réalisme et transparence des hypothèses macrobudgétaires",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 259,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Begrotingsproces / Management",
+      "description": "Implication effective des interlocuteurs sociaux",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 260,
+      "category": "Langere termijn hervormingen",
+      "subcategory": "Arbeidsmarkt/Productiviteit",
+      "description": "Financement de la défense : un effort à orienter vers la croissance",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 261,
+      "category": "BTW",
+      "subcategory": "Aanpassing tariefstructuur",
+      "description": "Het BTW-stelsel van Nederland overnemen inzake tariefstructuur en\nclassifcatie van categoriën van goederen en diensten.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 262,
+      "category": "Meerdere categorieën: diverse heffingen",
+      "subcategory": "Belastingverschuiving",
+      "description": "Een echte belastinghervorming weg van de fiscale koterij.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 263,
+      "category": "Meerdere categorieën: indexering",
+      "subcategory": "Hervorming index",
+      "description": "Lissage in de tijd van de prijsverhogingen van fossiele brandstoffen in combinatie met een centenindex zoals die bij vroegere saneringsoperaties werd toegepast.",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    },
+    {
+      "row": 264,
+      "category": "Geneeskundige verzorging",
+      "subcategory": "Efficiëntie-Effectiviteit",
+      "description": "Besparing op het uitvoeren van endotheelcelling bij cataractoperaties",
+      "type": "new uncosted option",
+      "sourceReference": null,
+      "historicalImpulse2029MillionEUR": null
+    }
+  ]
+}

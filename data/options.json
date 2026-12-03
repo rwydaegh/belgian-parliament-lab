@@ -1,0 +1,637 @@
+[
+  {
+    "id": "NVA-301",
+    "axis": "pensions",
+    "title": "Limit indexation of high pensions",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=16",
+    "measure": 301,
+    "detail": "Skip three index increases above €3,500 in 2025–27 and end public-service pension equalisation.",
+    "million": 841,
+    "extra": [
+      "VLD"
+    ],
+    "rationale": "Open Vld proposed ending equalisation. Here it also accepts the additional threshold and index skips. The five-party deal later capped indexation differently.",
+    "conflicts": [],
+    "low": 673,
+    "high": 841,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=17",
+      "https://news.belgium.be/fr/le-gouvernement-de-wever-conclut-une-premiere-serie-de-grands-accords"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "GROEN-301",
+    "axis": "pensions",
+    "title": "Raise solidarity contributions on high pensions",
+    "party": "GROEN",
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=25",
+    "measure": 301,
+    "detail": "Raise contributions above €5,000, change the Wijninckx levy and correct a threshold effect.",
+    "million": 157,
+    "extra": [],
+    "rationale": "No second party is assigned to this three-part design. The levy estimate uses older pension data.",
+    "conflicts": [],
+    "low": 126,
+    "high": 157,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=16"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "GROEN-401",
+    "axis": "health",
+    "title": "Hold the real health growth norm at 2.5%",
+    "party": "GROEN",
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=26",
+    "measure": 401,
+    "detail": "Apply the 2.5% norm throughout 2025–29. FPB projected 3.3% average real growth in its reference case.",
+    "million": 1244,
+    "extra": [
+      "NVA",
+      "MR",
+      "LE",
+      "VOORUIT",
+      "CDV"
+    ],
+    "rationale": "The five governing parties later agreed to start at 2.5% and rise to 3%. The scenario assumes they keep the initial rate for all five years despite that difference. No compensating budget is assumed.",
+    "conflicts": [],
+    "low": 995,
+    "high": 1244,
+    "documented": [],
+    "extraSources": [
+      "https://news.belgium.be/fr/le-gouvernement-de-wever-conclut-une-premiere-serie-de-grands-accords",
+      "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=15",
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=21"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "VLD-402",
+    "axis": "health",
+    "title": "Set real health growth at 1.5%",
+    "party": "VLD",
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=19",
+    "measure": 402,
+    "detail": "Apply a 1.5% annual real growth norm immediately, against the FPB projection.",
+    "million": 3253,
+    "extra": [
+      "NVA"
+    ],
+    "rationale": "N-VA proposed a different growth path. The scenario assigns it this constant rate if it accepts replacing its own path.",
+    "conflicts": [],
+    "low": 2602,
+    "high": 3253,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=21"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "NVA-401",
+    "axis": "health",
+    "title": "Link health growth to the economy",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=21",
+    "measure": 401,
+    "detail": "Apply the N-VA spending path to compulsory health insurance over 2025–29. The gap widens over time.",
+    "million": 4537,
+    "extra": [],
+    "rationale": "Open Vld requested a fixed rate. That alone gives no basis to assign it this variable path.",
+    "conflicts": [],
+    "low": 3630,
+    "high": 4537,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=19"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "MR-201",
+    "axis": "employment",
+    "title": "Cap unemployment benefits at two years",
+    "party": "MR",
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=5",
+    "measure": 201,
+    "detail": "Apply from 2026 to existing and new recipients below 55. Count the unemployment outlay only.",
+    "million": 1478,
+    "extra": [
+      "NVA",
+      "LE",
+      "VOORUIT",
+      "CDV",
+      "VLD"
+    ],
+    "rationale": "The five-party accord backs a two-year maximum with different exemptions. Open Vld shields existing recipients. Each added party must accept MR’s coverage and age exemption without extra spending.",
+    "conflicts": [],
+    "low": 1182,
+    "high": 1478,
+    "documented": [],
+    "extraSources": [
+      "https://news.belgium.be/fr/le-gouvernement-de-wever-conclut-une-premiere-serie-de-grands-accords",
+      "https://www.lesengages.be/wp-content/uploads/2025/02/250201-annexes-cp-les-engages-accord-de-gouvernement-arizona.pdf",
+      "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=7"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "NVA-203",
+    "axis": "employment",
+    "title": "One year, with a training extension",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=15",
+    "measure": 203,
+    "detail": "Allow a second year for training in shortage occupations. Protect claimants close to retirement. First savings in 2026.",
+    "million": 2490,
+    "extra": [],
+    "rationale": "A two-year ceiling does not imply acceptance of a one-year default. Municipal income support and employment feedback are outside the impulse.",
+    "conflicts": [],
+    "low": 1992,
+    "high": 2490,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=5"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "VLD-201",
+    "axis": "employment",
+    "title": "Two years for new unemployment claims",
+    "party": "VLD",
+    "source": "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=7",
+    "measure": 201,
+    "detail": "Apply only to new entrants from 2025. First fiscal effect in 2027, still below steady state in 2029.",
+    "million": 757,
+    "extra": [
+      "NVA",
+      "MR",
+      "LE",
+      "CDV",
+      "VOORUIT"
+    ],
+    "rationale": "Assume those that later agreed a two-year maximum accept grandfathering existing recipients and this different set of covered statuses. This trades the faster rollout for transition protection.",
+    "conflicts": [],
+    "low": 606,
+    "high": 757,
+    "documented": [],
+    "extraSources": [
+      "https://news.belgium.be/fr/le-gouvernement-de-wever-conclut-une-premiere-serie-de-grands-accords",
+      "https://www.lesengages.be/wp-content/uploads/2025/02/250201-annexes-cp-les-engages-accord-de-gouvernement-arizona.pdf",
+      "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=5"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "VB-201",
+    "axis": "employment",
+    "title": "Two years with named exemptions",
+    "party": "VB",
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=8",
+    "measure": 201,
+    "detail": "Exempt people aged 55+, carers and those training for shortage occupations. Start immediately in 2025.",
+    "million": 1426,
+    "extra": [
+      "MR",
+      "NVA"
+    ],
+    "rationale": "The added parties must accept the extra exemptions and timetable. Excluding VB can therefore remove the proposer from the available votes.",
+    "conflicts": [],
+    "low": 1141,
+    "high": 1426,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=5",
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=15"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "LE-605",
+    "axis": "administration",
+    "title": "Review federal payroll and purchases",
+    "party": "LE",
+    "source": "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=23",
+    "measure": 605,
+    "detail": "Apply zero-based budgeting to federal wages and purchases from 2025. FPB retained the submitted spending envelope.",
+    "million": 100,
+    "extra": [
+      "CDV",
+      "MR",
+      "NVA",
+      "VOORUIT",
+      "GROEN"
+    ],
+    "rationale": "CD&V also proposed zero-based budgets. The other parties submitted operating-cost reductions. Here they allow a narrower federal review, including payroll, despite different coverage and protections.",
+    "conflicts": [
+      "NVA-601",
+      "CDV-601"
+    ],
+    "low": 60,
+    "high": 100,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=16",
+      "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=19",
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=27",
+      "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=21",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=32"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "NVA-602",
+    "axis": "administration",
+    "title": "Restrain federal operating costs",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=27",
+    "measure": 602,
+    "detail": "Restrain federal and social-security overhead, except security. Also slow growth of health insurers’ administration costs.",
+    "million": 349,
+    "extra": [
+      "MR",
+      "VLD"
+    ],
+    "rationale": "MR and Open Vld targeted overhead. They would have to accept both parts and the security exemption. FPB did not assess the effect on service quality.",
+    "conflicts": [
+      "NVA-601",
+      "CDV-601"
+    ],
+    "low": 209,
+    "high": 349,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=19",
+      "https://www.dc2024.be/uploaded/downloads/OPENVLD.pdf#page=18"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "VOORUIT-105",
+    "axis": "capital",
+    "title": "Tax new gains on financial assets",
+    "party": "VOORUIT",
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=8",
+    "measure": 105,
+    "detail": "Exempt gains accrued before 2025. FPB applies a separate 30% rate, proxies realised gains with unrealised gains and allows a tax response. Taxpayer migration could lower the yield.",
+    "million": 2889,
+    "extra": [
+      "LE",
+      "ECOLO",
+      "GROEN",
+      "PTB",
+      "CDV",
+      "PS"
+    ],
+    "rationale": "The scenario treats a 30% personal levy as a common bill. Les Engagés specified a later start, Ecolo a narrower base, and PTB also wanted a corporate levy. CD&V proposed 15% with offsets. PS 103 has the same rate and start but does not state Vooruit’s grandfathering rule. Each additional party accepts the stated base, rate and date without extra offsets.",
+    "conflicts": [],
+    "low": 1733,
+    "high": 2889,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=6",
+      "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=7",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=11",
+      "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=6",
+      "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=6",
+      "https://assets.nationbuilder.com/cdenv/mailings/1006/attachments/original/VKprog_vcongresapril.pdf#page=193",
+      "https://www.lachambre.be/doc/PCRA/pdf/56/ap060.pdf"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "PTB-103",
+    "axis": "capital",
+    "title": "Tax personal and corporate capital gains",
+    "party": "PTB",
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=6",
+    "measure": 103,
+    "detail": "Apply 30% to personal financial gains and remove the exemption for corporate gains. The share-gain proxy and behavioural response affect the yield.",
+    "million": 3772,
+    "extra": [
+      "ECOLO",
+      "GROEN",
+      "VOORUIT"
+    ],
+    "rationale": "The other parties submitted personal capital-gains proposals. This scenario requires them to extend the bill to companies. It excludes the separate company-tax reform that also changes the treatment of gains.",
+    "conflicts": [
+      "GROEN-109"
+    ],
+    "low": 2263,
+    "high": 3772,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=7",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=11",
+      "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=8"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "PS-102",
+    "axis": "capital",
+    "title": "Introduce a progressive net wealth tax",
+    "party": "PS",
+    "source": "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=4",
+    "measure": 102,
+    "detail": "Apply progressive rates to household wealth. The calculation caps exemptions for the home and professional assets at €500,000 each. Wealth survey estimates were updated using experimental ECB data.",
+    "million": 7558,
+    "extra": [
+      "ECOLO",
+      "PTB",
+      "GROEN"
+    ],
+    "rationale": "All three added parties proposed wealth-stock taxes with different thresholds or treatment of assets. Here they accept the PS bands and capped exemptions without their own design changes.",
+    "conflicts": [],
+    "low": 4535,
+    "high": 7558,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=6",
+      "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=4",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=10"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "PTB-101",
+    "axis": "capital",
+    "title": "Tax household fortunes above €5m",
+    "party": "PTB",
+    "source": "https://www.dc2024.be/uploaded/downloads/PVDAPTB.pdf#page=4",
+    "measure": 101,
+    "detail": "PTB specified 2% above €5m and 3% above €10m. Because the survey contained few observations of such wealth, FPB costed a single 2.5% rate above €5m.",
+    "million": 3907,
+    "extra": [
+      "PS",
+      "ECOLO",
+      "GROEN"
+    ],
+    "rationale": "The added parties must accept the higher entry threshold and PTB’s two bands. Their own submissions use distinct rates and bases. The fiscal estimate uses an approximation even for the proposer.",
+    "conflicts": [],
+    "low": 2344,
+    "high": 3907,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/PS.pdf#page=4",
+      "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=6",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=10"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "VB-205",
+    "axis": "labour",
+    "title": "End the football payroll exemption",
+    "party": "VB",
+    "source": "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=12",
+    "measure": 205,
+    "detail": "Abolish the employer social contribution reduction for professional footballers from 2025.",
+    "million": 68,
+    "extra": [
+      "GROEN"
+    ],
+    "rationale": "Groen includes this employer measure in a broader reform and would need to accept it as a stand-alone bill.",
+    "conflicts": [],
+    "low": 54,
+    "high": 68,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=20"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "NVA-101",
+    "axis": "labour",
+    "title": "Abolish the special social contribution",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=4",
+    "measure": 101,
+    "detail": "Remove the employee contribution in full in 2025. This reduces net consolidation. Groen submitted the same measure and start year.",
+    "million": -1234,
+    "extra": [
+      "MR",
+      "CDV"
+    ],
+    "rationale": "MR submitted abolition for 2027 and CD&V phased it over two years. Here they accept the earlier start.",
+    "conflicts": [],
+    "low": -1481,
+    "high": -1234,
+    "documented": [
+      "GROEN"
+    ],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=8",
+      "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=4",
+      "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=5"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "VOORUIT-803",
+    "axis": "consumption",
+    "title": "Phase out the professional diesel refund",
+    "party": "VOORUIT",
+    "source": "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=37",
+    "measure": 803,
+    "detail": "Remove the excise refund in five equal steps through 2029.",
+    "million": 825,
+    "extra": [
+      "GROEN"
+    ],
+    "rationale": "Groen also proposed full phase-out but in three steps inside a wider transport reform. It would have to accept the five-step bill by itself.",
+    "conflicts": [],
+    "low": 660,
+    "high": 825,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=37"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "NVA-106",
+    "axis": "consumption",
+    "title": "Trim the professional diesel refund",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=9",
+    "measure": 106,
+    "detail": "Reduce the excise refund by another €40m each year to reach €200m in 2029.",
+    "million": 200,
+    "extra": [
+      "VOORUIT",
+      "GROEN"
+    ],
+    "rationale": "The added parties must accept a partial refund reduction through 2029 as a stand-alone measure. Their own submissions phase out the entire refund.",
+    "conflicts": [],
+    "low": 160,
+    "high": 200,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/VOORUIT.pdf#page=37",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=37"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "GROEN-109",
+    "axis": "corporate",
+    "title": "Narrow corporate tax exceptions",
+    "party": "GROEN",
+    "source": "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=15",
+    "measure": 109,
+    "detail": "Tighten the shareholding test, change investment-fund relief and the taxation of gains, and return diamond firms to normal corporate tax.",
+    "million": 1050,
+    "extra": [
+      "NVA"
+    ],
+    "rationale": "N-VA proposed tightening the shareholding test with an SME exemption. The scenario requires it to accept the other provisions and Groen’s conditions.",
+    "conflicts": [
+      "PTB-103"
+    ],
+    "low": 840,
+    "high": 1050,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=11"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "CDV-101",
+    "axis": "corporate",
+    "title": "Implement an international digital tax",
+    "party": "CDV",
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=3",
+    "measure": 101,
+    "detail": "Implement an OECD or EU agreement in Belgian law. The yield depends on an international agreement.",
+    "million": 70,
+    "extra": [
+      "GROEN",
+      "ECOLO",
+      "NVA",
+      "LE",
+      "VOORUIT",
+      "MR"
+    ],
+    "rationale": "The 2025 coalition backed digital taxation; Groen and Ecolo proposed domestic alternatives. Assume agreement abroad and acceptance of its allocation of taxing rights by these six parties.",
+    "conflicts": [],
+    "low": 0,
+    "high": 70,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/ECOLO.pdf#page=10",
+      "https://www.dc2024.be/uploaded/downloads/GROEN.pdf#page=14",
+      "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf",
+      "https://www.cdenv.be/de_grote_lijnen"
+    ],
+    "stressPct": 100
+  },
+  {
+    "id": "MR-702",
+    "axis": "defence",
+    "title": "Increase defence spending",
+    "party": "MR",
+    "source": "https://www.dc2024.be/uploaded/downloads/MR.pdf#page=26",
+    "measure": 702,
+    "detail": "Increase annual spending on personnel, equipment and operations from 2025 on a path to 2% of GDP in 2034. This uses fiscal room.",
+    "million": -1385,
+    "extra": [
+      "NVA",
+      "LE",
+      "CDV",
+      "VOORUIT"
+    ],
+    "rationale": "The coalition endorsed higher defence spending under a different timetable. Assume its other members accept this historical path as a stand-alone appropriation.",
+    "conflicts": [],
+    "low": -1662,
+    "high": -1385,
+    "documented": [],
+    "extraSources": [
+      "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf"
+    ],
+    "stressPct": 20
+  },
+  {
+    "id": "CDV-601",
+    "axis": "international",
+    "title": "Reduce asylum reception capacity",
+    "party": "CDV",
+    "source": "https://www.dc2024.be/uploaded/downloads/CDV.pdf#page=15",
+    "measure": 601,
+    "detail": "Assume fewer reception places and shorter stays, with lower Fedasil and asylum-administration outlays. The sheet says full effect in 2027, but its yield already reaches €451m in 2026.",
+    "million": 451,
+    "extra": [
+      "NVA",
+      "VB"
+    ],
+    "rationale": "Both parties submitted reception changes. Here they accept CD&V’s capacity assumptions. FPB cautioned that fewer places need not reduce applications.",
+    "conflicts": [
+      "LE-605",
+      "NVA-602"
+    ],
+    "low": 271,
+    "high": 451,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=32",
+      "https://www.dc2024.be/uploaded/downloads/VB.pdf#page=20"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "NVA-603",
+    "axis": "international",
+    "title": "Withdraw federal development aid",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=28",
+    "measure": 603,
+    "detail": "Stop federal official development assistance, with regions free to replace it. The estimate excludes costs from international obligations.",
+    "million": 1432,
+    "extra": [],
+    "rationale": "A reduction within the aid programme does not imply agreement to end federal provision. Regional replacement spending would reduce any Belgian-wide saving.",
+    "conflicts": [
+      "NVA-601"
+    ],
+    "low": 859,
+    "high": 1432,
+    "documented": [],
+    "extraSources": [
+      "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf"
+    ],
+    "stressPct": 40
+  },
+  {
+    "id": "NVA-601",
+    "axis": "other",
+    "title": "Reduce federal grants and functions",
+    "party": "NVA",
+    "source": "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=26",
+    "measure": 601,
+    "detail": "Freeze and reduce railway operating grants, cut space and postal support, and remove other federal subsidies. FPB retained submitted amounts.",
+    "million": 1291,
+    "extra": [],
+    "rationale": "No other party is assigned to this bundle. Overlap with operating reviews and other grant cuts cannot be quantified from the summary.",
+    "conflicts": [
+      "LE-605",
+      "NVA-602",
+      "NVA-603"
+    ],
+    "low": 775,
+    "high": 1291,
+    "documented": [],
+    "extraSources": [
+      "https://www.dc2024.be/uploaded/downloads/LE.pdf#page=23",
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=27",
+      "https://www.dc2024.be/uploaded/downloads/NVA.pdf#page=28"
+    ],
+    "stressPct": 40
+  }
+]
